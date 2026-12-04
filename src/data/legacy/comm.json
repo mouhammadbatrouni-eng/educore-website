@@ -1,0 +1,110 @@
+[
+ {
+  "img": "school-announcement.png",
+  "label": {
+   "en": "Announcements"
+  }
+ },
+ {
+  "img": "notifications.png",
+  "label": {
+   "en": "Notifications"
+  }
+ },
+ {
+  "img": "event.png",
+  "label": {
+   "en": "Events"
+  }
+ },
+ {
+  "img": "note.png",
+  "label": {
+   "en": "Newsletter"
+  }
+ },
+ {
+  "img": "media.png",
+  "label": {
+   "en": "Media"
+  }
+ },
+ {
+  "img": "note.png",
+  "label": {
+   "en": "Notes"
+  }
+ },
+ {
+  "img": "online-class.png",
+  "label": {
+   "en": "Online Class"
+  }
+ },
+ {
+  "img": "resources.png",
+  "label": {
+   "en": "Resources"
+  }
+ },
+ {
+  "img": "incident-report.png",
+  "label": {
+   "en": "Incident Report"
+  }
+ },
+ {
+  "img": "poll.png",
+  "label": {
+   "en": "Polls"
+  }
+ },
+ {
+  "img": "survey.png",
+  "label": {
+   "en": "Surveys"
+  }
+ },
+ {
+  "img": "agenda.png",
+  "label": {
+   "en": "Agenda"
+  }
+ },
+ {
+  "img": "exam.png",
+  "label": {
+   "en": "Exams"
+  }
+ },
+ {
+  "img": "homework.png",
+  "label": {
+   "en": "Homework"
+  }
+ },
+ {
+  "img": "activity.png",
+  "label": {
+   "en": "Activity"
+  }
+ },
+ {
+  "img": "registration.png",
+  "label": {
+   "en": "Registration"
+  }
+ },
+ {
+  "img": "parent-controls.png",
+  "label": {
+   "en": "Parent Controls"
+  }
+ },
+ {
+  "img": "banners.png",
+  "label": {
+   "en": "Banners"
+  }
+ }
+]

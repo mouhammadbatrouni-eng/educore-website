@@ -23,7 +23,7 @@ const { lang } = Astro.props;
 const c = getHome(lang);
 const tour = AREAS.map((a) => ({
   title: pick(a.name, lang), text: pick(a.lead, lang), img: a.img, href: href(areaHref(a), lang),
-  cta: `${c.areas.explore} ${pick(a.name, lang)}`, color: a.color, icon: a.icon, tags: a.modules,
+  cta: `${c.areas.explore} ${pick(a.name, lang)}`, color: a.color, icon: a.icon, tags: a.modules.map((m) => m.name),
 }));
 ---
 <Hero lang={lang} />

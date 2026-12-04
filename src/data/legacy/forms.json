@@ -1,0 +1,330 @@
+{
+ "interests": [
+  {
+   "icon": "book",
+   "title": {
+    "en": "Education"
+   },
+   "desc": {
+    "en": "LMS, Early Years, IB, Attendance, Appointment, Analysis, Library, Digital Library, Timetable, ECA"
+   }
+  },
+  {
+   "icon": "gear",
+   "title": {
+    "en": "Operations"
+   },
+   "desc": {
+    "en": "SIS, CRM, Admission, Workflow, Transport, Dismissal, Menu, Withdrawal, Report Center"
+   }
+  },
+  {
+   "icon": "team",
+   "title": {
+    "en": "HR"
+   },
+   "desc": {
+    "en": "HRM, Recruitment, Payroll, Evaluation, AdminEvaluation, Teams"
+   }
+  },
+  {
+   "icon": "db",
+   "title": {
+    "en": "ERP"
+   },
+   "desc": {
+    "en": "Billing, Finance, Assets, Inventory, Payments, Budgets, Marketplace, External Operations"
+   }
+  },
+  {
+   "icon": "chat",
+   "title": {
+    "en": "Communication"
+   },
+   "desc": {
+    "en": "Communicator, Alumni, Chat Monitor, EducoreParent, EducoreTeacher"
+   }
+  },
+  {
+   "icon": "pulse",
+   "title": {
+    "en": "Well-being"
+   },
+   "desc": {
+    "en": "Health, SEN, Concerns, SEP"
+   }
+  },
+  {
+   "icon": "spark",
+   "title": {
+    "en": "EducoreAI"
+   },
+   "desc": {
+    "en": "AI for lesson plans, activities, posts, translation and admissions"
+   }
+  },
+  {
+   "icon": "cloud",
+   "title": {
+    "en": "Optional services"
+   },
+   "desc": {
+    "en": "Private server, website integration, school-branded app"
+   }
+  }
+ ],
+ "countries": [
+  {
+   "en": "United Arab Emirates"
+  },
+  {
+   "en": "Saudi Arabia"
+  },
+  {
+   "en": "Qatar"
+  },
+  {
+   "en": "Kuwait"
+  },
+  {
+   "en": "Bahrain"
+  },
+  {
+   "en": "Oman"
+  },
+  {
+   "en": "Egypt"
+  },
+  {
+   "en": "Jordan"
+  },
+  {
+   "en": "Lebanon"
+  },
+  {
+   "en": "Iraq"
+  },
+  {
+   "en": "Morocco"
+  },
+  {
+   "en": "Algeria"
+  },
+  {
+   "en": "Tunisia"
+  },
+  {
+   "en": "Libya"
+  },
+  {
+   "en": "Sudan"
+  },
+  {
+   "en": "Yemen"
+  },
+  {
+   "en": "Palestine"
+  },
+  {
+   "en": "Syria"
+  },
+  {
+   "en": "Turkey"
+  },
+  {
+   "en": "Pakistan"
+  },
+  {
+   "en": "India"
+  },
+  {
+   "en": "Bangladesh"
+  },
+  {
+   "en": "Sri Lanka"
+  },
+  {
+   "en": "Nepal"
+  },
+  {
+   "en": "Afghanistan"
+  },
+  {
+   "en": "Iran"
+  },
+  {
+   "en": "Malaysia"
+  },
+  {
+   "en": "Indonesia"
+  },
+  {
+   "en": "Singapore"
+  },
+  {
+   "en": "Philippines"
+  },
+  {
+   "en": "Thailand"
+  },
+  {
+   "en": "Vietnam"
+  },
+  {
+   "en": "China"
+  },
+  {
+   "en": "Hong Kong"
+  },
+  {
+   "en": "Japan"
+  },
+  {
+   "en": "South Korea"
+  },
+  {
+   "en": "Australia"
+  },
+  {
+   "en": "New Zealand"
+  },
+  {
+   "en": "United Kingdom"
+  },
+  {
+   "en": "Ireland"
+  },
+  {
+   "en": "France"
+  },
+  {
+   "en": "Germany"
+  },
+  {
+   "en": "Italy"
+  },
+  {
+   "en": "Spain"
+  },
+  {
+   "en": "Portugal"
+  },
+  {
+   "en": "Netherlands"
+  },
+  {
+   "en": "Belgium"
+  },
+  {
+   "en": "Switzerland"
+  },
+  {
+   "en": "Austria"
+  },
+  {
+   "en": "Sweden"
+  },
+  {
+   "en": "Norway"
+  },
+  {
+   "en": "Denmark"
+  },
+  {
+   "en": "Finland"
+  },
+  {
+   "en": "Poland"
+  },
+  {
+   "en": "Greece"
+  },
+  {
+   "en": "Cyprus"
+  },
+  {
+   "en": "Romania"
+  },
+  {
+   "en": "Bulgaria"
+  },
+  {
+   "en": "Hungary"
+  },
+  {
+   "en": "Czech Republic"
+  },
+  {
+   "en": "Ukraine"
+  },
+  {
+   "en": "Russia"
+  },
+  {
+   "en": "Azerbaijan"
+  },
+  {
+   "en": "Kazakhstan"
+  },
+  {
+   "en": "Uzbekistan"
+  },
+  {
+   "en": "Georgia"
+  },
+  {
+   "en": "Armenia"
+  },
+  {
+   "en": "United States"
+  },
+  {
+   "en": "Canada"
+  },
+  {
+   "en": "Mexico"
+  },
+  {
+   "en": "Brazil"
+  },
+  {
+   "en": "Argentina"
+  },
+  {
+   "en": "Chile"
+  },
+  {
+   "en": "Colombia"
+  },
+  {
+   "en": "Peru"
+  },
+  {
+   "en": "South Africa"
+  },
+  {
+   "en": "Nigeria"
+  },
+  {
+   "en": "Kenya"
+  },
+  {
+   "en": "Ghana"
+  },
+  {
+   "en": "Ethiopia"
+  },
+  {
+   "en": "Tanzania"
+  },
+  {
+   "en": "Uganda"
+  },
+  {
+   "en": "Rwanda"
+  },
+  {
+   "en": "Other"
+  }
+ ]
+}

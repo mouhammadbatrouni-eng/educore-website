@@ -1,0 +1,167 @@
+[
+ {
+  "title": {
+   "en": "Build Evaluation KPI"
+  },
+  "bullets": {
+   "en": [
+    "Set up and run KPIs designed around your school's objectives.",
+    "Analyze and report how educational methods and staff perform.",
+    "Receive analysis results through customizable KPI dashboards for decision-making."
+   ]
+  },
+  "subs": []
+ },
+ {
+  "title": {
+   "en": "Record Staff Evaluation"
+  },
+  "bullets": {
+   "en": [
+    "Structurally register evaluations of staff performance.",
+    "Keep accurate, detailed records of feedback, achievements and improvements.",
+    "Make evaluation processes uniform and transparent across the institution."
+   ]
+  },
+  "subs": []
+ },
+ {
+  "title": {
+   "en": "Generate Employee Track"
+  },
+  "bullets": {
+   "en": [
+    "Monitor and observe employee performance and growth over time."
+   ]
+  },
+  "subs": []
+ },
+ {
+  "title": {
+   "en": "Generate Evaluation Chart"
+  },
+  "bullets": {
+   "en": [
+    "Show performance metrics by creating visual evaluation charts.",
+    "Use charts in presentations and meetings to show trends and results."
+   ]
+  },
+  "subs": []
+ },
+ {
+  "title": {
+   "en": "Transportation"
+  },
+  "bullets": {
+   "en": [
+    "Handle school transportation logistics effectively.",
+    "EducoreTransport keeps parents, schools, students & drivers connected through their daily commute for a safer bus ride."
+   ]
+  },
+  "subs": [
+   {
+    "title": {
+     "en": "Bus Tracking"
+    },
+    "text": {
+     "en": "Live tracking of your child’s movement in EducoreParent."
+    }
+   },
+   {
+    "title": {
+     "en": "Trip Notification"
+    },
+    "text": {
+     "en": "Parents can notify the bus if their child won’t take the trip."
+    }
+   },
+   {
+    "title": {
+     "en": "Pick & Drop"
+    },
+    "text": {
+     "en": "Parents are notified before the drop or pick-up."
+    }
+   },
+   {
+    "title": {
+     "en": "Child Boarding"
+    },
+    "text": {
+     "en": "Instant on-boarding and off-boarding notifications."
+    }
+   },
+   {
+    "title": {
+     "en": "Student Information"
+    },
+    "text": {
+     "en": "Drivers & assistants get complete trip info and pick-and-drop order lists."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "Online Payment Gateway"
+  },
+  "bullets": {
+   "en": [
+    "Safeguard online fee collection and other payments with secure transactions.",
+    "Offer various payment methods for parents and guardians.",
+    "Guarantee accurate financial operations with instant processing and reporting."
+   ]
+  },
+  "subs": []
+ },
+ {
+  "title": {
+   "en": "Attendance Application for Staff"
+  },
+  "bullets": {
+   "en": [
+    "Make staff attendance management easier with a user-friendly app.",
+    "Monitor arrival/departure times, leave requests and attendance patterns.",
+    "Increase correctness and effectiveness in attendance reporting."
+   ]
+  },
+  "subs": []
+ },
+ {
+  "title": {
+   "en": "EducoreTeam Application"
+  },
+  "bullets": {
+   "en": [
+    "Easy internal communication and cooperation among staff.",
+    "Share updates, files and messages between teams and departments.",
+    "Promote teamwork and productivity with integrated tools."
+   ]
+  },
+  "subs": []
+ },
+ {
+  "title": {
+   "en": "Personalize Your Mobile Apps"
+  },
+  "bullets": {
+   "en": [
+    "Tailor mobile apps to your school’s branding & needs.",
+    "Provide personalized experiences for students, parents and staff.",
+    "Increase satisfaction and involvement by customizing your services."
+   ]
+  },
+  "subs": []
+ },
+ {
+  "title": {
+   "en": "Automated Timetables"
+  },
+  "bullets": {
+   "en": [
+    "Still scheduling timetables manually? Educore automates class timetables across grades and classes with the Educore School Management System, and keeps everyone updated."
+   ]
+  },
+  "subs": []
+ }
+]

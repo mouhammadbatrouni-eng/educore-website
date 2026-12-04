@@ -1,0 +1,227 @@
+[
+ {
+  "title": {
+   "en": "Comprehensive Student Information System"
+  },
+  "items": [
+   {
+    "img": "student-profiles.png",
+    "title": {
+     "en": "Student Profiles"
+    },
+    "text": {
+     "en": "Detailed records including personal information, academic history, attendance and health records."
+    }
+   },
+   {
+    "img": "parent-portal.png",
+    "title": {
+     "en": "Parent Portal"
+    },
+    "text": {
+     "en": "Parents view grades, attendance and school announcements."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "Efficient Administration Tools"
+  },
+  "items": [
+   {
+    "img": "automated-schedule.png",
+    "title": {
+     "en": "Automated Scheduling"
+    },
+    "text": {
+     "en": "Create and manage class schedules, exams and events."
+    }
+   },
+   {
+    "img": "admission-management.png",
+    "title": {
+     "en": "Admission Management"
+    },
+    "text": {
+     "en": "A streamlined process for applications, enrollments and admissions."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "Academic Management"
+  },
+  "items": [
+   {
+    "img": "gradebook.png",
+    "title": {
+     "en": "Gradebook"
+    },
+    "text": {
+     "en": "Grade entry, progress reports and report cards."
+    }
+   },
+   {
+    "img": "curriculum-management.png",
+    "title": {
+     "en": "Curriculum Management"
+    },
+    "text": {
+     "en": "Plan, manage and assess curriculum standards and lesson plans."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "Enhanced Communication Features"
+  },
+  "items": [
+   {
+    "img": "messaging-system.png",
+    "title": {
+     "en": "Messaging System"
+    },
+    "text": {
+     "en": "Direct communication between teachers, students and parents."
+    }
+   },
+   {
+    "img": "announcements.png",
+    "title": {
+     "en": "Announcements"
+    },
+    "text": {
+     "en": "School-wide notifications and updates."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "Detailed Attendance Tracking"
+  },
+  "items": [
+   {
+    "img": "automated-attendance.png",
+    "title": {
+     "en": "Automated Attendance"
+    },
+    "text": {
+     "en": "Real-time tracking of attendance and absence management."
+    }
+   },
+   {
+    "img": "reports-analytics.png",
+    "title": {
+     "en": "Reports & Analytics"
+    },
+    "text": {
+     "en": "Attendance insights and patterns at a glance."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "Integrated Financial Management"
+  },
+  "items": [
+   {
+    "img": "fee-management.png",
+    "title": {
+     "en": "Fee Management"
+    },
+    "text": {
+     "en": "Manage tuition fees, track payments and generate invoices."
+    }
+   },
+   {
+    "img": "expense-tracking.png",
+    "title": {
+     "en": "Expense Tracking"
+    },
+    "text": {
+     "en": "Record and manage school expenditures."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "Human Resource Management"
+  },
+  "items": [
+   {
+    "img": "staff-records.png",
+    "title": {
+     "en": "Staff Records"
+    },
+    "text": {
+     "en": "Teacher and staff profiles, contracts and payroll."
+    }
+   },
+   {
+    "img": "performance-evaluations.png",
+    "title": {
+     "en": "Performance Evaluations"
+    },
+    "text": {
+     "en": "Staff performance reviews and evaluations."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "LMS, Learning Management System"
+  },
+  "items": [
+   {
+    "img": "online-classrooms.png",
+    "title": {
+     "en": "Online Classrooms"
+    },
+    "text": {
+     "en": "Virtual learning and online course management."
+    }
+   },
+   {
+    "img": "performance-evaluations.png",
+    "title": {
+     "en": "Assignments & Assessments"
+    },
+    "text": {
+     "en": "Assign and grade student work."
+    }
+   }
+  ]
+ },
+ {
+  "title": {
+   "en": "Data Security and Privacy"
+  },
+  "items": [
+   {
+    "img": "secure-access.png",
+    "title": {
+     "en": "Secure Access"
+    },
+    "text": {
+     "en": "Role-based access and protected sign-in for every user."
+    }
+   },
+   {
+    "img": "data-backup.png",
+    "title": {
+     "en": "Data Backup"
+    },
+    "text": {
+     "en": "Reliable backups on enterprise-grade, ISO 27001 certified infrastructure."
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,921 @@
+[
+ {
+  "key": "education",
+  "name": {
+   "en": "Education"
+  },
+  "color": "#00A9E6",
+  "icon": "book",
+  "img": "academic-module.png",
+  "lead": {
+   "en": "Everything teachers and academic leaders use every day: learning, early years, attendance, appointments, results, library, timetables and extracurricular activities."
+  },
+  "modules": [
+   {
+    "id": "lms",
+    "name": "EducoreLMS",
+    "desc": {
+     "en": "Curriculum, lessons, assignments and assessments."
+    },
+    "icon": "book",
+    "details": {
+     "en": [
+      "Projects",
+      "Curriculum management",
+      "Courses and lesson management",
+      "Lesson plans and weekly plans",
+      "Exams and assessments",
+      "Assignments and homework",
+      "Grade weighting",
+      "Academic reports and report cards",
+      "Exam groups and types"
+     ]
+    },
+    "img": "learning-management-system.png",
+    "link": "school",
+    "video": "lms"
+   },
+   {
+    "id": "ey",
+    "name": "EducoreEY",
+    "desc": {
+     "en": "Early years observations, learning objectives, journals and reports."
+    },
+    "icon": "baby",
+    "details": {
+     "en": [
+      "Assessment coverage and term comparative report",
+      "Learning goals tracker",
+      "Curriculum, learning areas and aspects of learning (EYFS, Montessori and more)",
+      "Define objectives and set attainments",
+      "Record observations",
+      "Generate gap analysis",
+      "Learning journals",
+      "Academic reports",
+      "Monthly observations",
+      "Curriculum builder",
+      "Create and assign activities"
+     ]
+    },
+    "img": "observations.png",
+    "link": "early-years",
+    "video": "ey"
+   },
+   {
+    "id": "ib",
+    "name": "EducoreIB",
+    "desc": {
+     "en": "International Baccalaureate (IB) curriculum support."
+    },
+    "icon": "globe",
+    "details": null,
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "attendance",
+    "name": "EducoreAttendance",
+    "desc": {
+     "en": "Student attendance, absences, lateness and reports."
+    },
+    "icon": "check",
+    "details": null,
+    "img": null,
+    "link": null,
+    "video": "attendance"
+   },
+   {
+    "id": "appointment",
+    "name": "EducoreAppointment",
+    "desc": {
+     "en": "Appointment scheduling and coordination."
+    },
+    "icon": "calendar",
+    "details": null,
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "analysis",
+    "name": "EducoreAnalysis",
+    "desc": {
+     "en": "Academic performance analysis and reports."
+    },
+    "icon": "chart",
+    "details": {
+     "en": [
+      "Grade books and teacher report",
+      "Tracking forms",
+      "Assessment program and marks percentage",
+      "Grades and analytics",
+      "Academic reports",
+      "Rubrics",
+      "Gap analysis and cohort analysis",
+      "3-year comparative analysis by class and by student",
+      "Same-year term performance"
+     ]
+    },
+    "img": "educore-performance-module.png",
+    "link": null,
+    "video": "analysis"
+   },
+   {
+    "id": "library",
+    "name": "EducoreLibrary",
+    "desc": {
+     "en": "Book lending and returns."
+    },
+    "icon": "book",
+    "details": {
+     "en": [
+      "Books management",
+      "Book lending",
+      "Return notifications"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "digitallibrary",
+    "name": "EducoreDigitalLibrary",
+    "desc": {
+     "en": "Digital resources organised by categories, sub-categories and activities."
+    },
+    "icon": "layers",
+    "details": {
+     "en": [
+      "Digital library list",
+      "Categories and sub-categories",
+      "Activities"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "timetable",
+    "name": "EducoreTimetable",
+    "desc": {
+     "en": "Class, teacher and room timetable scheduling."
+    },
+    "icon": "calendar",
+    "details": {
+     "en": [
+      "Weekly subject planners for each class",
+      "Assign lessons to specific periods",
+      "Match teachers and rooms to each course",
+      "Timetables available in the Educore mobile app",
+      "Period types and automatic timetable generation"
+     ]
+    },
+    "img": "timetable-mangement.png",
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "eca",
+    "name": "EducoreECA",
+    "desc": {
+     "en": "Extracurricular activities, clubs and participation."
+    },
+    "icon": "award",
+    "details": {
+     "en": [
+      "Build your extracurricular activities",
+      "Set up fees and schedules",
+      "Student registration",
+      "Compliant invoices"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   }
+  ]
+ },
+ {
+  "key": "operations",
+  "name": {
+   "en": "Operations"
+  },
+  "color": "#6A3FD0",
+  "icon": "gear",
+  "img": "school-operations.png",
+  "lead": {
+   "en": "The daily running of the school: student records, enquiries and admissions, approvals, transport, dismissal, menus, withdrawals and reports."
+  },
+  "modules": [
+   {
+    "id": "sis",
+    "name": "EducoreSIS",
+    "desc": {
+     "en": "Student information, classes, registrations and school records."
+    },
+    "icon": "id",
+    "details": {
+     "en": [
+      "School setup: campuses, grade levels, classrooms and schedules",
+      "Fee groups",
+      "Parents’ and children’s profiles with contacts and relationships",
+      "Registrations to classes and grade levels",
+      "Classes management: teachers, class sizes and progress",
+      "Admin reports on attendance, performance and finance",
+      "Light employee profiling",
+      "Registration periods",
+      "Student promotion and fast track",
+      "Assign elective subjects",
+      "Merge classes",
+      "Roles",
+      "Alumni students and media download"
+     ]
+    },
+    "img": "basic-modules.png",
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "crm",
+    "name": "EducoreCRM",
+    "desc": {
+     "en": "Leads, enquiries, referrals and follow-ups."
+    },
+    "icon": "funnel",
+    "details": {
+     "en": [
+      "KYC and school tours (booked and taken)",
+      "No-enrollment reasons",
+      "Manage leads",
+      "Referrals and enquiry sources",
+      "Social media inquiries: Facebook, Instagram, Snapchat, X and LinkedIn",
+      "Email templates and email automation",
+      "Mass mailing",
+      "Walk-ins and Educore Forms"
+     ]
+    },
+    "img": "educore-crm-module.png",
+    "link": null,
+    "video": "crm"
+   },
+   {
+    "id": "admission",
+    "name": "EducoreAdmission",
+    "desc": {
+     "en": "Applications, admission tasks, documents and enrolment."
+    },
+    "icon": "form",
+    "details": {
+     "en": [
+      "Admission Q&A and admission form attachments",
+      "Manage admission applications",
+      "Add tasks to each application",
+      "Track required data and documents",
+      "Register students online and convert leads into registrations"
+     ]
+    },
+    "img": "educore-admission-workflow.png",
+    "link": null,
+    "video": "admission"
+   },
+   {
+    "id": "workflow",
+    "name": "EducoreWorkflow",
+    "desc": {
+     "en": "Staff requests, routing, approvals and status tracking."
+    },
+    "icon": "flow",
+    "details": {
+     "en": [
+      "Staff groups",
+      "Request types: HR, inventory and more",
+      "Build approval workflows",
+      "Tracking dashboard for request status"
+     ]
+    },
+    "img": "educore-workflow-module.png",
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "transport",
+    "name": "EducoreTransport",
+    "desc": {
+     "en": "Transport routes, bus assignments and transport updates."
+    },
+    "icon": "bus",
+    "details": {
+     "en": [
+      "Bus list report",
+      "Manage buses",
+      "Assign staff, trips and students",
+      "GPS tracking of buses (requires tracking hardware)",
+      "Parents notified on boarding and drop-off",
+      "Live bus tracking in EducoreParent"
+     ]
+    },
+    "img": "educore-transport-module.png",
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "dismissal",
+    "name": "EducoreDismissal",
+    "desc": {
+     "en": "Student pick-up/drop-off coordination and dismissal records."
+    },
+    "icon": "users",
+    "details": {
+     "en": [
+      "Parents send pick-up/drop-off requests",
+      "The gate is notified automatically",
+      "Monitor requests live",
+      "Dismissal records"
+     ]
+    },
+    "img": "educore-pick-drop-module.png",
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "menu",
+    "name": "EducoreMenu",
+    "desc": {
+     "en": "School menu planning and publishing."
+    },
+    "icon": "form",
+    "details": {
+     "en": [
+      "Menu items",
+      "Allergies list",
+      "Meal calendar: breakfast, AM snack, lunch and PM snack"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "withdrawal",
+    "name": "EducoreWithdrawal",
+    "desc": {
+     "en": "Student withdrawal requests, approvals and setup."
+    },
+    "icon": "arrow",
+    "details": {
+     "en": [
+      "Withdrawal requests view",
+      "Withdrawal manager",
+      "Withdrawal setup"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "reportcenter",
+    "name": "EducoreReportCenter",
+    "desc": {
+     "en": "HR, admin, attendance, financial, VAT, accounting and academic reports in one place."
+    },
+    "icon": "chart",
+    "details": {
+     "en": [
+      "HR reports",
+      "Admin reports",
+      "Attendance reports",
+      "Financial, VAT and accounting reports",
+      "Academic reports"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   }
+  ]
+ },
+ {
+  "key": "hr",
+  "name": {
+   "en": "HR"
+  },
+  "color": "#B43BEF",
+  "icon": "team",
+  "img": "HRM-module.png",
+  "lead": {
+   "en": "Your staff from hiring to payroll: records, recruitment, payroll, evaluation and the staff team app."
+  },
+  "modules": [
+   {
+    "id": "hrm",
+    "name": "EducoreHRM",
+    "desc": {
+     "en": "Employee profiles, attendance, HR records and reports."
+    },
+    "icon": "id",
+    "details": {
+     "en": [
+      "User rights",
+      "Class assignment",
+      "Employees on holidays",
+      "Attendance policies",
+      "Full employee profiles",
+      "Employee attendance",
+      "EducoreAttendance staff app: check in by QR code or proximity card, linked to HR and payroll",
+      "HR reports and HR demographics",
+      "Employee notifications"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "recruitment",
+    "name": "EducoreRecruitment",
+    "desc": {
+     "en": "Publish vacancies and receive applicant submissions."
+    },
+    "icon": "users",
+    "details": {
+     "en": [
+      "Online application portal connected to Educore",
+      "Vacancies by role, grade and subject",
+      "Filter applicants by required criteria",
+      "Recruitment tasks and email communication"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "payroll",
+    "name": "EducorePayroll",
+    "desc": {
+     "en": "Payroll periods, leave, deductions, loans and end-of-service calculations."
+    },
+    "icon": "card",
+    "details": {
+     "en": [
+      "Cut-off periods",
+      "Leaves and absences",
+      "Allowances, deductions and loans",
+      "End-of-service calculations",
+      "WPS SIF report",
+      "Saudi GOSI calculation for KSA schools",
+      "Pay slips",
+      "Monthly payroll",
+      "Early tuition repayments"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "evaluation",
+    "name": "EducoreEvaluation",
+    "desc": {
+     "en": "Staff evaluations and performance reports."
+    },
+    "icon": "award",
+    "details": {
+     "en": [
+      "Build evaluation KPIs",
+      "Record staff evaluations",
+      "Generate employee track",
+      "Generate evaluation charts"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "adminevaluation",
+    "name": "EducoreAdminEvaluation",
+    "desc": {
+     "en": "Evaluation of administrative staff with KPIs and employee tracking."
+    },
+    "icon": "target",
+    "details": {
+     "en": [
+      "Build evaluation KPIs",
+      "Record staff evaluations",
+      "Generate employee track"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "teams",
+    "name": "EducoreTeams",
+    "desc": {
+     "en": "Staff communication and leave requests."
+    },
+    "icon": "team",
+    "details": {
+     "en": [
+      "Communicate with staff and messaging",
+      "Leave requests and tracking",
+      "Personalized QR code for attendance (requires EducorePayroll)"
+     ]
+    },
+    "img": "educore-module-mobile-app.png",
+    "link": "mobile-app",
+    "video": null
+   }
+  ]
+ },
+ {
+  "key": "erp",
+  "name": {
+   "en": "ERP"
+  },
+  "color": "#E0249A",
+  "icon": "db",
+  "img": "educore-finance-module.png",
+  "lead": {
+   "en": "The school’s resources and money: billing with ZATCA e-invoicing, accounts, assets, inventory, payments, budgets, the school marketplace and external sales."
+  },
+  "modules": [
+   {
+    "id": "billing",
+    "name": "EducoreBilling",
+    "desc": {
+     "en": "Invoices, receipts, balances and statements."
+    },
+    "icon": "form",
+    "details": {
+     "en": [
+      "Registration proforma, registration invoices and services billing",
+      "Batch registration and change class",
+      "ZATCA e-invoicing for KSA (Zakat, Tax and Customs Authority)",
+      "Services and term fee structure",
+      "Registration invoices and services billing",
+      "Receipts",
+      "Balance reports",
+      "Statement of accounts",
+      "Services and service bundles",
+      "Fee structure, discounts and term fee policies"
+     ]
+    },
+    "img": "educore-billing-module.png",
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "finance",
+    "name": "EducoreFinance",
+    "desc": {
+     "en": "Expenses, accounts, journals, bank records and VAT reports."
+    },
+    "icon": "wallet",
+    "details": {
+     "en": [
+      "Purchases",
+      "Journal vouchers",
+      "Suppliers, expenses and payments",
+      "Receipts and banks",
+      "VAT reports",
+      "Trial balance, balance sheet and income statement",
+      "Chart of accounts and cost centres",
+      "Petty cash, direct and cash expenses",
+      "Multi-payments and multi-expenses",
+      "Cheque replacement and bank reconciliation",
+      "Purchase orders, tax purchases and tax debit notes"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "assets",
+    "name": "EducoreAssets",
+    "desc": {
+     "en": "Asset management and tracking."
+    },
+    "icon": "layers",
+    "details": {
+     "en": [
+      "Asset definitions",
+      "Depreciation schemes",
+      "Automatic depreciation journal vouchers",
+      "Track depreciation"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "inventory",
+    "name": "EducoreInventory",
+    "desc": {
+     "en": "Inventory and stock records."
+    },
+    "icon": "box",
+    "details": {
+     "en": [
+      "Define your warehouses",
+      "Track item movement",
+      "Item transfers",
+      "Item consumption and costs"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "payments",
+    "name": "EducorePayments",
+    "desc": {
+     "en": "Payment processing and integration."
+    },
+    "icon": "card",
+    "details": {
+     "en": [
+      "Integration with the payment gateway provided by the school",
+      "Parents pay in the EducoreParent app",
+      "Secure, instantly processed transactions"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": "payments"
+   },
+   {
+    "id": "budgets",
+    "name": "EducoreBudgets",
+    "desc": {
+     "en": "Budgets and approval hierarchies."
+    },
+    "icon": "target",
+    "details": {
+     "en": [
+      "Up to 3 years of trial balance",
+      "Set the yearly expense budget",
+      "Allocate expense transactions against the budget",
+      "Approval hierarchies"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "marketplace",
+    "name": "EducoreMarketplace",
+    "desc": {
+     "en": "School products/services, purchases and related payments."
+    },
+    "icon": "cart",
+    "details": {
+     "en": [
+      "Define your services and items",
+      "Integrated with the EducoreParent app and portal",
+      "Parents buy online and pay through the payment gateway",
+      "Automated invoices and receipts"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "externaloperations",
+    "name": "EducoreExternalOperations",
+    "desc": {
+     "en": "Clients, invoices, receipts and cash sales for external customers."
+    },
+    "icon": "briefcase",
+    "details": {
+     "en": [
+      "Clients",
+      "Invoices",
+      "Receipts",
+      "Cash sales"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   }
+  ]
+ },
+ {
+  "key": "communication",
+  "name": {
+   "en": "Communication"
+  },
+  "color": "#00A9E6",
+  "icon": "chat",
+  "img": "module-EducoreCommunicator.png",
+  "lead": {
+   "en": "Keeping your community connected: announcements and updates, alumni, chat oversight, and the parent and teacher apps."
+  },
+  "modules": [
+   {
+    "id": "communicator",
+    "name": "EducoreCommunicator",
+    "desc": {
+     "en": "Announcements, notifications, newsletters, events, polls, surveys and media."
+    },
+    "icon": "bell",
+    "details": {
+     "en": [
+      "Exam and homework posts",
+      "Notifications, events and chat",
+      "Images and videos",
+      "Newsletters, banners and notes",
+      "Online classes and shared resources",
+      "Polls and surveys",
+      "School policies, diary and agenda",
+      "Parent comments",
+      "Results, activities and finance posts",
+      "Media approval",
+      "Engagement statistics",
+      "Consolidated communication across schools"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": "communicator"
+   },
+   {
+    "id": "alumni",
+    "name": "EducoreAlumni",
+    "desc": {
+     "en": "Stay connected with alumni: notifications, events, polls, surveys, registration, banners and discount vouchers."
+    },
+    "icon": "grad",
+    "details": {
+     "en": [
+      "Notifications, events and banners for alumni",
+      "Polls and surveys",
+      "Alumni registration",
+      "Discount vouchers"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "chatmonitor",
+    "name": "EducoreChatMonitor",
+    "desc": {
+     "en": "School oversight of chats between teachers, parents and students."
+    },
+    "icon": "eye",
+    "details": {
+     "en": [
+      "See every teacher–parent and teacher–student conversation",
+      "Search conversations",
+      "Message counts and last activity"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "parent",
+    "name": "EducoreParent",
+    "desc": {
+     "en": "Parent-facing school updates and supported school services."
+    },
+    "icon": "users",
+    "details": {
+     "en": [
+      "Daily reports, activities and notifications",
+      "Attendance and live bus tracking",
+      "Online fee payment"
+     ]
+    },
+    "img": "feature-1.png",
+    "link": "mobile-app",
+    "video": "parent"
+   },
+   {
+    "id": "teacher",
+    "name": "EducoreTeacher",
+    "desc": {
+     "en": "Teacher access to classroom tools, resources and communication."
+    },
+    "icon": "grad",
+    "details": {
+     "en": [
+      "Assignments and schedules",
+      "Observations",
+      "Online assessments"
+     ]
+    },
+    "img": "feature-2.png",
+    "link": "mobile-app",
+    "video": "teacher"
+   }
+  ]
+ },
+ {
+  "key": "wellbeing",
+  "name": {
+   "en": "Well-being"
+  },
+  "color": "#5DAE3B",
+  "icon": "pulse",
+  "img": "feature-3.png",
+  "lead": {
+   "en": "Caring for every student: health, special educational needs, concerns and positive behaviour."
+  },
+  "modules": [
+   {
+    "id": "health",
+    "name": "EducoreHealth",
+    "desc": {
+     "en": "Student health profiles, allergies, illnesses and incident records."
+    },
+    "icon": "heart",
+    "details": {
+     "en": [
+      "Incident reports",
+      "Illnesses and allergies",
+      "Student vaccination records",
+      "Health logs for students, staff and visitors",
+      "EducoreHealth mobile app"
+     ]
+    },
+    "img": "feature-3.png",
+    "link": null,
+    "video": "health"
+   },
+   {
+    "id": "sen",
+    "name": "EducoreSEN",
+    "desc": {
+     "en": "Special educational needs, conditions, progress and academic assessments."
+    },
+    "icon": "puzzle",
+    "details": {
+     "en": [
+      "Set SEN student tiers",
+      "Build a general objective plan",
+      "Personalized plan per student",
+      "Generate reports"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "concerns",
+    "name": "EducoreConcerns",
+    "desc": {
+     "en": "Parent and student concerns, logs and resolutions."
+    },
+    "icon": "shield",
+    "details": {
+     "en": [
+      "Parents write concerns or complaints",
+      "Engage the right staff",
+      "Resolve privately through internal discussion",
+      "Resolve with the parent through EducoreParent"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   },
+   {
+    "id": "sep",
+    "name": "EducoreSEP",
+    "desc": {
+     "en": "Behaviour points, awards and redemption."
+    },
+    "icon": "star",
+    "details": {
+     "en": [
+      "SEP status, priorities and actions taken",
+      "Define awards, trophies, warnings and behaviours",
+      "Record awards or incidents per student",
+      "Generate analysis",
+      "Resolve incidents"
+     ]
+    },
+    "img": null,
+    "link": null,
+    "video": null
+   }
+  ]
+ }
+]
