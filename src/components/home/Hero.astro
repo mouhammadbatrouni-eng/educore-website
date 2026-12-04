@@ -39,14 +39,14 @@ const c = getHome(lang).hero;
           </video>
         ))}
         <div class="hero-video-shade" aria-hidden="true"></div>
+        <div class="hero-tabs" role="tablist">
+          {c.clips.map((clip, i) => (
+            <button type="button" role="tab" class="hero-tab" aria-selected={i === 0 ? 'true' : 'false'} data-hero-tab={i}>{clip.label}</button>
+          ))}
+        </div>
       </div>
       <div class="hero-shot" data-tilt>
         <Image src={img('aboutDB.png')} alt="Educore dashboard" widths={[420, 720]} sizes="(max-width: 1023px) 60vw, 360px" loading="eager" />
-      </div>
-      <div class="hero-tabs" role="tablist">
-        {c.clips.map((clip, i) => (
-          <button type="button" role="tab" class="hero-tab" aria-selected={i === 0 ? 'true' : 'false'} data-hero-tab={i}>{clip.label}</button>
-        ))}
       </div>
     </div>
   </div>

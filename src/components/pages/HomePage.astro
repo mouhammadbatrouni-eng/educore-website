@@ -64,7 +64,7 @@ const tour = AREAS.map((a) => ({
     <SectionHeading title={c.serve.title} sub={c.serve.sub} />
     <div class="grid gap-6 md:grid-cols-3" data-stagger>
       {c.serve.items.map((s) => (
-        <a class="card serve-card overflow-hidden" href={href(s.key, lang)} data-spotlight>
+        <a class="serve-card" href={href(s.key, lang)}>
           <Image src={img(s.img)} alt={s.label} widths={[400, 720]} sizes="(max-width: 767px) 92vw, 400px" loading="lazy" />
         </a>
       ))}

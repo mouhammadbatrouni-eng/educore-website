@@ -11,21 +11,25 @@ const cols = [APPS.slice(0, 4), APPS.slice(4)];
 ---
 <div class="apps" data-apps>
   {cols.map((col, ci) => (
-    <div class="grid content-center gap-3" data-stagger>
-      {col.map((a, i) => (
-        <button type="button" class:list={['app-btn', ci === 0 && i === 0 && 'is-active']} data-app={ci * 4 + i} data-spotlight>
-          <span class="app-ic"><Icon name={a.icon} /></span>
-          <span><b>{a.name}</b><small>{pick(a.desc, lang)}</small></span>
-        </button>
-      ))}
-    </div>
+    <Fragment>
+      {ci === 1 && (
+        <div class="phone order-first lg:order-none" data-reveal="zoom">
+          <div class="phone-notch" aria-hidden="true"></div>
+          {APPS.map((a, i) => (
+            <Image src={img(a.screen)} alt={`${a.name} app screen`} widths={[280, 560]} sizes="280px" class:list={['phone-screen', i === 0 && 'is-active']} data-app-screen={i} loading="lazy" />
+          ))}
+        </div>
+      )}
+      <div class="grid content-center gap-3" data-stagger>
+        {col.map((a, i) => (
+          <button type="button" class:list={['app-btn', ci === 0 && i === 0 && 'is-active']} data-app={ci * 4 + i} data-spotlight>
+            <span class="app-ic"><Icon name={a.icon} /></span>
+            <span><b>{a.name}</b><small>{pick(a.desc, lang)}</small></span>
+          </button>
+        ))}
+      </div>
+    </Fragment>
   ))}
-  <div class="phone order-first lg:order-none" data-reveal="zoom">
-    <div class="phone-notch" aria-hidden="true"></div>
-    {APPS.map((a, i) => (
-      <Image src={img(a.screen)} alt={`${a.name} app screen`} widths={[280, 560]} sizes="280px" class:list={['phone-screen', i === 0 && 'is-active']} data-app-screen={i} loading="lazy" />
-    ))}
-  </div>
 </div>
 
 <script>
