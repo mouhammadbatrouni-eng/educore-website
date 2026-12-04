@@ -1,0 +1,46 @@
+---
+import '../styles/global.css';
+import { ClientRouter } from 'astro:transitions';
+import { type Lang, dir } from '../i18n/lang';
+import { localizePath, stripLang } from '../i18n/routes';
+import { t } from '../i18n/ui';
+
+interface Props { lang: Lang; active: string; title: string; description: string }
+const { lang, title, description } = Astro.props;
+const path = stripLang(Astro.url.pathname);
+const site = Astro.site!;
+---
+<!doctype html>
+<html lang={lang} dir={dir(lang)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0B2240" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, site)} />
+    <link rel="alternate" hreflang="en" href={new URL(localizePath(path, 'en'), site)} />
+    <link rel="alternate" hreflang="ar" href={new URL(localizePath(path, 'ar'), site)} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <script is:inline data-astro-rerun>
+      (function () {
+        var r = document.documentElement, m = window.matchMedia;
+        r.dataset.motion = m('(prefers-reduced-motion: reduce)').matches ? 'none'
+          : m('(max-width: 767px), (pointer: coarse)').matches ? 'lite' : 'full';
+        setTimeout(function () { if (!window.__motion) r.dataset.motion = 'none'; }, 3000);
+      })();
+    </script>
+    <ClientRouter />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t(lang, 'skip')}</a>
+    <main id="main"><slot /></main>
+    <script>
+      import { initMotion, destroyMotion } from '../motion/motion';
+      document.addEventListener('astro:page-load', initMotion);
+      document.addEventListener('astro:before-swap', destroyMotion);
+    </script>
+  </body>
+</html>

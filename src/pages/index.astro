@@ -1,10 +1,11 @@
 ---
-import { img } from '../lib/images';
-import { AREAS } from '../data/areas';
-import { APPS } from '../data/apps';
-import { CERTS } from '../data/certs';
-import { VIDEOS } from '../data/videos';
-const names = [...AREAS.map(a => a.img), ...APPS.map(a => a.screen), ...CERTS.map(c => c.img), ...Object.values(VIDEOS).map(v => `yt-${v.yt}.jpg`)];
-names.forEach(img);
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
-<h1>Educore</h1>
+<BaseLayout lang="en" active="index" title="Educore" description="Educore">
+  <section class="section container-x">
+    <h1 data-split>Educore is a 360-degree <span class="grad-text">Holistic Experience</span></h1>
+    <p data-reveal>Reveal</p>
+    <b data-count="81337">81,337</b>
+    <div style="height:150vh"></div>
+  </section>
+</BaseLayout>
