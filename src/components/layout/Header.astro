@@ -17,10 +17,10 @@ const switchHref = localizePath(stripLang(Astro.url.pathname), other);
   <div class="container-x">
     <div class="bar">
       <a href={href('index', lang)} class="shrink-0" aria-label="Educore">
-        <Image src={img('logo.png')} alt="Educore, Systems and Technologies" width={150} class="h-auto w-[128px] lg:w-[150px]" loading="eager" />
+        <Image src={img('logo.png')} alt="Educore, Systems and Technologies" width={190} class="h-auto w-[132px] lg:w-[170px] min-[1600px]:w-[190px]" loading="eager" />
       </a>
       <nav class="ms-auto hidden lg:block" aria-label="Main">
-        <ul class="flex items-center gap-0.5">
+        <ul class="flex items-center gap-1">
           {NAV.map((item) => item.children ? (
             <li class="relative" data-drop>
               <button type="button" class:list={['nav-link', item.match.includes(active) && 'is-active']} aria-expanded="false">
