@@ -1,11 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import HomePage from '../components/pages/HomePage.astro';
+import { getHome } from '../i18n/pages';
+const { meta } = getHome('en');
 ---
-<BaseLayout lang="en" active="index" title="Educore" description="Educore">
-  <section class="section container-x">
-    <h1 data-split>Educore is a 360-degree <span class="grad-text">Holistic Experience</span></h1>
-    <p data-reveal>Reveal</p>
-    <b data-count="81337">81,337</b>
-    <div style="height:150vh"></div>
-  </section>
+<BaseLayout lang="en" active="index" title={meta.title} description={meta.description}>
+  <HomePage lang="en" />
 </BaseLayout>

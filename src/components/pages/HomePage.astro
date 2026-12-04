@@ -1,0 +1,151 @@
+---
+import { Image } from 'astro:assets';
+import Icon from '../ui/Icon.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+import Hero from '../home/Hero.astro';
+import MobileApps from '../home/MobileApps.astro';
+import Marquee from '../blocks/Marquee.astro';
+import StickyTour from '../blocks/StickyTour.astro';
+import Split from '../blocks/Split.astro';
+import VideoCard from '../blocks/VideoCard.astro';
+import Faq from '../blocks/Faq.astro';
+import Stats from '../blocks/Stats.astro';
+import Cta from '../blocks/Cta.astro';
+import { AREAS, areaHref } from '../../data/areas';
+import { CERTS } from '../../data/certs';
+import { type Lang, pick } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+import { getHome } from '../../i18n/pages';
+import { img } from '../../lib/images';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getHome(lang);
+const tour = AREAS.map((a) => ({
+  title: pick(a.name, lang), text: pick(a.lead, lang), img: a.img, href: href(areaHref(a), lang),
+  cta: `${c.areas.explore} ${pick(a.name, lang)}`, color: a.color, icon: a.icon, tags: a.modules,
+}));
+---
+<Hero lang={lang} />
+
+<section class="pb-8">
+  <div class="container-x">
+    <h3 class="mb-6 text-center text-base font-semibold text-muted" data-reveal>{c.certs.title}</h3>
+    <Marquee duration={36}>
+      {CERTS.map((cert) => (
+        <div class="logo-pill">
+          <Image src={img(cert.img)} alt={cert.title} width={96} />
+          <span><b>{cert.title}</b><small>{pick(cert.sub, lang)}</small></span>
+        </div>
+      ))}
+    </Marquee>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x">
+    <SectionHeading title={c.areas.title} sub={c.areas.sub} />
+    <StickyTour items={tour} />
+    <div class="mt-12 text-center" data-reveal>
+      <a class="btn btn-ghost" href={href('modules', lang)}>{c.areas.all}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-soft-grad">
+  <div class="container-x">
+    <SectionHeading title={c.video.title} sub={c.video.sub} />
+    <div class="mx-auto max-w-5xl" data-reveal="zoom"><VideoCard id="home" lang={lang} /></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x">
+    <SectionHeading title={c.serve.title} sub={c.serve.sub} />
+    <div class="grid gap-6 md:grid-cols-3" data-stagger>
+      {c.serve.items.map((s) => (
+        <a class="card serve-card overflow-hidden" href={href(s.key, lang)} data-spotlight>
+          <Image src={img(s.img)} alt={s.label} widths={[400, 720]} sizes="(max-width: 767px) 92vw, 400px" loading="lazy" />
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section bg-soft-grad">
+  <div class="container-x">
+    <Split img="aboutDB.png" title={c.about.title} desc={c.about.desc} checks={c.about.checks} badges={c.about.badges} cta={{ href: href('about', lang), label: c.about.cta }} />
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x">
+    <SectionHeading title={c.features.title} sub={c.features.sub} />
+    <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-stagger>
+      {c.features.items.map((f) => (
+        <article class="card feature-card" data-spotlight>
+          <div class="feature-media"><Image src={img(f.img)} alt="" widths={[400, 720]} sizes="(max-width: 767px) 92vw, 380px" loading="lazy" /></div>
+          <h3 class="mt-6">{f.title}</h3>
+          <p class="mt-2">{f.text}</p>
+        </article>
+      ))}
+    </div>
+    <div class="mt-12 text-center" data-reveal>
+      <a class="link-arrow" href={href('features', lang)}>{c.features.cta}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-soft-grad">
+  <div class="container-x">
+    <SectionHeading title={c.apps.title} sub={c.apps.sub} />
+    <MobileApps lang={lang} />
+    <div class="mt-12 text-center" data-reveal>
+      <a class="link-arrow" href={href('mobile-app', lang)}>{c.apps.cta}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>
+    </div>
+  </div>
+</section>
+
+<section class="section dark-band">
+  <div class="dark-glow" aria-hidden="true"></div>
+  <div class="container-x relative">
+    <SectionHeading title={c.tools.title} dark />
+    <Marquee duration={38}>{c.tools.items.map((tool) => <span class="tool-pill"><i></i>{tool}</span>)}</Marquee>
+    <div class="h-4"></div>
+    <Marquee duration={48} reverse>{c.tools.items.map((tool) => <span class="tool-pill"><i></i>{tool}</span>)}</Marquee>
+    <h3 class="mt-20 text-center text-white" data-reveal>{c.tools.globeTitle}</h3>
+    <div class="mt-8 flex flex-wrap justify-center gap-3" data-stagger>
+      {c.tools.locations.map((loc) => (
+        <span class:list={['loc', loc === c.tools.hq && 'is-hq']}><span class="loc-pin"></span>{loc}{loc === c.tools.hq && ` · ${c.tools.hqLabel}`}</span>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x"><SectionHeading title={c.testimonials.title} /></div>
+  <Marquee duration={70}>
+    {c.testimonials.items.map((tm) => (
+      <figure class="tcard">
+        <blockquote>“{tm.quote}”</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3">
+          <span class="tcard-av">{tm.name[0]}</span>
+          <span><b class="block text-ink">{tm.name}</b><small class="text-muted">{c.testimonials.role}</small></span>
+        </figcaption>
+      </figure>
+    ))}
+  </Marquee>
+</section>
+
+<section class="section bg-soft-grad">
+  <div class="container-x">
+    <SectionHeading title={c.faq.title} />
+    <Faq items={c.faq.items} />
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x"><Stats items={c.stats} /></div>
+</section>
+
+<Cta lang={lang} />
