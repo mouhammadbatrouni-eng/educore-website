@@ -2,109 +2,127 @@
  {
   "img": "school-announcement.png",
   "label": {
-   "en": "Announcements"
+   "en": "Announcements",
+   "ar": "الإعلانات"
   }
  },
  {
   "img": "notifications.png",
   "label": {
-   "en": "Notifications"
+   "en": "Notifications",
+   "ar": "الإشعارات"
   }
  },
  {
   "img": "event.png",
   "label": {
-   "en": "Events"
+   "en": "Events",
+   "ar": "الفعاليات"
   }
  },
  {
   "img": "note.png",
   "label": {
-   "en": "Newsletter"
+   "en": "Newsletter",
+   "ar": "النشرة الإخبارية"
   }
  },
  {
   "img": "media.png",
   "label": {
-   "en": "Media"
+   "en": "Media",
+   "ar": "الوسائط"
   }
  },
  {
   "img": "note.png",
   "label": {
-   "en": "Notes"
+   "en": "Notes",
+   "ar": "الملاحظات"
   }
  },
  {
   "img": "online-class.png",
   "label": {
-   "en": "Online Class"
+   "en": "Online Class",
+   "ar": "الحصص الافتراضية"
   }
  },
  {
   "img": "resources.png",
   "label": {
-   "en": "Resources"
+   "en": "Resources",
+   "ar": "المصادر"
   }
  },
  {
   "img": "incident-report.png",
   "label": {
-   "en": "Incident Report"
+   "en": "Incident Report",
+   "ar": "تقارير الحوادث"
   }
  },
  {
   "img": "poll.png",
   "label": {
-   "en": "Polls"
+   "en": "Polls",
+   "ar": "استطلاعات الرأي"
   }
  },
  {
   "img": "survey.png",
   "label": {
-   "en": "Surveys"
+   "en": "Surveys",
+   "ar": "الاستبيانات"
   }
  },
  {
   "img": "agenda.png",
   "label": {
-   "en": "Agenda"
+   "en": "Agenda",
+   "ar": "جدول الأعمال"
   }
  },
  {
   "img": "exam.png",
   "label": {
-   "en": "Exams"
+   "en": "Exams",
+   "ar": "الاختبارات"
   }
  },
  {
   "img": "homework.png",
   "label": {
-   "en": "Homework"
+   "en": "Homework",
+   "ar": "الواجبات المنزلية"
   }
  },
  {
   "img": "activity.png",
   "label": {
-   "en": "Activity"
+   "en": "Activity",
+   "ar": "الأنشطة"
   }
  },
  {
   "img": "registration.png",
   "label": {
-   "en": "Registration"
+   "en": "Registration",
+   "ar": "التسجيل"
   }
  },
  {
   "img": "parent-controls.png",
   "label": {
-   "en": "Parent Controls"
+   "en": "Parent Controls",
+   "ar": "أدوات تحكم أولياء الأمور"
   }
  },
  {
   "img": "banners.png",
   "label": {
-   "en": "Banners"
+   "en": "Banners",
+   "ar": "اللافتات"
   }
  }
 ]

@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { checkDist, checkRedirects, resolveTarget, LEGACY_REDIRECTS } from './check-dist.mjs';
+import { checkDist, checkLanguagePairs, checkRedirects, resolveTarget, LEGACY_REDIRECTS } from './check-dist.mjs';
 
 function fixture(files) {
   const dir = mkdtempSync(join(tmpdir(), 'dist-'));
@@ -43,5 +43,12 @@ describe('checkRedirects', () => {
     ]);
     expect(checkRedirects({ redirects: all })).toEqual([]);
     expect(checkRedirects({ redirects: all.slice(1) })).toEqual(['missing redirect /educore-basic-module']);
+  });
+});
+
+describe('checkLanguagePairs', () => {
+  it('requires an Arabic twin for every English page and vice versa', () => {
+    const d = fixture({ 'index.html': '', 'ar.html': '', 'about.html': '', 'ar/school.html': '' });
+    expect(checkLanguagePairs(d).sort()).toEqual(['no Arabic version of /about', 'no English version of /ar/school']);
   });
 });

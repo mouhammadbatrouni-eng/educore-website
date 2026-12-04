@@ -111,6 +111,8 @@ img { max-width: 100%; height: auto; }
 /* Hidden only while JS motion is active; data-motion="none" (reduced motion or JS failure) shows everything. */
 :is([data-motion="full"], [data-motion="lite"]) :is([data-reveal], [data-split], [data-stagger] > *) { opacity: 0; }
 .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .14em; margin-bottom: -.14em; }
+/* Arabic has marks above and below letters: give the word mask more room so they are never clipped. */
+[dir="rtl"] .w { padding-block: .22em; margin-block: -.22em; }
 .w-i { display: inline-block; will-change: transform; }
 [data-motion="none"] *, [data-motion="none"] *::before, [data-motion="none"] *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; }
 

@@ -16,13 +16,8 @@ export const LEGACY_REDIRECTS = {
   'educore-communicator-module': '/modules-communication#communicator',
 };
 
-// Pages not built yet in this milestone: links to them are warnings, not errors. Shrinks to [] by milestone 3.
-export const PENDING = [
-  '/about', '/services', '/early-years', '/school', '/education-groups', '/features', '/modules',
-  '/modules-education', '/modules-operations', '/modules-hr', '/modules-erp', '/modules-communication',
-  '/modules-wellbeing', '/mobile-app', '/certificates', '/contact-us', '/get-started', '/registration',
-  '/terms', '/privacy', '/ar',
-];
+// Pages not built yet: links to them are warnings, not errors. Empty now that every page exists.
+export const PENDING = [];
 
 const walk = (dir) => readdirSync(dir).flatMap((n) => {
   const p = join(dir, n);
@@ -53,6 +48,18 @@ export function checkDist(dist, { pending = [] } = {}) {
   return { pages: pages.length, errors, warnings };
 }
 
+/** Every English page must have an Arabic twin under /ar (and vice versa). */
+export function checkLanguagePairs(dist) {
+  const pages = walk(dist).filter((f) => f.endsWith('.html')).map((f) => `/${relative(dist, f)}`.replace(/\.html$/, '').replace(/\/index$/, '') || '/');
+  const set = new Set(pages);
+  const errors = [];
+  for (const p of pages) {
+    const twin = p === '/ar' ? '/' : p.startsWith('/ar/') ? p.slice(3) : p === '/' ? '/ar' : `/ar${p}`;
+    if (!set.has(twin)) errors.push(`no ${p.startsWith('/ar') ? 'English' : 'Arabic'} version of ${p}`);
+  }
+  return errors;
+}
+
 export function checkRedirects(vercel) {
   const sources = new Set((vercel.redirects ?? []).map((r) => r.source));
   return Object.keys(LEGACY_REDIRECTS)
@@ -65,6 +72,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const { pages, errors, warnings } = checkDist(join(root, 'dist'), { pending: PENDING });
   errors.push(...checkRedirects(JSON.parse(readFileSync(join(root, 'vercel.json'), 'utf8'))));
+  errors.push(...checkLanguagePairs(join(root, 'dist')));
   console.log(`check-dist: ${pages} pages, ${errors.length} errors, ${warnings.length} links to pending pages`);
   for (const e of errors) console.error(`  ✗ ${e}`);
   process.exit(errors.length ? 1 : 0);

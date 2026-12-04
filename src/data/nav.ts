@@ -10,28 +10,28 @@ const SERVICE_KEYS = ['services', 'early-years', 'school', 'education-groups'];
 const MODULE_KEYS = ['modules', 'mobile-app', 'modules-education', 'modules-operations', 'modules-hr', 'modules-erp', 'modules-communication', 'modules-wellbeing'];
 
 export const NAV: NavItem[] = [
-  { key: 'index', label: { en: 'Home' }, match: ['index'] },
-  { key: 'about', label: { en: 'About' }, match: ['about'] },
+  { key: 'index', label: { en: 'Home', ar: 'الرئيسية' }, match: ['index'] },
+  { key: 'about', label: { en: 'About', ar: 'من نحن' }, match: ['about'] },
   {
-    key: 'services', label: { en: 'Services' }, match: SERVICE_KEYS, children: [
-      { key: 'early-years', label: { en: 'Early Years' }, desc: { en: 'Curriculum compass for nurseries & ECE' }, icon: 'baby' },
-      { key: 'school', label: { en: 'School' }, desc: { en: 'All-in-one school management system' }, icon: 'school' },
-      { key: 'education-groups', label: { en: 'Education Institution' }, desc: { en: 'Multi-school control for groups' }, icon: 'building' },
+    key: 'services', label: { en: 'Services', ar: 'الخدمات' }, match: SERVICE_KEYS, children: [
+      { key: 'early-years', label: { en: 'Early Years', ar: 'الطفولة المبكرة' }, desc: { en: 'Curriculum compass for nurseries & ECE', ar: 'بوصلة المناهج للحضانات ومراكز الطفولة المبكرة' }, icon: 'baby' },
+      { key: 'school', label: { en: 'School', ar: 'المدرسة' }, desc: { en: 'All-in-one school management system', ar: 'نظام متكامل لإدارة المدارس' }, icon: 'school' },
+      { key: 'education-groups', label: { en: 'Education Institution', ar: 'المؤسسات التعليمية' }, desc: { en: 'Multi-school control for groups', ar: 'إدارة مدارس متعددة للمجموعات التعليمية' }, icon: 'building' },
     ],
   },
-  { key: 'features', label: { en: 'Features' }, match: ['features'] },
+  { key: 'features', label: { en: 'Features', ar: 'المزايا' }, match: ['features'] },
   {
-    key: 'modules', label: { en: 'Modules' }, match: MODULE_KEYS, children: [
-      { key: 'modules-education', label: { en: 'Education' }, desc: { en: 'LMS, Early Years, IB, Attendance, Appointment, Analysis, Library, Digital Library, Timetable, ECA' }, icon: 'book' },
-      { key: 'modules-operations', label: { en: 'Operations' }, desc: { en: 'SIS, CRM, Admission, Workflow, Transport, Dismissal, Menu, Withdrawal, Report Center' }, icon: 'gear' },
-      { key: 'modules-hr', label: { en: 'HR' }, desc: { en: 'HRM, Recruitment, Payroll, Evaluation, AdminEvaluation, Teams' }, icon: 'team' },
-      { key: 'modules-erp', label: { en: 'ERP' }, desc: { en: 'Billing, Finance, Assets, Inventory, Payments, Budgets, Marketplace, External Operations' }, icon: 'db' },
-      { key: 'modules-communication', label: { en: 'Communication' }, desc: { en: 'Communicator, Alumni, Chat Monitor, EducoreParent, EducoreTeacher' }, icon: 'chat' },
-      { key: 'modules-wellbeing', label: { en: 'Well-being' }, desc: { en: 'Health, SEN, Concerns, SEP' }, icon: 'pulse' },
+    key: 'modules', label: { en: 'Modules', ar: 'الوحدات' }, match: MODULE_KEYS, children: [
+      { key: 'modules-education', label: { en: 'Education', ar: 'التعليم' }, desc: { en: 'LMS, Early Years, IB, Attendance, Appointment, Analysis, Library, Digital Library, Timetable, ECA', ar: 'LMS، الطفولة المبكرة، IB، الحضور، المواعيد، التحليل، المكتبة، المكتبة الرقمية، الجدول الدراسي، الأنشطة اللاصفية' }, icon: 'book' },
+      { key: 'modules-operations', label: { en: 'Operations', ar: 'العمليات' }, desc: { en: 'SIS, CRM, Admission, Workflow, Transport, Dismissal, Menu, Withdrawal, Report Center', ar: 'SIS، CRM، القبول، سير العمل، النقل، الانصراف، قائمة الطعام، الانسحاب، مركز التقارير' }, icon: 'gear' },
+      { key: 'modules-hr', label: { en: 'HR', ar: 'الموارد البشرية' }, desc: { en: 'HRM, Recruitment, Payroll, Evaluation, AdminEvaluation, Teams', ar: 'HRM، التوظيف، الرواتب، التقييم، تقييم الإدارة، فرق العمل' }, icon: 'team' },
+      { key: 'modules-erp', label: { en: 'ERP', ar: 'تخطيط موارد المؤسسة' }, desc: { en: 'Billing, Finance, Assets, Inventory, Payments, Budgets, Marketplace, External Operations', ar: 'الفوترة، المالية، الأصول، المخزون، المدفوعات، الميزانيات، المتجر، العمليات الخارجية' }, icon: 'db' },
+      { key: 'modules-communication', label: { en: 'Communication', ar: 'التواصل' }, desc: { en: 'Communicator, Alumni, Chat Monitor, EducoreParent, EducoreTeacher', ar: 'منصة التواصل، الخريجون، مراقبة المحادثات، EducoreParent، EducoreTeacher' }, icon: 'chat' },
+      { key: 'modules-wellbeing', label: { en: 'Well-being', ar: 'الرفاه' }, desc: { en: 'Health, SEN, Concerns, SEP', ar: 'الصحة، الاحتياجات الخاصة SEN، الملاحظات والشكاوى، SEP' }, icon: 'pulse' },
     ],
   },
-  { key: 'certificates', label: { en: 'Certifications' }, match: ['certificates'] },
-  { key: 'contact-us', label: { en: 'Contact' }, match: ['contact-us'] },
+  { key: 'certificates', label: { en: 'Certifications', ar: 'الشهادات' }, match: ['certificates'] },
+  { key: 'contact-us', label: { en: 'Contact', ar: 'تواصل معنا' }, match: ['contact-us'] },
 ];
 
 export const SIGN_IN: { url: string; icon: IconName; label: UIKey; sub: UIKey }[] = [
@@ -40,13 +40,13 @@ export const SIGN_IN: { url: string; icon: IconName; label: UIKey; sub: UIKey }[
 ];
 
 export const FOOTER_LINKS: { key: string; label: L }[] = [
-  { key: 'index', label: { en: 'Home' } },
-  { key: 'about', label: { en: 'About Us' } },
-  { key: 'services', label: { en: 'Services' } },
-  { key: 'features', label: { en: 'Features' } },
-  { key: 'modules', label: { en: 'Modules' } },
-  { key: 'terms', label: { en: 'Terms of Service' } },
-  { key: 'privacy', label: { en: 'Privacy & Policy' } },
+  { key: 'index', label: { en: 'Home', ar: 'الرئيسية' } },
+  { key: 'about', label: { en: 'About Us', ar: 'من نحن' } },
+  { key: 'services', label: { en: 'Services', ar: 'الخدمات' } },
+  { key: 'features', label: { en: 'Features', ar: 'المزايا' } },
+  { key: 'modules', label: { en: 'Modules', ar: 'الوحدات' } },
+  { key: 'terms', label: { en: 'Terms of Service', ar: 'شروط الخدمة' } },
+  { key: 'privacy', label: { en: 'Privacy & Policy', ar: 'سياسة الخصوصية' } },
 ];
 
 export const SOCIAL: { name: string; url: string; icon: BrandName }[] = [

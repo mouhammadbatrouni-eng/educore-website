@@ -1,165 +1,229 @@
 [
  {
   "title": {
-   "en": "Build Evaluation KPI"
+   "en": "Build Evaluation KPI",
+   "ar": "بناء مؤشرات الأداء الرئيسية KPI للتقييم"
   },
   "bullets": {
    "en": [
     "Set up and run KPIs designed around your school's objectives.",
     "Analyze and report how educational methods and staff perform.",
     "Receive analysis results through customizable KPI dashboards for decision-making."
+   ],
+   "ar": [
+    "أنشئ مؤشرات KPI مصمّمة حول أهداف مدرستك وطبّقها.",
+    "حلّل أداء الأساليب التعليمية والموظفين وأعدّ التقارير عنه.",
+    "احصل على نتائج التحليل عبر لوحات تحكم KPI قابلة للتخصيص تدعم اتخاذ القرار."
    ]
   },
   "subs": []
  },
  {
   "title": {
-   "en": "Record Staff Evaluation"
+   "en": "Record Staff Evaluation",
+   "ar": "تسجيل تقييم الموظفين"
   },
   "bullets": {
    "en": [
     "Structurally register evaluations of staff performance.",
     "Keep accurate, detailed records of feedback, achievements and improvements.",
     "Make evaluation processes uniform and transparent across the institution."
+   ],
+   "ar": [
+    "سجّل تقييمات أداء الموظفين بطريقة منظّمة.",
+    "احتفظ بسجلات دقيقة ومفصّلة للملاحظات والإنجازات وجوانب التحسين.",
+    "وحّد إجراءات التقييم واجعلها شفافة على مستوى المؤسسة."
    ]
   },
   "subs": []
  },
  {
   "title": {
-   "en": "Generate Employee Track"
+   "en": "Generate Employee Track",
+   "ar": "إنشاء سجل تطوّر الموظف"
   },
   "bullets": {
    "en": [
     "Monitor and observe employee performance and growth over time."
+   ],
+   "ar": [
+    "تابع أداء الموظف وتطوّره مع مرور الوقت."
    ]
   },
   "subs": []
  },
  {
   "title": {
-   "en": "Generate Evaluation Chart"
+   "en": "Generate Evaluation Chart",
+   "ar": "إنشاء مخطط التقييم"
   },
   "bullets": {
    "en": [
     "Show performance metrics by creating visual evaluation charts.",
     "Use charts in presentations and meetings to show trends and results."
+   ],
+   "ar": [
+    "اعرض مقاييس الأداء من خلال مخططات تقييم مرئية.",
+    "استخدم المخططات في العروض والاجتماعات لإبراز الاتجاهات والنتائج."
    ]
   },
   "subs": []
  },
  {
   "title": {
-   "en": "Transportation"
+   "en": "Transportation",
+   "ar": "النقل المدرسي"
   },
   "bullets": {
    "en": [
     "Handle school transportation logistics effectively.",
     "EducoreTransport keeps parents, schools, students & drivers connected through their daily commute for a safer bus ride."
+   ],
+   "ar": [
+    "أدِر عمليات النقل المدرسي بكفاءة.",
+    "يُبقي EducoreTransport أولياء الأمور والمدارس والطلاب والسائقين على تواصل طوال الرحلة اليومية، لرحلة حافلة أكثر أمانًا."
    ]
   },
   "subs": [
    {
     "title": {
-     "en": "Bus Tracking"
+     "en": "Bus Tracking",
+     "ar": "تتبّع الحافلات"
     },
     "text": {
-     "en": "Live tracking of your child’s movement in EducoreParent."
+     "en": "Live tracking of your child’s movement in EducoreParent.",
+     "ar": "تتبّع مباشر لتنقّل طفلك عبر تطبيق EducoreParent."
     }
    },
    {
     "title": {
-     "en": "Trip Notification"
+     "en": "Trip Notification",
+     "ar": "إشعار الرحلة"
     },
     "text": {
-     "en": "Parents can notify the bus if their child won’t take the trip."
+     "en": "Parents can notify the bus if their child won’t take the trip.",
+     "ar": "يمكن لأولياء الأمور إبلاغ الحافلة إذا لم يلتحق طفلهم بالرحلة."
     }
    },
    {
     "title": {
-     "en": "Pick & Drop"
+     "en": "Pick & Drop",
+     "ar": "الاصطحاب والتوصيل"
     },
     "text": {
-     "en": "Parents are notified before the drop or pick-up."
+     "en": "Parents are notified before the drop or pick-up.",
+     "ar": "يتلقى أولياء الأمور إشعارًا قبل التوصيل أو الاصطحاب."
     }
    },
    {
     "title": {
-     "en": "Child Boarding"
+     "en": "Child Boarding",
+     "ar": "صعود الطفل ونزوله"
     },
     "text": {
-     "en": "Instant on-boarding and off-boarding notifications."
+     "en": "Instant on-boarding and off-boarding notifications.",
+     "ar": "إشعارات فورية عند صعود الطفل إلى الحافلة ونزوله منها."
     }
    },
    {
     "title": {
-     "en": "Student Information"
+     "en": "Student Information",
+     "ar": "معلومات الطالب"
     },
     "text": {
-     "en": "Drivers & assistants get complete trip info and pick-and-drop order lists."
+     "en": "Drivers & assistants get complete trip info and pick-and-drop order lists.",
+     "ar": "يحصل السائقون والمرافقون على معلومات الرحلة كاملة وقوائم ترتيب الاصطحاب والتوصيل."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "Online Payment Gateway"
+   "en": "Online Payment Gateway",
+   "ar": "بوابة الدفع الإلكتروني"
   },
   "bullets": {
    "en": [
     "Safeguard online fee collection and other payments with secure transactions.",
     "Offer various payment methods for parents and guardians.",
     "Guarantee accurate financial operations with instant processing and reporting."
+   ],
+   "ar": [
+    "احمِ تحصيل الرسوم والمدفوعات الأخرى عبر الإنترنت بمعاملات آمنة.",
+    "وفّر خيارات دفع متعددة لأولياء الأمور.",
+    "اضمن دقة العمليات المالية بمعالجة وتقارير فورية."
    ]
   },
   "subs": []
  },
  {
   "title": {
-   "en": "Attendance Application for Staff"
+   "en": "Attendance Application for Staff",
+   "ar": "تطبيق حضور الموظفين"
   },
   "bullets": {
    "en": [
     "Make staff attendance management easier with a user-friendly app.",
     "Monitor arrival/departure times, leave requests and attendance patterns.",
     "Increase correctness and effectiveness in attendance reporting."
+   ],
+   "ar": [
+    "سهّل إدارة حضور الموظفين عبر تطبيق سهل الاستخدام.",
+    "تابع أوقات الحضور والانصراف وطلبات الإجازة وأنماط الحضور.",
+    "ارفع دقة تقارير الحضور وفعاليتها."
    ]
   },
   "subs": []
  },
  {
   "title": {
-   "en": "EducoreTeam Application"
+   "en": "EducoreTeam Application",
+   "ar": "تطبيق EducoreTeam"
   },
   "bullets": {
    "en": [
     "Easy internal communication and cooperation among staff.",
     "Share updates, files and messages between teams and departments.",
     "Promote teamwork and productivity with integrated tools."
+   ],
+   "ar": [
+    "تواصل داخلي وتعاون سلس بين الموظفين.",
+    "شارك التحديثات والملفات والرسائل بين الفرق والأقسام.",
+    "عزّز العمل الجماعي والإنتاجية بأدوات متكاملة."
    ]
   },
   "subs": []
  },
  {
   "title": {
-   "en": "Personalize Your Mobile Apps"
+   "en": "Personalize Your Mobile Apps",
+   "ar": "خصّص تطبيقاتك على الهاتف"
   },
   "bullets": {
    "en": [
     "Tailor mobile apps to your school’s branding & needs.",
     "Provide personalized experiences for students, parents and staff.",
     "Increase satisfaction and involvement by customizing your services."
+   ],
+   "ar": [
+    "صمّم تطبيقات الهاتف بما يناسب هوية مدرستك واحتياجاتها.",
+    "قدّم تجربة مخصّصة للطلاب وأولياء الأمور والموظفين.",
+    "ارفع مستوى الرضا والتفاعل من خلال تخصيص خدماتك."
    ]
   },
   "subs": []
  },
  {
   "title": {
-   "en": "Automated Timetables"
+   "en": "Automated Timetables",
+   "ar": "الجداول الدراسية الآلية"
   },
   "bullets": {
    "en": [
     "Still scheduling timetables manually? Educore automates class timetables across grades and classes with the Educore School Management System, and keeps everyone updated."
+   ],
+   "ar": [
+    "ما زلت تعدّ الجداول الدراسية يدويًا؟ يُنشئ نظام إديوكور لإدارة المدارس الجداول الدراسية آليًا لجميع الصفوف والشُّعب، ويُبقي الجميع على اطلاع دائم."
    ]
   },
   "subs": []

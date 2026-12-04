@@ -1,225 +1,270 @@
 [
  {
   "title": {
-   "en": "Comprehensive Student Information System"
+   "en": "Comprehensive Student Information System",
+   "ar": "نظام شامل لمعلومات الطلاب"
   },
   "items": [
    {
     "img": "student-profiles.png",
     "title": {
-     "en": "Student Profiles"
+     "en": "Student Profiles",
+     "ar": "ملفات الطلاب"
     },
     "text": {
-     "en": "Detailed records including personal information, academic history, attendance and health records."
+     "en": "Detailed records including personal information, academic history, attendance and health records.",
+     "ar": "سجلات مفصّلة تشمل البيانات الشخصية والسجل الأكاديمي والحضور والسجلات الصحية."
     }
    },
    {
     "img": "parent-portal.png",
     "title": {
-     "en": "Parent Portal"
+     "en": "Parent Portal",
+     "ar": "بوابة أولياء الأمور"
     },
     "text": {
-     "en": "Parents view grades, attendance and school announcements."
+     "en": "Parents view grades, attendance and school announcements.",
+     "ar": "يطّلع أولياء الأمور على الدرجات والحضور وإعلانات المدرسة."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "Efficient Administration Tools"
+   "en": "Efficient Administration Tools",
+   "ar": "أدوات إدارية فعّالة"
   },
   "items": [
    {
     "img": "automated-schedule.png",
     "title": {
-     "en": "Automated Scheduling"
+     "en": "Automated Scheduling",
+     "ar": "الجدولة الآلية"
     },
     "text": {
-     "en": "Create and manage class schedules, exams and events."
+     "en": "Create and manage class schedules, exams and events.",
+     "ar": "أنشئ جداول الحصص والاختبارات والفعاليات وأدِرها."
     }
    },
    {
     "img": "admission-management.png",
     "title": {
-     "en": "Admission Management"
+     "en": "Admission Management",
+     "ar": "إدارة القبول"
     },
     "text": {
-     "en": "A streamlined process for applications, enrollments and admissions."
+     "en": "A streamlined process for applications, enrollments and admissions.",
+     "ar": "إجراءات مبسّطة للطلبات والتسجيل والقبول."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "Academic Management"
+   "en": "Academic Management",
+   "ar": "الإدارة الأكاديمية"
   },
   "items": [
    {
     "img": "gradebook.png",
     "title": {
-     "en": "Gradebook"
+     "en": "Gradebook",
+     "ar": "سجل الدرجات"
     },
     "text": {
-     "en": "Grade entry, progress reports and report cards."
+     "en": "Grade entry, progress reports and report cards.",
+     "ar": "إدخال الدرجات وتقارير التقدّم والشهادات المدرسية."
     }
    },
    {
     "img": "curriculum-management.png",
     "title": {
-     "en": "Curriculum Management"
+     "en": "Curriculum Management",
+     "ar": "إدارة المنهج"
     },
     "text": {
-     "en": "Plan, manage and assess curriculum standards and lesson plans."
+     "en": "Plan, manage and assess curriculum standards and lesson plans.",
+     "ar": "خطّط لمعايير المنهج وخطط الدروس وأدِرها وقيّمها."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "Enhanced Communication Features"
+   "en": "Enhanced Communication Features",
+   "ar": "ميزات تواصل متقدّمة"
   },
   "items": [
    {
     "img": "messaging-system.png",
     "title": {
-     "en": "Messaging System"
+     "en": "Messaging System",
+     "ar": "نظام المراسلة"
     },
     "text": {
-     "en": "Direct communication between teachers, students and parents."
+     "en": "Direct communication between teachers, students and parents.",
+     "ar": "تواصل مباشر بين المعلمين والطلاب وأولياء الأمور."
     }
    },
    {
     "img": "announcements.png",
     "title": {
-     "en": "Announcements"
+     "en": "Announcements",
+     "ar": "الإعلانات"
     },
     "text": {
-     "en": "School-wide notifications and updates."
+     "en": "School-wide notifications and updates.",
+     "ar": "إشعارات وتحديثات على مستوى المدرسة."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "Detailed Attendance Tracking"
+   "en": "Detailed Attendance Tracking",
+   "ar": "تتبّع مفصّل للحضور"
   },
   "items": [
    {
     "img": "automated-attendance.png",
     "title": {
-     "en": "Automated Attendance"
+     "en": "Automated Attendance",
+     "ar": "الحضور الآلي"
     },
     "text": {
-     "en": "Real-time tracking of attendance and absence management."
+     "en": "Real-time tracking of attendance and absence management.",
+     "ar": "تتبّع فوري للحضور وإدارة الغياب."
     }
    },
    {
     "img": "reports-analytics.png",
     "title": {
-     "en": "Reports & Analytics"
+     "en": "Reports & Analytics",
+     "ar": "التقارير والتحليلات"
     },
     "text": {
-     "en": "Attendance insights and patterns at a glance."
+     "en": "Attendance insights and patterns at a glance.",
+     "ar": "مؤشرات الحضور وأنماطه في لمحة واحدة."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "Integrated Financial Management"
+   "en": "Integrated Financial Management",
+   "ar": "إدارة مالية متكاملة"
   },
   "items": [
    {
     "img": "fee-management.png",
     "title": {
-     "en": "Fee Management"
+     "en": "Fee Management",
+     "ar": "إدارة الرسوم"
     },
     "text": {
-     "en": "Manage tuition fees, track payments and generate invoices."
+     "en": "Manage tuition fees, track payments and generate invoices.",
+     "ar": "أدِر الرسوم الدراسية وتابع المدفوعات وأصدر الفواتير."
     }
    },
    {
     "img": "expense-tracking.png",
     "title": {
-     "en": "Expense Tracking"
+     "en": "Expense Tracking",
+     "ar": "تتبّع المصروفات"
     },
     "text": {
-     "en": "Record and manage school expenditures."
+     "en": "Record and manage school expenditures.",
+     "ar": "سجّل مصروفات المدرسة وأدِرها."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "Human Resource Management"
+   "en": "Human Resource Management",
+   "ar": "إدارة الموارد البشرية"
   },
   "items": [
    {
     "img": "staff-records.png",
     "title": {
-     "en": "Staff Records"
+     "en": "Staff Records",
+     "ar": "سجلات الموظفين"
     },
     "text": {
-     "en": "Teacher and staff profiles, contracts and payroll."
+     "en": "Teacher and staff profiles, contracts and payroll.",
+     "ar": "ملفات المعلمين والموظفين وعقودهم والرواتب."
     }
    },
    {
     "img": "performance-evaluations.png",
     "title": {
-     "en": "Performance Evaluations"
+     "en": "Performance Evaluations",
+     "ar": "تقييمات الأداء"
     },
     "text": {
-     "en": "Staff performance reviews and evaluations."
+     "en": "Staff performance reviews and evaluations.",
+     "ar": "مراجعات أداء الموظفين وتقييماتهم."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "LMS, Learning Management System"
+   "en": "LMS, Learning Management System",
+   "ar": "LMS، نظام إدارة التعلّم"
   },
   "items": [
    {
     "img": "online-classrooms.png",
     "title": {
-     "en": "Online Classrooms"
+     "en": "Online Classrooms",
+     "ar": "الفصول الافتراضية"
     },
     "text": {
-     "en": "Virtual learning and online course management."
+     "en": "Virtual learning and online course management.",
+     "ar": "تعلّم افتراضي وإدارة الدورات عبر الإنترنت."
     }
    },
    {
     "img": "performance-evaluations.png",
     "title": {
-     "en": "Assignments & Assessments"
+     "en": "Assignments & Assessments",
+     "ar": "الواجبات والتقييمات"
     },
     "text": {
-     "en": "Assign and grade student work."
+     "en": "Assign and grade student work.",
+     "ar": "كلّف الطلاب بالمهام وقيّم أعمالهم."
     }
    }
   ]
  },
  {
   "title": {
-   "en": "Data Security and Privacy"
+   "en": "Data Security and Privacy",
+   "ar": "أمن البيانات وخصوصيتها"
   },
   "items": [
    {
     "img": "secure-access.png",
     "title": {
-     "en": "Secure Access"
+     "en": "Secure Access",
+     "ar": "وصول آمن"
     },
     "text": {
-     "en": "Role-based access and protected sign-in for every user."
+     "en": "Role-based access and protected sign-in for every user.",
+     "ar": "صلاحيات وصول حسب الدور وتسجيل دخول محمي لكل مستخدم."
     }
    },
    {
     "img": "data-backup.png",
     "title": {
-     "en": "Data Backup"
+     "en": "Data Backup",
+     "ar": "النسخ الاحتياطي للبيانات"
     },
     "text": {
-     "en": "Reliable backups on enterprise-grade, ISO 27001 certified infrastructure."
+     "en": "Reliable backups on enterprise-grade, ISO 27001 certified infrastructure.",
+     "ar": "نسخ احتياطية موثوقة على بنية تحتية بمستوى المؤسسات حاصلة على شهادة ISO 27001."
     }
    }
   ]

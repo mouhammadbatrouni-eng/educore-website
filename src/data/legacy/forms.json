@@ -3,328 +3,428 @@
   {
    "icon": "book",
    "title": {
-    "en": "Education"
+    "en": "Education",
+    "ar": "التعليم"
    },
    "desc": {
-    "en": "LMS, Early Years, IB, Attendance, Appointment, Analysis, Library, Digital Library, Timetable, ECA"
+    "en": "LMS, Early Years, IB, Attendance, Appointment, Analysis, Library, Digital Library, Timetable, ECA",
+    "ar": "LMS، الطفولة المبكرة، IB، الحضور، المواعيد، التحليلات، المكتبة، المكتبة الرقمية، الجدول الدراسي، ECA"
    }
   },
   {
    "icon": "gear",
    "title": {
-    "en": "Operations"
+    "en": "Operations",
+    "ar": "العمليات"
    },
    "desc": {
-    "en": "SIS, CRM, Admission, Workflow, Transport, Dismissal, Menu, Withdrawal, Report Center"
+    "en": "SIS, CRM, Admission, Workflow, Transport, Dismissal, Menu, Withdrawal, Report Center",
+    "ar": "SIS، CRM، القبول، سير العمل، النقل، الانصراف، قائمة الطعام، الانسحاب، مركز التقارير"
    }
   },
   {
    "icon": "team",
    "title": {
-    "en": "HR"
+    "en": "HR",
+    "ar": "الموارد البشرية"
    },
    "desc": {
-    "en": "HRM, Recruitment, Payroll, Evaluation, AdminEvaluation, Teams"
+    "en": "HRM, Recruitment, Payroll, Evaluation, AdminEvaluation, Teams",
+    "ar": "HRM، التوظيف، الرواتب، التقييم، تقييم الإدارة، الفرق"
    }
   },
   {
    "icon": "db",
    "title": {
-    "en": "ERP"
+    "en": "ERP",
+    "ar": "تخطيط موارد المؤسسة"
    },
    "desc": {
-    "en": "Billing, Finance, Assets, Inventory, Payments, Budgets, Marketplace, External Operations"
+    "en": "Billing, Finance, Assets, Inventory, Payments, Budgets, Marketplace, External Operations",
+    "ar": "الفوترة، المالية، الأصول، المخزون، المدفوعات، الميزانيات، المتجر، العمليات الخارجية"
    }
   },
   {
    "icon": "chat",
    "title": {
-    "en": "Communication"
+    "en": "Communication",
+    "ar": "التواصل"
    },
    "desc": {
-    "en": "Communicator, Alumni, Chat Monitor, EducoreParent, EducoreTeacher"
+    "en": "Communicator, Alumni, Chat Monitor, EducoreParent, EducoreTeacher",
+    "ar": "المراسلات، الخريجون، مراقبة المحادثات، EducoreParent، EducoreTeacher"
    }
   },
   {
    "icon": "pulse",
    "title": {
-    "en": "Well-being"
+    "en": "Well-being",
+    "ar": "الرفاه"
    },
    "desc": {
-    "en": "Health, SEN, Concerns, SEP"
+    "en": "Health, SEN, Concerns, SEP",
+    "ar": "الصحة، SEN، المخاوف، SEP"
    }
   },
   {
    "icon": "spark",
    "title": {
-    "en": "EducoreAI"
+    "en": "EducoreAI",
+    "ar": "EducoreAI"
    },
    "desc": {
-    "en": "AI for lesson plans, activities, posts, translation and admissions"
+    "en": "AI for lesson plans, activities, posts, translation and admissions",
+    "ar": "ذكاء اصطناعي لخطط الدروس والأنشطة والمنشورات والترجمة والقبول"
    }
   },
   {
    "icon": "cloud",
    "title": {
-    "en": "Optional services"
+    "en": "Optional services",
+    "ar": "خدمات إضافية"
    },
    "desc": {
-    "en": "Private server, website integration, school-branded app"
+    "en": "Private server, website integration, school-branded app",
+    "ar": "خادم خاص، تكامل مع الموقع الإلكتروني، تطبيق بهوية المدرسة"
    }
   }
  ],
  "countries": [
   {
-   "en": "United Arab Emirates"
+   "en": "United Arab Emirates",
+   "ar": "الإمارات العربية المتحدة"
   },
   {
-   "en": "Saudi Arabia"
+   "en": "Saudi Arabia",
+   "ar": "المملكة العربية السعودية"
   },
   {
-   "en": "Qatar"
+   "en": "Qatar",
+   "ar": "قطر"
   },
   {
-   "en": "Kuwait"
+   "en": "Kuwait",
+   "ar": "الكويت"
   },
   {
-   "en": "Bahrain"
+   "en": "Bahrain",
+   "ar": "البحرين"
   },
   {
-   "en": "Oman"
+   "en": "Oman",
+   "ar": "عُمان"
   },
   {
-   "en": "Egypt"
+   "en": "Egypt",
+   "ar": "مصر"
   },
   {
-   "en": "Jordan"
+   "en": "Jordan",
+   "ar": "الأردن"
   },
   {
-   "en": "Lebanon"
+   "en": "Lebanon",
+   "ar": "لبنان"
   },
   {
-   "en": "Iraq"
+   "en": "Iraq",
+   "ar": "العراق"
   },
   {
-   "en": "Morocco"
+   "en": "Morocco",
+   "ar": "المغرب"
   },
   {
-   "en": "Algeria"
+   "en": "Algeria",
+   "ar": "الجزائر"
   },
   {
-   "en": "Tunisia"
+   "en": "Tunisia",
+   "ar": "تونس"
   },
   {
-   "en": "Libya"
+   "en": "Libya",
+   "ar": "ليبيا"
   },
   {
-   "en": "Sudan"
+   "en": "Sudan",
+   "ar": "السودان"
   },
   {
-   "en": "Yemen"
+   "en": "Yemen",
+   "ar": "اليمن"
   },
   {
-   "en": "Palestine"
+   "en": "Palestine",
+   "ar": "فلسطين"
   },
   {
-   "en": "Syria"
+   "en": "Syria",
+   "ar": "سوريا"
   },
   {
-   "en": "Turkey"
+   "en": "Turkey",
+   "ar": "تركيا"
   },
   {
-   "en": "Pakistan"
+   "en": "Pakistan",
+   "ar": "باكستان"
   },
   {
-   "en": "India"
+   "en": "India",
+   "ar": "الهند"
   },
   {
-   "en": "Bangladesh"
+   "en": "Bangladesh",
+   "ar": "بنغلاديش"
   },
   {
-   "en": "Sri Lanka"
+   "en": "Sri Lanka",
+   "ar": "سريلانكا"
   },
   {
-   "en": "Nepal"
+   "en": "Nepal",
+   "ar": "نيبال"
   },
   {
-   "en": "Afghanistan"
+   "en": "Afghanistan",
+   "ar": "أفغانستان"
   },
   {
-   "en": "Iran"
+   "en": "Iran",
+   "ar": "إيران"
   },
   {
-   "en": "Malaysia"
+   "en": "Malaysia",
+   "ar": "ماليزيا"
   },
   {
-   "en": "Indonesia"
+   "en": "Indonesia",
+   "ar": "إندونيسيا"
   },
   {
-   "en": "Singapore"
+   "en": "Singapore",
+   "ar": "سنغافورة"
   },
   {
-   "en": "Philippines"
+   "en": "Philippines",
+   "ar": "الفلبين"
   },
   {
-   "en": "Thailand"
+   "en": "Thailand",
+   "ar": "تايلاند"
   },
   {
-   "en": "Vietnam"
+   "en": "Vietnam",
+   "ar": "فيتنام"
   },
   {
-   "en": "China"
+   "en": "China",
+   "ar": "الصين"
   },
   {
-   "en": "Hong Kong"
+   "en": "Hong Kong",
+   "ar": "هونغ كونغ"
   },
   {
-   "en": "Japan"
+   "en": "Japan",
+   "ar": "اليابان"
   },
   {
-   "en": "South Korea"
+   "en": "South Korea",
+   "ar": "كوريا الجنوبية"
   },
   {
-   "en": "Australia"
+   "en": "Australia",
+   "ar": "أستراليا"
   },
   {
-   "en": "New Zealand"
+   "en": "New Zealand",
+   "ar": "نيوزيلندا"
   },
   {
-   "en": "United Kingdom"
+   "en": "United Kingdom",
+   "ar": "المملكة المتحدة"
   },
   {
-   "en": "Ireland"
+   "en": "Ireland",
+   "ar": "أيرلندا"
   },
   {
-   "en": "France"
+   "en": "France",
+   "ar": "فرنسا"
   },
   {
-   "en": "Germany"
+   "en": "Germany",
+   "ar": "ألمانيا"
   },
   {
-   "en": "Italy"
+   "en": "Italy",
+   "ar": "إيطاليا"
   },
   {
-   "en": "Spain"
+   "en": "Spain",
+   "ar": "إسبانيا"
   },
   {
-   "en": "Portugal"
+   "en": "Portugal",
+   "ar": "البرتغال"
   },
   {
-   "en": "Netherlands"
+   "en": "Netherlands",
+   "ar": "هولندا"
   },
   {
-   "en": "Belgium"
+   "en": "Belgium",
+   "ar": "بلجيكا"
   },
   {
-   "en": "Switzerland"
+   "en": "Switzerland",
+   "ar": "سويسرا"
   },
   {
-   "en": "Austria"
+   "en": "Austria",
+   "ar": "النمسا"
   },
   {
-   "en": "Sweden"
+   "en": "Sweden",
+   "ar": "السويد"
   },
   {
-   "en": "Norway"
+   "en": "Norway",
+   "ar": "النرويج"
   },
   {
-   "en": "Denmark"
+   "en": "Denmark",
+   "ar": "الدنمارك"
   },
   {
-   "en": "Finland"
+   "en": "Finland",
+   "ar": "فنلندا"
   },
   {
-   "en": "Poland"
+   "en": "Poland",
+   "ar": "بولندا"
   },
   {
-   "en": "Greece"
+   "en": "Greece",
+   "ar": "اليونان"
   },
   {
-   "en": "Cyprus"
+   "en": "Cyprus",
+   "ar": "قبرص"
   },
   {
-   "en": "Romania"
+   "en": "Romania",
+   "ar": "رومانيا"
   },
   {
-   "en": "Bulgaria"
+   "en": "Bulgaria",
+   "ar": "بلغاريا"
   },
   {
-   "en": "Hungary"
+   "en": "Hungary",
+   "ar": "المجر"
   },
   {
-   "en": "Czech Republic"
+   "en": "Czech Republic",
+   "ar": "جمهورية التشيك"
   },
   {
-   "en": "Ukraine"
+   "en": "Ukraine",
+   "ar": "أوكرانيا"
   },
   {
-   "en": "Russia"
+   "en": "Russia",
+   "ar": "روسيا"
   },
   {
-   "en": "Azerbaijan"
+   "en": "Azerbaijan",
+   "ar": "أذربيجان"
   },
   {
-   "en": "Kazakhstan"
+   "en": "Kazakhstan",
+   "ar": "كازاخستان"
   },
   {
-   "en": "Uzbekistan"
+   "en": "Uzbekistan",
+   "ar": "أوزبكستان"
   },
   {
-   "en": "Georgia"
+   "en": "Georgia",
+   "ar": "جورجيا"
   },
   {
-   "en": "Armenia"
+   "en": "Armenia",
+   "ar": "أرمينيا"
   },
   {
-   "en": "United States"
+   "en": "United States",
+   "ar": "الولايات المتحدة"
   },
   {
-   "en": "Canada"
+   "en": "Canada",
+   "ar": "كندا"
   },
   {
-   "en": "Mexico"
+   "en": "Mexico",
+   "ar": "المكسيك"
   },
   {
-   "en": "Brazil"
+   "en": "Brazil",
+   "ar": "البرازيل"
   },
   {
-   "en": "Argentina"
+   "en": "Argentina",
+   "ar": "الأرجنتين"
   },
   {
-   "en": "Chile"
+   "en": "Chile",
+   "ar": "تشيلي"
   },
   {
-   "en": "Colombia"
+   "en": "Colombia",
+   "ar": "كولومبيا"
   },
   {
-   "en": "Peru"
+   "en": "Peru",
+   "ar": "بيرو"
   },
   {
-   "en": "South Africa"
+   "en": "South Africa",
+   "ar": "جنوب أفريقيا"
   },
   {
-   "en": "Nigeria"
+   "en": "Nigeria",
+   "ar": "نيجيريا"
   },
   {
-   "en": "Kenya"
+   "en": "Kenya",
+   "ar": "كينيا"
   },
   {
-   "en": "Ghana"
+   "en": "Ghana",
+   "ar": "غانا"
   },
   {
-   "en": "Ethiopia"
+   "en": "Ethiopia",
+   "ar": "إثيوبيا"
   },
   {
-   "en": "Tanzania"
+   "en": "Tanzania",
+   "ar": "تنزانيا"
   },
   {
-   "en": "Uganda"
+   "en": "Uganda",
+   "ar": "أوغندا"
   },
   {
-   "en": "Rwanda"
+   "en": "Rwanda",
+   "ar": "رواندا"
   },
   {
-   "en": "Other"
+   "en": "Other",
+   "ar": "أخرى"
   }
  ]
 }

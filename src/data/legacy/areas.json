@@ -2,20 +2,23 @@
  {
   "key": "education",
   "name": {
-   "en": "Education"
+   "en": "Education",
+   "ar": "التعليم"
   },
   "color": "#00A9E6",
   "icon": "book",
   "img": "academic-module.png",
   "lead": {
-   "en": "Everything teachers and academic leaders use every day: learning, early years, attendance, appointments, results, library, timetables and extracurricular activities."
+   "en": "Everything teachers and academic leaders use every day: learning, early years, attendance, appointments, results, library, timetables and extracurricular activities.",
+   "ar": "كل ما يحتاجه المعلمون والقيادات الأكاديمية يوميًا: التعلّم، والطفولة المبكرة، والحضور، والمواعيد، والنتائج، والمكتبة، والجدول الدراسي، والأنشطة اللاصفية."
   },
   "modules": [
    {
     "id": "lms",
     "name": "EducoreLMS",
     "desc": {
-     "en": "Curriculum, lessons, assignments and assessments."
+     "en": "Curriculum, lessons, assignments and assessments.",
+     "ar": "المنهج والدروس والواجبات والتقييمات."
     },
     "icon": "book",
     "details": {
@@ -29,6 +32,17 @@
       "Grade weighting",
       "Academic reports and report cards",
       "Exam groups and types"
+     ],
+     "ar": [
+      "المشاريع",
+      "إدارة المنهج",
+      "إدارة المقررات والدروس",
+      "خطط الدروس والخطط الأسبوعية",
+      "الاختبارات والتقييمات",
+      "الواجبات والفروض المنزلية",
+      "أوزان الدرجات",
+      "التقارير الأكاديمية والشهادات المدرسية",
+      "مجموعات الاختبارات وأنواعها"
      ]
     },
     "img": "learning-management-system.png",
@@ -39,7 +53,8 @@
     "id": "ey",
     "name": "EducoreEY",
     "desc": {
-     "en": "Early years observations, learning objectives, journals and reports."
+     "en": "Early years observations, learning objectives, journals and reports.",
+     "ar": "ملاحظات الطفولة المبكرة وأهداف التعلّم وسجلات التعلّم والتقارير."
     },
     "icon": "baby",
     "details": {
@@ -55,6 +70,19 @@
       "Monthly observations",
       "Curriculum builder",
       "Create and assign activities"
+     ],
+     "ar": [
+      "تقرير تغطية التقييم والمقارنة بين الفصول الدراسية",
+      "متابعة أهداف التعلّم",
+      "المنهج ومجالات التعلّم وجوانبه (EYFS ومونتيسوري وغيرها)",
+      "تحديد الأهداف ومستويات التحصيل",
+      "تسجيل الملاحظات",
+      "إعداد تحليل الفجوات",
+      "سجلات التعلّم",
+      "التقارير الأكاديمية",
+      "الملاحظات الشهرية",
+      "منشئ المناهج",
+      "إنشاء الأنشطة وإسنادها"
      ]
     },
     "img": "observations.png",
@@ -65,7 +93,8 @@
     "id": "ib",
     "name": "EducoreIB",
     "desc": {
-     "en": "International Baccalaureate (IB) curriculum support."
+     "en": "International Baccalaureate (IB) curriculum support.",
+     "ar": "دعم منهج البكالوريا الدولية (IB)."
     },
     "icon": "globe",
     "details": null,
@@ -77,7 +106,8 @@
     "id": "attendance",
     "name": "EducoreAttendance",
     "desc": {
-     "en": "Student attendance, absences, lateness and reports."
+     "en": "Student attendance, absences, lateness and reports.",
+     "ar": "حضور الطلاب والغياب والتأخر والتقارير."
     },
     "icon": "check",
     "details": null,
@@ -89,7 +119,8 @@
     "id": "appointment",
     "name": "EducoreAppointment",
     "desc": {
-     "en": "Appointment scheduling and coordination."
+     "en": "Appointment scheduling and coordination.",
+     "ar": "جدولة المواعيد وتنسيقها."
     },
     "icon": "calendar",
     "details": null,
@@ -101,7 +132,8 @@
     "id": "analysis",
     "name": "EducoreAnalysis",
     "desc": {
-     "en": "Academic performance analysis and reports."
+     "en": "Academic performance analysis and reports.",
+     "ar": "تحليل الأداء الأكاديمي والتقارير."
     },
     "icon": "chart",
     "details": {
@@ -115,6 +147,17 @@
       "Gap analysis and cohort analysis",
       "3-year comparative analysis by class and by student",
       "Same-year term performance"
+     ],
+     "ar": [
+      "سجلات الدرجات وتقرير المعلم",
+      "نماذج المتابعة",
+      "برنامج التقييم ونسب الدرجات",
+      "الدرجات والتحليلات",
+      "التقارير الأكاديمية",
+      "سلالم التقدير",
+      "تحليل الفجوات وتحليل الدفعات",
+      "تحليل مقارن لثلاث سنوات حسب الصف والطالب",
+      "الأداء بين الفصول الدراسية في العام نفسه"
      ]
     },
     "img": "educore-performance-module.png",
@@ -125,7 +168,8 @@
     "id": "library",
     "name": "EducoreLibrary",
     "desc": {
-     "en": "Book lending and returns."
+     "en": "Book lending and returns.",
+     "ar": "إعارة الكتب وإرجاعها."
     },
     "icon": "book",
     "details": {
@@ -133,6 +177,11 @@
       "Books management",
       "Book lending",
       "Return notifications"
+     ],
+     "ar": [
+      "إدارة الكتب",
+      "إعارة الكتب",
+      "تنبيهات الإرجاع"
      ]
     },
     "img": null,
@@ -143,7 +192,8 @@
     "id": "digitallibrary",
     "name": "EducoreDigitalLibrary",
     "desc": {
-     "en": "Digital resources organised by categories, sub-categories and activities."
+     "en": "Digital resources organised by categories, sub-categories and activities.",
+     "ar": "موارد رقمية منظّمة حسب الفئات والفئات الفرعية والأنشطة."
     },
     "icon": "layers",
     "details": {
@@ -151,6 +201,11 @@
       "Digital library list",
       "Categories and sub-categories",
       "Activities"
+     ],
+     "ar": [
+      "قائمة المكتبة الرقمية",
+      "الفئات والفئات الفرعية",
+      "الأنشطة"
      ]
     },
     "img": null,
@@ -161,7 +216,8 @@
     "id": "timetable",
     "name": "EducoreTimetable",
     "desc": {
-     "en": "Class, teacher and room timetable scheduling."
+     "en": "Class, teacher and room timetable scheduling.",
+     "ar": "إعداد الجدول الدراسي للصفوف والمعلمين والقاعات."
     },
     "icon": "calendar",
     "details": {
@@ -171,6 +227,13 @@
       "Match teachers and rooms to each course",
       "Timetables available in the Educore mobile app",
       "Period types and automatic timetable generation"
+     ],
+     "ar": [
+      "مخططات أسبوعية للمواد لكل صف",
+      "توزيع الدروس على حصص محددة",
+      "ربط المعلمين والقاعات بكل مقرر",
+      "الجدول الدراسي متاح في تطبيق إديوكور للجوال",
+      "أنواع الحصص وإنشاء الجدول تلقائيًا"
      ]
     },
     "img": "timetable-mangement.png",
@@ -181,7 +244,8 @@
     "id": "eca",
     "name": "EducoreECA",
     "desc": {
-     "en": "Extracurricular activities, clubs and participation."
+     "en": "Extracurricular activities, clubs and participation.",
+     "ar": "الأنشطة اللاصفية والأندية والمشاركة."
     },
     "icon": "award",
     "details": {
@@ -190,6 +254,12 @@
       "Set up fees and schedules",
       "Student registration",
       "Compliant invoices"
+     ],
+     "ar": [
+      "صمّم أنشطتك اللاصفية",
+      "حدّد الرسوم والمواعيد",
+      "تسجيل الطلاب",
+      "فواتير متوافقة مع الأنظمة"
      ]
     },
     "img": null,
@@ -201,20 +271,23 @@
  {
   "key": "operations",
   "name": {
-   "en": "Operations"
+   "en": "Operations",
+   "ar": "العمليات"
   },
   "color": "#6A3FD0",
   "icon": "gear",
   "img": "school-operations.png",
   "lead": {
-   "en": "The daily running of the school: student records, enquiries and admissions, approvals, transport, dismissal, menus, withdrawals and reports."
+   "en": "The daily running of the school: student records, enquiries and admissions, approvals, transport, dismissal, menus, withdrawals and reports.",
+   "ar": "التشغيل اليومي للمدرسة: سجلات الطلاب، والاستفسارات والقبول والتسجيل، والموافقات، والنقل، والانصراف، وقوائم الطعام، والانسحاب، والتقارير."
   },
   "modules": [
    {
     "id": "sis",
     "name": "EducoreSIS",
     "desc": {
-     "en": "Student information, classes, registrations and school records."
+     "en": "Student information, classes, registrations and school records.",
+     "ar": "معلومات الطلاب والصفوف والتسجيل وسجلات المدرسة."
     },
     "icon": "id",
     "details": {
@@ -232,6 +305,21 @@
       "Merge classes",
       "Roles",
       "Alumni students and media download"
+     ],
+     "ar": [
+      "إعداد المدرسة: الفروع والمراحل الدراسية والفصول والمواعيد",
+      "مجموعات الرسوم",
+      "ملفات أولياء الأمور والأبناء مع بيانات الاتصال وصلات القرابة",
+      "التسجيل في الصفوف والمراحل الدراسية",
+      "إدارة الصفوف: المعلمون وأعداد الطلاب والتقدّم",
+      "تقارير إدارية عن الحضور والأداء والمالية",
+      "ملفات مبسّطة للموظفين",
+      "فترات التسجيل",
+      "ترفيع الطلاب والتسريع",
+      "إسناد المواد الاختيارية",
+      "دمج الصفوف",
+      "الأدوار",
+      "الطلاب الخريجون وتنزيل الوسائط"
      ]
     },
     "img": "basic-modules.png",
@@ -242,7 +330,8 @@
     "id": "crm",
     "name": "EducoreCRM",
     "desc": {
-     "en": "Leads, enquiries, referrals and follow-ups."
+     "en": "Leads, enquiries, referrals and follow-ups.",
+     "ar": "العملاء المحتملون والاستفسارات والإحالات والمتابعة."
     },
     "icon": "funnel",
     "details": {
@@ -255,6 +344,16 @@
       "Email templates and email automation",
       "Mass mailing",
       "Walk-ins and Educore Forms"
+     ],
+     "ar": [
+      "التعرّف على العميل (KYC) والجولات المدرسية (المحجوزة والمنفّذة)",
+      "أسباب عدم التسجيل",
+      "إدارة العملاء المحتملين",
+      "الإحالات ومصادر الاستفسارات",
+      "استفسارات وسائل التواصل الاجتماعي: Facebook وInstagram وSnapchat وX وLinkedIn",
+      "قوالب البريد الإلكتروني وأتمتته",
+      "المراسلات الجماعية",
+      "الزيارات المباشرة ونماذج إديوكور"
      ]
     },
     "img": "educore-crm-module.png",
@@ -265,7 +364,8 @@
     "id": "admission",
     "name": "EducoreAdmission",
     "desc": {
-     "en": "Applications, admission tasks, documents and enrolment."
+     "en": "Applications, admission tasks, documents and enrolment.",
+     "ar": "الطلبات ومهام القبول والمستندات والتسجيل."
     },
     "icon": "form",
     "details": {
@@ -275,6 +375,13 @@
       "Add tasks to each application",
       "Track required data and documents",
       "Register students online and convert leads into registrations"
+     ],
+     "ar": [
+      "أسئلة القبول ومرفقات نموذج القبول",
+      "إدارة طلبات القبول",
+      "إضافة مهام لكل طلب",
+      "متابعة البيانات والمستندات المطلوبة",
+      "تسجيل الطلاب إلكترونيًا وتحويل العملاء المحتملين إلى تسجيلات"
      ]
     },
     "img": "educore-admission-workflow.png",
@@ -285,7 +392,8 @@
     "id": "workflow",
     "name": "EducoreWorkflow",
     "desc": {
-     "en": "Staff requests, routing, approvals and status tracking."
+     "en": "Staff requests, routing, approvals and status tracking.",
+     "ar": "طلبات الموظفين وتوجيهها والموافقات ومتابعة حالتها."
     },
     "icon": "flow",
     "details": {
@@ -294,6 +402,12 @@
       "Request types: HR, inventory and more",
       "Build approval workflows",
       "Tracking dashboard for request status"
+     ],
+     "ar": [
+      "مجموعات الموظفين",
+      "أنواع الطلبات: الموارد البشرية والمخزون وغيرها",
+      "بناء مسارات الموافقة",
+      "لوحة تحكم لمتابعة حالة الطلبات"
      ]
     },
     "img": "educore-workflow-module.png",
@@ -304,7 +418,8 @@
     "id": "transport",
     "name": "EducoreTransport",
     "desc": {
-     "en": "Transport routes, bus assignments and transport updates."
+     "en": "Transport routes, bus assignments and transport updates.",
+     "ar": "خطوط النقل وتوزيع الحافلات وتحديثات النقل."
     },
     "icon": "bus",
     "details": {
@@ -315,6 +430,14 @@
       "GPS tracking of buses (requires tracking hardware)",
       "Parents notified on boarding and drop-off",
       "Live bus tracking in EducoreParent"
+     ],
+     "ar": [
+      "تقرير قائمة الحافلات",
+      "إدارة الحافلات",
+      "إسناد الموظفين والرحلات والطلاب",
+      "تتبّع الحافلات عبر GPS (يتطلب أجهزة تتبّع)",
+      "إشعار أولياء الأمور عند الصعود والنزول",
+      "تتبّع مباشر للحافلات في EducoreParent"
      ]
     },
     "img": "educore-transport-module.png",
@@ -325,7 +448,8 @@
     "id": "dismissal",
     "name": "EducoreDismissal",
     "desc": {
-     "en": "Student pick-up/drop-off coordination and dismissal records."
+     "en": "Student pick-up/drop-off coordination and dismissal records.",
+     "ar": "تنسيق استلام الطلاب وتوصيلهم وسجلات الانصراف."
     },
     "icon": "users",
     "details": {
@@ -334,6 +458,12 @@
       "The gate is notified automatically",
       "Monitor requests live",
       "Dismissal records"
+     ],
+     "ar": [
+      "أولياء الأمور يرسلون طلبات الاستلام والتوصيل",
+      "إشعار البوابة تلقائيًا",
+      "متابعة الطلبات لحظيًا",
+      "سجلات الانصراف"
      ]
     },
     "img": "educore-pick-drop-module.png",
@@ -344,7 +474,8 @@
     "id": "menu",
     "name": "EducoreMenu",
     "desc": {
-     "en": "School menu planning and publishing."
+     "en": "School menu planning and publishing.",
+     "ar": "تخطيط قوائم الطعام المدرسية ونشرها."
     },
     "icon": "form",
     "details": {
@@ -352,6 +483,11 @@
       "Menu items",
       "Allergies list",
       "Meal calendar: breakfast, AM snack, lunch and PM snack"
+     ],
+     "ar": [
+      "أصناف القائمة",
+      "قائمة الحساسية",
+      "تقويم الوجبات: الإفطار ووجبة خفيفة صباحية والغداء ووجبة خفيفة مسائية"
      ]
     },
     "img": null,
@@ -362,7 +498,8 @@
     "id": "withdrawal",
     "name": "EducoreWithdrawal",
     "desc": {
-     "en": "Student withdrawal requests, approvals and setup."
+     "en": "Student withdrawal requests, approvals and setup.",
+     "ar": "طلبات انسحاب الطلاب والموافقات والإعدادات."
     },
     "icon": "arrow",
     "details": {
@@ -370,6 +507,11 @@
       "Withdrawal requests view",
       "Withdrawal manager",
       "Withdrawal setup"
+     ],
+     "ar": [
+      "عرض طلبات الانسحاب",
+      "إدارة الانسحاب",
+      "إعدادات الانسحاب"
      ]
     },
     "img": null,
@@ -380,7 +522,8 @@
     "id": "reportcenter",
     "name": "EducoreReportCenter",
     "desc": {
-     "en": "HR, admin, attendance, financial, VAT, accounting and academic reports in one place."
+     "en": "HR, admin, attendance, financial, VAT, accounting and academic reports in one place.",
+     "ar": "تقارير الموارد البشرية والإدارة والحضور والمالية وضريبة القيمة المضافة والمحاسبة والتقارير الأكاديمية في مكان واحد."
     },
     "icon": "chart",
     "details": {
@@ -390,6 +533,13 @@
       "Attendance reports",
       "Financial, VAT and accounting reports",
       "Academic reports"
+     ],
+     "ar": [
+      "تقارير الموارد البشرية",
+      "التقارير الإدارية",
+      "تقارير الحضور",
+      "التقارير المالية والمحاسبية وتقارير ضريبة القيمة المضافة",
+      "التقارير الأكاديمية"
      ]
     },
     "img": null,
@@ -401,20 +551,23 @@
  {
   "key": "hr",
   "name": {
-   "en": "HR"
+   "en": "HR",
+   "ar": "الموارد البشرية"
   },
   "color": "#B43BEF",
   "icon": "team",
   "img": "HRM-module.png",
   "lead": {
-   "en": "Your staff from hiring to payroll: records, recruitment, payroll, evaluation and the staff team app."
+   "en": "Your staff from hiring to payroll: records, recruitment, payroll, evaluation and the staff team app.",
+   "ar": "كادرك من التوظيف حتى الرواتب: السجلات، والتوظيف، والرواتب، والتقييم، وتطبيق فريق العمل."
   },
   "modules": [
    {
     "id": "hrm",
     "name": "EducoreHRM",
     "desc": {
-     "en": "Employee profiles, attendance, HR records and reports."
+     "en": "Employee profiles, attendance, HR records and reports.",
+     "ar": "ملفات الموظفين والحضور وسجلات الموارد البشرية والتقارير."
     },
     "icon": "id",
     "details": {
@@ -428,6 +581,17 @@
       "EducoreAttendance staff app: check in by QR code or proximity card, linked to HR and payroll",
       "HR reports and HR demographics",
       "Employee notifications"
+     ],
+     "ar": [
+      "صلاحيات المستخدمين",
+      "إسناد الصفوف",
+      "الموظفون في إجازة",
+      "سياسات الحضور",
+      "ملفات شاملة للموظفين",
+      "حضور الموظفين",
+      "تطبيق EducoreAttendance للموظفين: تسجيل الحضور برمز QR أو بطاقة التقارب، مرتبط بالموارد البشرية والرواتب",
+      "تقارير الموارد البشرية والتركيبة السكانية للموظفين",
+      "إشعارات الموظفين"
      ]
     },
     "img": null,
@@ -438,7 +602,8 @@
     "id": "recruitment",
     "name": "EducoreRecruitment",
     "desc": {
-     "en": "Publish vacancies and receive applicant submissions."
+     "en": "Publish vacancies and receive applicant submissions.",
+     "ar": "نشر الوظائف الشاغرة واستقبال طلبات المتقدمين."
     },
     "icon": "users",
     "details": {
@@ -447,6 +612,12 @@
       "Vacancies by role, grade and subject",
       "Filter applicants by required criteria",
       "Recruitment tasks and email communication"
+     ],
+     "ar": [
+      "بوابة تقديم إلكترونية مرتبطة بإديوكور",
+      "الوظائف الشاغرة حسب الدور والمرحلة والمادة",
+      "تصفية المتقدمين وفق المعايير المطلوبة",
+      "مهام التوظيف والتواصل عبر البريد الإلكتروني"
      ]
     },
     "img": null,
@@ -457,7 +628,8 @@
     "id": "payroll",
     "name": "EducorePayroll",
     "desc": {
-     "en": "Payroll periods, leave, deductions, loans and end-of-service calculations."
+     "en": "Payroll periods, leave, deductions, loans and end-of-service calculations.",
+     "ar": "فترات الرواتب والإجازات والاستقطاعات والقروض وحساب مكافأة نهاية الخدمة."
     },
     "icon": "card",
     "details": {
@@ -471,6 +643,17 @@
       "Pay slips",
       "Monthly payroll",
       "Early tuition repayments"
+     ],
+     "ar": [
+      "فترات الإقفال",
+      "الإجازات والغياب",
+      "البدلات والاستقطاعات والقروض",
+      "حساب مكافأة نهاية الخدمة",
+      "تقرير WPS SIF",
+      "حساب التأمينات الاجتماعية GOSI لمدارس المملكة العربية السعودية",
+      "قسائم الرواتب",
+      "الرواتب الشهرية",
+      "السداد المبكر للرسوم الدراسية"
      ]
     },
     "img": null,
@@ -481,7 +664,8 @@
     "id": "evaluation",
     "name": "EducoreEvaluation",
     "desc": {
-     "en": "Staff evaluations and performance reports."
+     "en": "Staff evaluations and performance reports.",
+     "ar": "تقييم الموظفين وتقارير الأداء."
     },
     "icon": "award",
     "details": {
@@ -490,6 +674,12 @@
       "Record staff evaluations",
       "Generate employee track",
       "Generate evaluation charts"
+     ],
+     "ar": [
+      "بناء مؤشرات KPI للتقييم",
+      "تسجيل تقييمات الموظفين",
+      "إعداد سجل متابعة الموظف",
+      "إعداد مخططات التقييم"
      ]
     },
     "img": null,
@@ -500,7 +690,8 @@
     "id": "adminevaluation",
     "name": "EducoreAdminEvaluation",
     "desc": {
-     "en": "Evaluation of administrative staff with KPIs and employee tracking."
+     "en": "Evaluation of administrative staff with KPIs and employee tracking.",
+     "ar": "تقييم الكادر الإداري بمؤشرات KPI ومتابعة الموظفين."
     },
     "icon": "target",
     "details": {
@@ -508,6 +699,11 @@
       "Build evaluation KPIs",
       "Record staff evaluations",
       "Generate employee track"
+     ],
+     "ar": [
+      "بناء مؤشرات KPI للتقييم",
+      "تسجيل تقييمات الموظفين",
+      "إعداد سجل متابعة الموظف"
      ]
     },
     "img": null,
@@ -518,7 +714,8 @@
     "id": "teams",
     "name": "EducoreTeams",
     "desc": {
-     "en": "Staff communication and leave requests."
+     "en": "Staff communication and leave requests.",
+     "ar": "التواصل مع الموظفين وطلبات الإجازة."
     },
     "icon": "team",
     "details": {
@@ -526,6 +723,11 @@
       "Communicate with staff and messaging",
       "Leave requests and tracking",
       "Personalized QR code for attendance (requires EducorePayroll)"
+     ],
+     "ar": [
+      "التواصل مع الموظفين والمراسلات",
+      "طلبات الإجازة ومتابعتها",
+      "رمز QR شخصي لتسجيل الحضور (يتطلب EducorePayroll)"
      ]
     },
     "img": "educore-module-mobile-app.png",
@@ -537,20 +739,23 @@
  {
   "key": "erp",
   "name": {
-   "en": "ERP"
+   "en": "ERP",
+   "ar": "تخطيط موارد المؤسسة"
   },
   "color": "#E0249A",
   "icon": "db",
   "img": "educore-finance-module.png",
   "lead": {
-   "en": "The school’s resources and money: billing with ZATCA e-invoicing, accounts, assets, inventory, payments, budgets, the school marketplace and external sales."
+   "en": "The school’s resources and money: billing with ZATCA e-invoicing, accounts, assets, inventory, payments, budgets, the school marketplace and external sales.",
+   "ar": "موارد المدرسة وأموالها: الفوترة مع الفوترة الإلكترونية من هيئة الزكاة والضريبة والجمارك ZATCA، والحسابات، والأصول، والمخزون، والمدفوعات، والميزانيات، ومتجر المدرسة، والمبيعات الخارجية."
   },
   "modules": [
    {
     "id": "billing",
     "name": "EducoreBilling",
     "desc": {
-     "en": "Invoices, receipts, balances and statements."
+     "en": "Invoices, receipts, balances and statements.",
+     "ar": "الفواتير والإيصالات والأرصدة وكشوف الحساب."
     },
     "icon": "form",
     "details": {
@@ -565,6 +770,18 @@
       "Statement of accounts",
       "Services and service bundles",
       "Fee structure, discounts and term fee policies"
+     ],
+     "ar": [
+      "فاتورة التسجيل المبدئية وفواتير التسجيل وفوترة الخدمات",
+      "التسجيل الجماعي وتغيير الصف",
+      "الفوترة الإلكترونية في السعودية عبر هيئة الزكاة والضريبة والجمارك ZATCA",
+      "هيكل رسوم الخدمات والفصول الدراسية",
+      "فواتير التسجيل وفوترة الخدمات",
+      "الإيصالات",
+      "تقارير الأرصدة",
+      "كشوف الحساب",
+      "الخدمات وباقات الخدمات",
+      "هيكل الرسوم والخصومات وسياسات رسوم الفصول"
      ]
     },
     "img": "educore-billing-module.png",
@@ -575,7 +792,8 @@
     "id": "finance",
     "name": "EducoreFinance",
     "desc": {
-     "en": "Expenses, accounts, journals, bank records and VAT reports."
+     "en": "Expenses, accounts, journals, bank records and VAT reports.",
+     "ar": "المصروفات والحسابات والقيود والسجلات البنكية وتقارير ضريبة القيمة المضافة."
     },
     "icon": "wallet",
     "details": {
@@ -591,6 +809,19 @@
       "Multi-payments and multi-expenses",
       "Cheque replacement and bank reconciliation",
       "Purchase orders, tax purchases and tax debit notes"
+     ],
+     "ar": [
+      "المشتريات",
+      "سندات القيد",
+      "الموردون والمصروفات والمدفوعات",
+      "الإيصالات والبنوك",
+      "تقارير ضريبة القيمة المضافة",
+      "ميزان المراجعة والميزانية العمومية وقائمة الدخل",
+      "دليل الحسابات ومراكز التكلفة",
+      "العهدة النقدية والمصروفات المباشرة والنقدية",
+      "مدفوعات ومصروفات متعددة",
+      "استبدال الشيكات والتسوية البنكية",
+      "أوامر الشراء والمشتريات الخاضعة للضريبة وإشعارات الخصم الضريبية"
      ]
     },
     "img": null,
@@ -601,7 +832,8 @@
     "id": "assets",
     "name": "EducoreAssets",
     "desc": {
-     "en": "Asset management and tracking."
+     "en": "Asset management and tracking.",
+     "ar": "إدارة الأصول ومتابعتها."
     },
     "icon": "layers",
     "details": {
@@ -610,6 +842,12 @@
       "Depreciation schemes",
       "Automatic depreciation journal vouchers",
       "Track depreciation"
+     ],
+     "ar": [
+      "تعريف الأصول",
+      "أنظمة الإهلاك",
+      "سندات قيد الإهلاك التلقائية",
+      "متابعة الإهلاك"
      ]
     },
     "img": null,
@@ -620,7 +858,8 @@
     "id": "inventory",
     "name": "EducoreInventory",
     "desc": {
-     "en": "Inventory and stock records."
+     "en": "Inventory and stock records.",
+     "ar": "المخزون وسجلات الأصناف."
     },
     "icon": "box",
     "details": {
@@ -629,6 +868,12 @@
       "Track item movement",
       "Item transfers",
       "Item consumption and costs"
+     ],
+     "ar": [
+      "تعريف المستودعات",
+      "تتبّع حركة الأصناف",
+      "تحويل الأصناف",
+      "استهلاك الأصناف وتكاليفها"
      ]
     },
     "img": null,
@@ -639,7 +884,8 @@
     "id": "payments",
     "name": "EducorePayments",
     "desc": {
-     "en": "Payment processing and integration."
+     "en": "Payment processing and integration.",
+     "ar": "معالجة المدفوعات والتكامل."
     },
     "icon": "card",
     "details": {
@@ -647,6 +893,11 @@
       "Integration with the payment gateway provided by the school",
       "Parents pay in the EducoreParent app",
       "Secure, instantly processed transactions"
+     ],
+     "ar": [
+      "التكامل مع بوابة الدفع التي توفرها المدرسة",
+      "أولياء الأمور يدفعون عبر تطبيق EducoreParent",
+      "معاملات آمنة تُعالَج فورًا"
      ]
     },
     "img": null,
@@ -657,7 +908,8 @@
     "id": "budgets",
     "name": "EducoreBudgets",
     "desc": {
-     "en": "Budgets and approval hierarchies."
+     "en": "Budgets and approval hierarchies.",
+     "ar": "الميزانيات وتسلسل الموافقات."
     },
     "icon": "target",
     "details": {
@@ -666,6 +918,12 @@
       "Set the yearly expense budget",
       "Allocate expense transactions against the budget",
       "Approval hierarchies"
+     ],
+     "ar": [
+      "ميزان مراجعة يصل إلى 3 سنوات",
+      "تحديد ميزانية المصروفات السنوية",
+      "تخصيص معاملات المصروفات مقابل الميزانية",
+      "تسلسل الموافقات"
      ]
     },
     "img": null,
@@ -676,7 +934,8 @@
     "id": "marketplace",
     "name": "EducoreMarketplace",
     "desc": {
-     "en": "School products/services, purchases and related payments."
+     "en": "School products/services, purchases and related payments.",
+     "ar": "منتجات المدرسة وخدماتها والمشتريات والمدفوعات المرتبطة بها."
     },
     "icon": "cart",
     "details": {
@@ -685,6 +944,12 @@
       "Integrated with the EducoreParent app and portal",
       "Parents buy online and pay through the payment gateway",
       "Automated invoices and receipts"
+     ],
+     "ar": [
+      "تعريف الخدمات والأصناف",
+      "متكامل مع تطبيق وبوابة EducoreParent",
+      "أولياء الأمور يشترون إلكترونيًا ويدفعون عبر بوابة الدفع",
+      "فواتير وإيصالات تلقائية"
      ]
     },
     "img": null,
@@ -695,7 +960,8 @@
     "id": "externaloperations",
     "name": "EducoreExternalOperations",
     "desc": {
-     "en": "Clients, invoices, receipts and cash sales for external customers."
+     "en": "Clients, invoices, receipts and cash sales for external customers.",
+     "ar": "العملاء والفواتير والإيصالات والمبيعات النقدية للعملاء الخارجيين."
     },
     "icon": "briefcase",
     "details": {
@@ -704,6 +970,12 @@
       "Invoices",
       "Receipts",
       "Cash sales"
+     ],
+     "ar": [
+      "العملاء",
+      "الفواتير",
+      "الإيصالات",
+      "المبيعات النقدية"
      ]
     },
     "img": null,
@@ -715,20 +987,23 @@
  {
   "key": "communication",
   "name": {
-   "en": "Communication"
+   "en": "Communication",
+   "ar": "التواصل"
   },
   "color": "#00A9E6",
   "icon": "chat",
   "img": "module-EducoreCommunicator.png",
   "lead": {
-   "en": "Keeping your community connected: announcements and updates, alumni, chat oversight, and the parent and teacher apps."
+   "en": "Keeping your community connected: announcements and updates, alumni, chat oversight, and the parent and teacher apps.",
+   "ar": "مجتمع مدرسي متصل دائمًا: الإعلانات والتحديثات، والخريجون، والإشراف على المحادثات، وتطبيقا أولياء الأمور والمعلمين."
   },
   "modules": [
    {
     "id": "communicator",
     "name": "EducoreCommunicator",
     "desc": {
-     "en": "Announcements, notifications, newsletters, events, polls, surveys and media."
+     "en": "Announcements, notifications, newsletters, events, polls, surveys and media.",
+     "ar": "الإعلانات والإشعارات والنشرات والفعاليات واستطلاعات الرأي والاستبيانات والوسائط."
     },
     "icon": "bell",
     "details": {
@@ -745,6 +1020,20 @@
       "Media approval",
       "Engagement statistics",
       "Consolidated communication across schools"
+     ],
+     "ar": [
+      "منشورات الاختبارات والواجبات",
+      "الإشعارات والفعاليات والمحادثات",
+      "الصور ومقاطع الفيديو",
+      "النشرات واللافتات والملاحظات",
+      "الحصص الافتراضية والموارد المشتركة",
+      "استطلاعات الرأي والاستبيانات",
+      "سياسات المدرسة والمفكرة وجدول الأعمال",
+      "تعليقات أولياء الأمور",
+      "منشورات النتائج والأنشطة والمالية",
+      "اعتماد الوسائط",
+      "إحصاءات التفاعل",
+      "تواصل موحّد عبر جميع المدارس"
      ]
     },
     "img": null,
@@ -755,7 +1044,8 @@
     "id": "alumni",
     "name": "EducoreAlumni",
     "desc": {
-     "en": "Stay connected with alumni: notifications, events, polls, surveys, registration, banners and discount vouchers."
+     "en": "Stay connected with alumni: notifications, events, polls, surveys, registration, banners and discount vouchers.",
+     "ar": "ابقَ على تواصل مع الخريجين: الإشعارات والفعاليات واستطلاعات الرأي والاستبيانات والتسجيل واللافتات وقسائم الخصم."
     },
     "icon": "grad",
     "details": {
@@ -764,6 +1054,12 @@
       "Polls and surveys",
       "Alumni registration",
       "Discount vouchers"
+     ],
+     "ar": [
+      "إشعارات وفعاليات ولافتات للخريجين",
+      "استطلاعات الرأي والاستبيانات",
+      "تسجيل الخريجين",
+      "قسائم الخصم"
      ]
     },
     "img": null,
@@ -774,7 +1070,8 @@
     "id": "chatmonitor",
     "name": "EducoreChatMonitor",
     "desc": {
-     "en": "School oversight of chats between teachers, parents and students."
+     "en": "School oversight of chats between teachers, parents and students.",
+     "ar": "إشراف المدرسة على المحادثات بين المعلمين وأولياء الأمور والطلاب."
     },
     "icon": "eye",
     "details": {
@@ -782,6 +1079,11 @@
       "See every teacher–parent and teacher–student conversation",
       "Search conversations",
       "Message counts and last activity"
+     ],
+     "ar": [
+      "الاطلاع على جميع محادثات المعلمين مع أولياء الأمور والطلاب",
+      "البحث في المحادثات",
+      "عدد الرسائل وآخر نشاط"
      ]
     },
     "img": null,
@@ -792,7 +1094,8 @@
     "id": "parent",
     "name": "EducoreParent",
     "desc": {
-     "en": "Parent-facing school updates and supported school services."
+     "en": "Parent-facing school updates and supported school services.",
+     "ar": "تحديثات المدرسة لأولياء الأمور والخدمات المدرسية المدعومة."
     },
     "icon": "users",
     "details": {
@@ -800,6 +1103,11 @@
       "Daily reports, activities and notifications",
       "Attendance and live bus tracking",
       "Online fee payment"
+     ],
+     "ar": [
+      "التقارير اليومية والأنشطة والإشعارات",
+      "الحضور والتتبّع المباشر للحافلات",
+      "دفع الرسوم إلكترونيًا"
      ]
     },
     "img": "feature-1.png",
@@ -810,7 +1118,8 @@
     "id": "teacher",
     "name": "EducoreTeacher",
     "desc": {
-     "en": "Teacher access to classroom tools, resources and communication."
+     "en": "Teacher access to classroom tools, resources and communication.",
+     "ar": "وصول المعلم إلى أدوات الصف والموارد والتواصل."
     },
     "icon": "grad",
     "details": {
@@ -818,6 +1127,11 @@
       "Assignments and schedules",
       "Observations",
       "Online assessments"
+     ],
+     "ar": [
+      "الواجبات والجداول",
+      "الملاحظات",
+      "التقييمات الإلكترونية"
      ]
     },
     "img": "feature-2.png",
@@ -829,20 +1143,23 @@
  {
   "key": "wellbeing",
   "name": {
-   "en": "Well-being"
+   "en": "Well-being",
+   "ar": "الرفاه"
   },
   "color": "#5DAE3B",
   "icon": "pulse",
   "img": "feature-3.png",
   "lead": {
-   "en": "Caring for every student: health, special educational needs, concerns and positive behaviour."
+   "en": "Caring for every student: health, special educational needs, concerns and positive behaviour.",
+   "ar": "رعاية كل طالب: الصحة، والاحتياجات التعليمية الخاصة، والمخاوف، والسلوك الإيجابي."
   },
   "modules": [
    {
     "id": "health",
     "name": "EducoreHealth",
     "desc": {
-     "en": "Student health profiles, allergies, illnesses and incident records."
+     "en": "Student health profiles, allergies, illnesses and incident records.",
+     "ar": "الملفات الصحية للطلاب والحساسية والأمراض وسجلات الحوادث."
     },
     "icon": "heart",
     "details": {
@@ -852,6 +1169,13 @@
       "Student vaccination records",
       "Health logs for students, staff and visitors",
       "EducoreHealth mobile app"
+     ],
+     "ar": [
+      "تقارير الحوادث",
+      "الأمراض والحساسية",
+      "سجلات تطعيم الطلاب",
+      "السجلات الصحية للطلاب والموظفين والزوار",
+      "تطبيق EducoreHealth للجوال"
      ]
     },
     "img": "feature-3.png",
@@ -862,7 +1186,8 @@
     "id": "sen",
     "name": "EducoreSEN",
     "desc": {
-     "en": "Special educational needs, conditions, progress and academic assessments."
+     "en": "Special educational needs, conditions, progress and academic assessments.",
+     "ar": "الاحتياجات التعليمية الخاصة والحالات والتقدّم والتقييمات الأكاديمية."
     },
     "icon": "puzzle",
     "details": {
@@ -871,6 +1196,12 @@
       "Build a general objective plan",
       "Personalized plan per student",
       "Generate reports"
+     ],
+     "ar": [
+      "تحديد مستويات طلاب ذوي الاحتياجات التعليمية الخاصة (SEN)",
+      "بناء خطة أهداف عامة",
+      "خطة فردية لكل طالب",
+      "إعداد التقارير"
      ]
     },
     "img": null,
@@ -881,7 +1212,8 @@
     "id": "concerns",
     "name": "EducoreConcerns",
     "desc": {
-     "en": "Parent and student concerns, logs and resolutions."
+     "en": "Parent and student concerns, logs and resolutions.",
+     "ar": "مخاوف أولياء الأمور والطلاب وسجلاتها وحلولها."
     },
     "icon": "shield",
     "details": {
@@ -890,6 +1222,12 @@
       "Engage the right staff",
       "Resolve privately through internal discussion",
       "Resolve with the parent through EducoreParent"
+     ],
+     "ar": [
+      "أولياء الأمور يرفعون المخاوف أو الشكاوى",
+      "إشراك الموظفين المعنيين",
+      "المعالجة بسرية عبر نقاش داخلي",
+      "المعالجة مع ولي الأمر عبر EducoreParent"
      ]
     },
     "img": null,
@@ -900,7 +1238,8 @@
     "id": "sep",
     "name": "EducoreSEP",
     "desc": {
-     "en": "Behaviour points, awards and redemption."
+     "en": "Behaviour points, awards and redemption.",
+     "ar": "نقاط السلوك والمكافآت واستبدالها."
     },
     "icon": "star",
     "details": {
@@ -910,6 +1249,13 @@
       "Record awards or incidents per student",
       "Generate analysis",
       "Resolve incidents"
+     ],
+     "ar": [
+      "حالة SEP والأولويات والإجراءات المتخذة",
+      "تحديد المكافآت والجوائز والإنذارات والسلوكيات",
+      "تسجيل المكافآت أو الحوادث لكل طالب",
+      "إعداد التحليلات",
+      "معالجة الحوادث"
      ]
     },
     "img": null,
