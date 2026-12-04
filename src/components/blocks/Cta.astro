@@ -1,0 +1,21 @@
+---
+import Icon from '../ui/Icon.astro';
+import type { Lang } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+interface Props { lang: Lang; title?: string; text?: string }
+const { lang, title = t(lang, 'ctaTitle'), text = t(lang, 'ctaText') } = Astro.props;
+---
+<section class="pb-[clamp(72px,10vw,128px)]">
+  <div class="container-x">
+    <div class="cta-box" data-reveal="zoom">
+      <div class="cta-spin" aria-hidden="true"></div>
+      <h2 data-split class="text-white">{title}</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-lg text-[#c5d3ea]" data-reveal data-delay="0.15">{text}</p>
+      <div class="mt-9 flex flex-wrap justify-center gap-3" data-reveal data-delay="0.25">
+        <a class="btn btn-light" href={href('get-started', lang)} data-magnetic>{t(lang, 'getQuote')}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>
+        <a class="btn btn-outline-light" href={href('contact-us', lang)}>{t(lang, 'talkToTeam')}</a>
+      </div>
+    </div>
+  </div>
+</section>

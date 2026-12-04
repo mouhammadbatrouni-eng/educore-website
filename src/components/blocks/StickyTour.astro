@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import Icon from '../ui/Icon.astro';
+import type { IconName } from '../../lib/icons';
+import { img } from '../../lib/images';
+
+export interface TourItem { title: string; text: string; img: string; href: string; cta: string; color: string; icon: IconName; tags: string[] }
+interface Props { items: TourItem[] }
+const { items } = Astro.props;
+---
+<div class="tour grid gap-10 lg:grid-cols-2 lg:gap-16" data-tour>
+  <div class="tour-steps">
+    {items.map((it, i) => (
+      <article class:list={['tour-step', i === 0 && 'is-active']} data-tour-step={i} style={`--area:${it.color}`}>
+        <div class="flex items-center gap-3">
+          <span class="tour-ic"><Icon name={it.icon} /></span>
+          <span class="tour-num">{String(i + 1).padStart(2, '0')}</span>
+        </div>
+        <h3 class="mt-5 text-[clamp(1.6rem,2.6vw,2.2rem)]">{it.title}</h3>
+        <p class="mt-3 text-[17px]">{it.text}</p>
+        <ul class="tour-tags">{it.tags.map((tag) => <li>{tag}</li>)}</ul>
+        <a class="link-arrow mt-6" href={it.href}>{it.cta}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>
+        <div class="tour-inline-img">
+          <Image src={img(it.img)} alt={it.title} widths={[480, 800]} sizes="(max-width: 1023px) 92vw, 560px" loading="lazy" />
+        </div>
+      </article>
+    ))}
+  </div>
+  <div class="tour-sticky">
+    <div class="tour-frame">
+      <div class="tour-glow" aria-hidden="true"></div>
+      {items.map((it, i) => (
+        <div class:list={['tour-shot', i === 0 && 'is-active']} data-tour-shot={i} style={`--area:${it.color}`}>
+          <Image src={img(it.img)} alt={it.title} widths={[640, 1040]} sizes="560px" loading="lazy" />
+        </div>
+      ))}
+    </div>
+  </div>
+</div>

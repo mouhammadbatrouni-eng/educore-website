@@ -1,0 +1,30 @@
+---
+import { Image } from 'astro:assets';
+import Icon from '../ui/Icon.astro';
+import type { IconName } from '../../lib/icons';
+import { img as image } from '../../lib/images';
+
+interface Props {
+  img: string; title: string; desc?: string; checks?: string[];
+  badges?: { icon: IconName; text: string }[]; cta?: { href: string; label: string }; reverse?: boolean;
+}
+const { img, title, desc, checks = [], badges = [], cta, reverse = false } = Astro.props;
+---
+<div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+  <div class:list={['split-media', reverse && 'lg:order-2']} data-reveal={reverse ? 'end' : 'start'}>
+    <div class="split-frame"><Image src={image(img)} alt={title} widths={[560, 960]} sizes="(max-width: 1023px) 92vw, 560px" loading="lazy" /></div>
+    {badges.map((b, i) => (
+      <div class:list={['float-badge glass', `fb${i + 1}`]}><span class="float-ic"><Icon name={b.icon} class="size-4" /></span>{b.text}</div>
+    ))}
+  </div>
+  <div>
+    <h2 data-split>{title}</h2>
+    {desc && <p class="mt-5 text-lg" data-reveal data-delay="0.1">{desc}</p>}
+    {checks.length > 0 && (
+      <ul class="mt-7 grid gap-3 sm:grid-cols-2" data-stagger>
+        {checks.map((c) => <li class="check"><Icon name="check" class="size-4" />{c}</li>)}
+      </ul>
+    )}
+    {cta && <a class="link-arrow mt-8" href={cta.href} data-reveal>{cta.label}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>}
+  </div>
+</div>

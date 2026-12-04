@@ -1,0 +1,13 @@
+---
+import { formatCount } from '../../motion/utils';
+interface Props { items: { value: number; suffix: string; label: string }[] }
+const { items } = Astro.props;
+---
+<div class="stats-grid" data-stagger>
+  {items.map((s) => (
+    <div class="stat card" data-spotlight>
+      <div class="stat-num"><span data-count={s.value}>{formatCount(s.value)}</span><em>{s.suffix}</em></div>
+      <p>{s.label}</p>
+    </div>
+  ))}
+</div>

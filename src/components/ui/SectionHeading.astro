@@ -1,0 +1,8 @@
+---
+interface Props { title: string; sub?: string; align?: 'center' | 'start'; dark?: boolean }
+const { title, sub, align = 'center', dark = false } = Astro.props;
+---
+<div class:list={['mb-12 max-w-3xl lg:mb-16', align === 'center' ? 'mx-auto text-center' : 'text-start']}>
+  <h2 data-split class:list={[dark && 'text-white']}>{title}</h2>
+  {sub && <p data-reveal data-delay="0.15" class:list={['mt-4 text-lg', dark ? 'text-[#c5d3ea]' : 'text-body']}>{sub}</p>}
+</div>

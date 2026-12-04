@@ -1,0 +1,11 @@
+---
+interface Props { duration?: number; reverse?: boolean; class?: string }
+const { duration = 40, reverse = false, class: cls } = Astro.props;
+const html = await Astro.slots.render('default');
+---
+<div class:list={['marquee', cls]}>
+  <div class:list={['marquee-track', reverse && 'reverse']} style={`--dur:${duration}s`}>
+    <Fragment set:html={html} />
+    <div class="contents" aria-hidden="true"><Fragment set:html={html} /></div>
+  </div>
+</div>
