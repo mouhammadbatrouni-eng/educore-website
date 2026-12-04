@@ -1,0 +1,12 @@
+---
+interface Props { items: { title: string; text: string }[] }
+const { items } = Astro.props;
+---
+<div class="mt-8 grid gap-5" data-stagger>
+  {items.map((d, i) => (
+    <div class="def">
+      <span class="def-n">{String(i + 1).padStart(2, '0')}</span>
+      <div><b>{d.title}</b><p>{d.text}</p></div>
+    </div>
+  ))}
+</div>

@@ -1,0 +1,15 @@
+---
+import { Image } from 'astro:assets';
+import Icon from '../ui/Icon.astro';
+import type { IconName } from '../../lib/icons';
+import { img as image } from '../../lib/images';
+interface Props { icon?: IconName; img?: string; title: string; text?: string; href?: string; linkLabel?: string; id?: string; class?: string; color?: string }
+const { icon, img, title, text, href, linkLabel, id, class: cls, color } = Astro.props;
+---
+<article class:list={['card icon-card', cls]} data-spotlight id={id} style={color ? `--area:${color}` : undefined}>
+  {img ? <div class="icon-card-img"><Image src={image(img)} alt="" width={200} /></div> : icon && <span class="icon-card-ic"><Icon name={icon} /></span>}
+  <h3 class="mt-5">{title}</h3>
+  {text && <p class="mt-2">{text}</p>}
+  <slot />
+  {href && linkLabel && <a class="link-arrow mt-5" href={href}>{linkLabel}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>}
+</article>

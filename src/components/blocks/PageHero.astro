@@ -1,0 +1,44 @@
+---
+import { Image } from 'astro:assets';
+import Icon from '../ui/Icon.astro';
+import SplitTitle from '../ui/SplitTitle.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import type { Lang } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import { img as image } from '../../lib/images';
+
+interface Props {
+  lang: Lang; trail: { key?: string; label: string }[]; title: string; accent?: string; lead: string;
+  img?: string | null; pills?: string[]; actions?: boolean;
+}
+const { lang, trail, title, accent, lead, img, pills = [], actions = true } = Astro.props;
+---
+<section class:list={['phero', !img && 'phero-center']}>
+  <div class="hero-mesh soft" aria-hidden="true"><span class="b1"></span><span class="b2"></span></div>
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class:list={['container-x', img ? 'grid items-center gap-12 lg:grid-cols-[1.05fr_1fr] lg:gap-16' : 'max-w-4xl text-center']}>
+    <div>
+      <Breadcrumbs lang={lang} trail={trail} class:list={['rise-in', !img && 'justify-center']} />
+      <SplitTitle text={title} accent={accent} class="phero-title mt-6" />
+      <p class:list={['rise-in mt-6 text-lg lg:text-xl', !img && 'mx-auto max-w-2xl']} style="--d:.4s">{lead}</p>
+      {pills.length > 0 && (
+        <div class:list={['rise-in mt-8 flex flex-wrap gap-2', !img && 'justify-center']} style="--d:.5s">
+          {pills.map((p) => <span class="pill">{p}</span>)}
+        </div>
+      )}
+      {actions && (
+        <div class:list={['rise-in mt-9 flex flex-wrap gap-3', !img && 'justify-center']} style="--d:.55s">
+          <a class="btn btn-primary" href={href('get-started', lang)} data-magnetic>{t(lang, 'getQuote')}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>
+          <a class="btn btn-ghost" href={href('registration', lang)}>{t(lang, 'setupSchool')}</a>
+        </div>
+      )}
+    </div>
+    {img && (
+      <div class="rise-in zoom phero-art" style="--d:.2s" data-tilt-area>
+        <div class="phero-glow" aria-hidden="true"></div>
+        <div data-tilt><Image src={image(img)} alt="" widths={[520, 900]} sizes="(max-width: 1023px) 90vw, 640px" loading="eager" /></div>
+      </div>
+    )}
+  </div>
+</section>

@@ -1,0 +1,12 @@
+---
+// Headline pre-split into words at build time; words rise in with CSS only (no JS wait, keeps LCP fast).
+interface Props { text: string; accent?: string; as?: 'h1' | 'h2'; class?: string }
+const { text, accent, as: Tag = 'h1', class: cls } = Astro.props;
+let n = 0;
+const words = (s: string) => s.split(/\s+/).filter(Boolean).map((w) => ({ w, i: n++ }));
+const a = words(text);
+const b = accent ? words(accent) : [];
+---
+<Tag class:list={['rise', cls]} aria-label={accent ? `${text} ${accent}` : text}>
+  <span aria-hidden="true">{a.map(({ w, i }) => <><span class="w"><span class="w-i" style={`--i:${i}`}>{w}</span></span>{' '}</>)}{b.length > 0 && <span class="grad-text">{b.map(({ w, i }, k) => <>{k > 0 && ' '}<span class="w"><span class="w-i" style={`--i:${i}`}>{w}</span></span></>)}</span>}</span>
+</Tag>

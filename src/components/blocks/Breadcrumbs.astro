@@ -1,0 +1,17 @@
+---
+import Icon from '../ui/Icon.astro';
+import type { Lang } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+interface Props { lang: Lang; trail: { key?: string; label: string }[]; class?: string }
+const { lang, trail, class: cls } = Astro.props;
+---
+<nav aria-label="Breadcrumb" class:list={['crumbs', cls]}>
+  <a href={href('index', lang)}>{t(lang, 'home')}</a>
+  {trail.map((c) => (
+    <>
+      <Icon name="chevr" class="size-3.5 rtl:-scale-x-100" />
+      {c.key ? <a href={href(c.key, lang)}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
+    </>
+  ))}
+</nav>

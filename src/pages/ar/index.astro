@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HomePage from '../../components/pages/HomePage.astro';
+import { getHome } from '../../i18n/pages';
+const { meta } = getHome('ar');
+---
+<BaseLayout lang="ar" active="index" title={meta.title} description={meta.description}>
+  <HomePage lang="ar" />
+</BaseLayout>

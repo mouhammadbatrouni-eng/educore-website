@@ -1,0 +1,9 @@
+---
+import { PAGES, type PageKey } from '../components/pages/registry';
+
+export function getStaticPaths() {
+  return Object.keys(PAGES).map((slug) => ({ params: { slug } }));
+}
+const Page = PAGES[Astro.params.slug as PageKey];
+---
+<Page lang="en" />

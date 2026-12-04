@@ -28,6 +28,11 @@ const en = {
   playVideo: 'Play video',
   watchVideo: 'Watch video',
   ctaTitle: 'Join the Educore Revolution!',
+  home: 'Home',
+  learnMore: 'Learn more',
+  modules: 'Modules',
+  onThisPage: 'On this page',
+  more: 'More',
   ctaText: 'Simplify, enhance, and transform your school management today with Educore’s all-encompassing platform.',
 };
 
@@ -61,6 +66,11 @@ const ar: Record<UIKey, string> = {
   playVideo: 'تشغيل الفيديو',
   watchVideo: 'شاهد الفيديو',
   ctaTitle: 'انضم إلى ثورة إديوكور!',
+  home: 'الرئيسية',
+  learnMore: 'اعرف المزيد',
+  modules: 'الوحدات',
+  onThisPage: 'في هذه الصفحة',
+  more: 'المزيد',
   ctaText: 'بسّط إدارة مدرستك وطوّرها وانقلها إلى مستوى جديد اليوم مع منصة إديوكور المتكاملة.',
 };
 

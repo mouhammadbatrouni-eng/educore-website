@@ -1,0 +1,17 @@
+---
+import Icon from '../ui/Icon.astro';
+import type { Area } from '../../data/areas';
+import { areaHref } from '../../data/areas';
+import { type Lang, pick } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+interface Props { area: Area; lang: Lang; linkToPage?: boolean }
+const { area, lang, linkToPage = false } = Astro.props;
+---
+<div class="mlist" style={`--area:${area.color}`} data-stagger>
+  {area.modules.map((m) => (
+    <a class="ml" href={linkToPage ? `${href(areaHref(area), lang)}#${m.id}` : `#${m.id}`}>
+      <span class="ml-ic"><Icon name={m.icon} /></span>
+      <span><b>{m.name}</b><small>{pick(m.desc, lang)}</small></span>
+    </a>
+  ))}
+</div>

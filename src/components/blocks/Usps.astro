@@ -1,0 +1,9 @@
+---
+import IconCard from './IconCard.astro';
+import type { IconName } from '../../lib/icons';
+interface Props { items: { icon: IconName; title: string; text: string }[] }
+const { items } = Astro.props;
+---
+<div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-stagger>
+  {items.map((u) => <IconCard icon={u.icon} title={u.title} text={u.text} />)}
+</div>

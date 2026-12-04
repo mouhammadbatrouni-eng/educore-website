@@ -1,0 +1,43 @@
+---
+// Accessible tabs: pass tab labels; provide one slot per panel named panel-0, panel-1, …
+interface Props { id: string; labels: string[] }
+const { id, labels } = Astro.props;
+const panels = await Promise.all(labels.map((_, i) => Astro.slots.render(`panel-${i}`)));
+---
+<div data-tabs>
+  <div class="tabs-list" role="tablist">
+    {labels.map((l, i) => (
+      <button type="button" role="tab" id={`${id}-tab-${i}`} aria-controls={`${id}-panel-${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{l}</button>
+    ))}
+  </div>
+  {panels.map((html, i) => (
+    <div role="tabpanel" id={`${id}-panel-${i}`} aria-labelledby={`${id}-tab-${i}`} hidden={i !== 0} class="tab-panel"><Fragment set:html={html} /></div>
+  ))}
+</div>
+
+<script>
+  function initTabs() {
+    document.querySelectorAll<HTMLElement>('[data-tabs]').forEach((root) => {
+      const tabs = [...root.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+      const select = (i: number) => tabs.forEach((tab, k) => {
+        const on = k === i;
+        tab.setAttribute('aria-selected', String(on));
+        tab.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(tab.getAttribute('aria-controls')!);
+        if (panel) panel.hidden = !on;
+        if (on && panel) panel.querySelectorAll<HTMLElement>('[data-reveal],[data-stagger] > *').forEach((el) => { el.style.opacity = '1'; el.style.visibility = 'visible'; el.style.transform = 'none'; });
+      });
+      tabs.forEach((tab, i) => {
+        tab.addEventListener('click', () => select(i));
+        tab.addEventListener('keydown', (e) => {
+          const dir = document.documentElement.dir === 'rtl' ? -1 : 1;
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            const n = (i + (e.key === 'ArrowRight' ? dir : -dir) + tabs.length) % tabs.length;
+            select(n); tabs[n].focus();
+          }
+        });
+      });
+    });
+  }
+  document.addEventListener('astro:page-load', initTabs);
+</script>

@@ -1,0 +1,19 @@
+---
+import Icon from '../ui/Icon.astro';
+import { AREAS, areaHref } from '../../data/areas';
+import { type Lang, pick } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+interface Props { lang: Lang; active: string }
+const { lang, active } = Astro.props;
+---
+<nav class="subnav" aria-label="Areas">
+  <div class="container-x">
+    <div class="subnav-inner">
+      {AREAS.map((a) => (
+        <a href={href(areaHref(a), lang)} class:list={['subnav-link', a.key === active && 'is-active']} style={`--area:${a.color}`} aria-current={a.key === active ? 'page' : undefined}>
+          <Icon name={a.icon} class="size-4" />{pick(a.name, lang)}
+        </a>
+      ))}
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,11 @@
+---
+import { Image } from 'astro:assets';
+import { img } from '../../lib/images';
+interface Props { items: { img: string; label: string }[] }
+const { items } = Astro.props;
+---
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6" data-stagger>
+  {items.map((it) => (
+    <div class="tile" data-spotlight><Image src={img(it.img)} alt="" width={96} loading="lazy" /><span>{it.label}</span></div>
+  ))}
+</div>
