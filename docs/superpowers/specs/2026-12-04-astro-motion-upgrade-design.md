@@ -27,14 +27,14 @@ Rejected: shadcn/React for every section (too much client JS, slower on phones);
 
 ```
 src/
-  data/        nav, areas (8 module areas + modules), features, services, faq,
+  data/        nav, areas (6 module areas + their modules), features, services, faq,
                testimonials, certificates, apps, videos — each entry carries en + ar
   i18n/        en.ts, ar.ts (UI strings + page copy), routes.ts, helpers
   components/  layout/ (Header, Footer, LangSwitch, MobileMenu)
                ui/ (Button, Section, SectionHeading, Card, Badge, Container)
                blocks/ (PageHero, Split, ModuleShowcase, AreaTour, Marquee,
                         FAQ, CTA, VideoCard, Stats, AppsBlock, Breadcrumbs)
-               react/ (forms, Spotlight/Tilt cards, other islands)
+               react/ (shadcn-based forms — milestone 2)
   motion/      motion.ts — single GSAP/Lenis setup, data-attribute driven
   layouts/     BaseLayout.astro (lang, dir, fonts, meta, view transitions)
   pages/       English pages at today's paths; pages/ar/ mirrors them
@@ -43,7 +43,9 @@ public/        images + videos (moved from site/assets), favicon
 
 ### Pages (each in EN and AR)
 
-home, about, services, early-years, school, education-groups, features, modules, modules-{education, erp, finance, hr, communication, operations, wellbeing}, educore-{academic, basic, communicator, crm, finance, hrm, miscellaneous, performance-analysis}-module, mobile-app, certificates, contact-us, get-started, registration, terms, privacy.
+home, about, services, early-years, school, education-groups, features, modules, modules-{education, operations, hr, erp, communication, wellbeing}, mobile-app, certificates, contact-us, get-started, registration, terms, privacy (21 pages).
+
+The 9 legacy files `educore-{academic, basic, communicator, crm, finance, hrm, miscellaneous, performance-analysis}-module.html` and `modules-finance.html` are forwarding stubs today; they become Vercel redirects (same targets as `build.py` lines 858-862), not pages.
 
 ### URLs
 
@@ -76,9 +78,9 @@ One module (`src/motion/motion.ts`) initialised once per page (and re-run after 
 | Staggered fade-up reveal | `data-reveal`, `data-stagger` | Once per element |
 | Count-up numbers | `data-count` | Arabic page uses Arabic-Indic digits only if owner prefers; default Western digits |
 | Hero | Home `PageHero` variant | Video bed + slow gradient mesh, word reveal, floating product shot with pointer-tilt |
-| Module areas tour | `AreaTour` | Pinned on desktop; each of 8 areas swaps in beside its screenshot as you scroll |
+| Module areas tour | `AreaTour` | Pinned on desktop; each of the 6 areas swaps in beside its screenshot as you scroll |
 | Logo / certificate strip | `Marquee` | Endless loop; reverses direction in RTL |
-| Spotlight + tilt cards | React island (Magic UI / Aceternity pattern, restyled to brand) | Pointer devices only |
+| Spotlight + tilt cards | `data-spotlight` / `data-tilt` (Magic UI / Aceternity pattern, done in the motion module — no React needed for two CSS variables) | Pointer devices only |
 | Magnetic buttons | `data-magnetic` | Pointer devices only |
 
 Rules:
