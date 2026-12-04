@@ -1,0 +1,6 @@
+---
+import AreaPage from './AreaPage.astro';
+import type { Lang } from '../../i18n/lang';
+const { lang } = Astro.props as { lang: Lang };
+---
+<AreaPage lang={lang} area="communication" />

@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../blocks/PageHero.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+import Band from '../blocks/Band.astro';
+import ModuleList from '../blocks/ModuleList.astro';
+import Checks from '../blocks/Checks.astro';
+import IconCard from '../blocks/IconCard.astro';
+import Icon from '../ui/Icon.astro';
+import Cta from '../blocks/Cta.astro';
+import { AREAS, areaHref } from '../../data/areas';
+import { type Lang, pick } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+import { copy } from '../../i18n/pages';
+import type { IconName } from '../../lib/icons';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = copy.modules.get(lang);
+const optionalIcons: IconName[] = ['cloud', 'globe', 'phone'];
+---
+<BaseLayout lang={lang} active="modules" title={c.meta.title} description={c.meta.description}>
+  <PageHero lang={lang} trail={[{ label: c.hero.crumb }]} title={c.hero.title} accent={c.hero.accent} lead={c.hero.lead} actions={false} pills={AREAS.map((a) => pick(a.name, lang))} />
+  <section class="section pt-4">
+    <div class="container-x grid gap-6">
+      {AREAS.map((a) => (
+        <article class="area-block" style={`--area:${a.color}`} data-reveal>
+          <div class="flex flex-wrap items-center gap-4">
+            <span class="tour-ic"><Icon name={a.icon} /></span>
+            <h2 class="text-[clamp(1.6rem,2.6vw,2.3rem)]">{pick(a.name, lang)}</h2>
+            <a class="btn btn-sm area-btn ms-auto" href={href(areaHref(a), lang)}>{c.explore} {pick(a.name, lang)}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>
+          </div>
+          <p class="mt-4 max-w-3xl text-lg">{pick(a.lead, lang)}</p>
+          <div class="mt-7"><ModuleList area={a} lang={lang} linkToPage /></div>
+        </article>
+      ))}
+    </div>
+  </section>
+  <section id="ai" class="section dark-band">
+    <div class="dark-glow" aria-hidden="true"></div>
+    <div class="container-x relative grid items-center gap-10 lg:grid-cols-2">
+      <div>
+        <span class="tour-ic" style="--area:#B43BEF"><Icon name="spark" /></span>
+        <h2 class="mt-5 text-white" data-split>{c.ai.title}</h2>
+        <p class="mt-4 text-lg" data-reveal>{c.ai.text}</p>
+      </div>
+      <div class="on-dark"><Checks items={c.ai.checks} /></div>
+    </div>
+  </section>
+  <Band id="services">
+    <SectionHeading title={c.optional.title} sub={c.optional.sub} />
+    <div class="grid gap-5 md:grid-cols-3" data-stagger>
+      {c.optional.items.map((o, i) => <IconCard icon={optionalIcons[i]} title={o.title} text={o.text} />)}
+    </div>
+  </Band>
+  <Cta lang={lang} />
+</BaseLayout>

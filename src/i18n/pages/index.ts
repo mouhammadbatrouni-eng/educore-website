@@ -7,6 +7,9 @@ import { earlyYears as earlyYearsEn } from './early-years.en';
 import { school as schoolEn } from './school.en';
 import { educationGroups as educationGroupsEn } from './education-groups.en';
 import { features as featuresEn } from './features.en';
+import { modules as modulesEn } from './modules.en';
+import { mobileApp as mobileAppEn } from './mobile-app.en';
+import { certificates as certificatesEn } from './certificates.en';
 
 /** Copy for every page, both languages. Arabic files are added in Task 8. */
 export const copy = {
@@ -17,6 +20,9 @@ export const copy = {
   school: defineCopy(schoolEn),
   educationGroups: defineCopy(educationGroupsEn),
   features: defineCopy(featuresEn),
+  modules: defineCopy(modulesEn),
+  mobileApp: defineCopy(mobileAppEn),
+  certificates: defineCopy(certificatesEn),
 };
 
 export const getHome = (lang: Lang): HomeCopy => copy.home.get(lang);

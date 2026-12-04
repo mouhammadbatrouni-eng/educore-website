@@ -364,4 +364,13 @@ img { max-width: 100%; height: auto; }
 @media (min-width: 1024px) { .feat-row { grid-template-columns: minmax(260px, .9fr) 2fr; gap: 56px; } }
 .bento-art { display: grid; place-items: center; margin-top: 20px; padding: 16px; border-radius: 18px; background: linear-gradient(145deg, rgb(180 59 239 / .06), rgb(0 192 254 / .1)); }
 .bento-art img { max-height: 220px; width: auto; }
+
+/* ---------- modules overview, certificates ---------- */
+.area-block { padding: clamp(24px, 3.5vw, 44px); border-radius: 28px; background: linear-gradient(160deg, color-mix(in srgb, var(--area) 7%, white), #fff 45%); outline: 1px solid color-mix(in srgb, var(--area) 18%, white); }
+.area-btn { color: #fff; background: var(--area); box-shadow: 0 10px 24px -12px var(--area); }
+.on-dark .check { color: #fff; }
+.cert-row { display: grid; gap: 28px; padding: clamp(20px, 3vw, 32px); align-items: center; }
+@media (min-width: 1024px) { .cert-row { grid-template-columns: 360px 1fr; } }
+.cert-img { padding: 14px; border-radius: 20px; background: var(--color-soft); }
+.cert-img img { width: 100%; border-radius: 12px; }
 }

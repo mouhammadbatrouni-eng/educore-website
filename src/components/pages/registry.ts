@@ -5,6 +5,15 @@ import EarlyYearsPage from './EarlyYearsPage.astro';
 import SchoolPage from './SchoolPage.astro';
 import EducationGroupsPage from './EducationGroupsPage.astro';
 import FeaturesPage from './FeaturesPage.astro';
+import ModulesPage from './ModulesPage.astro';
+import MobileAppPage from './MobileAppPage.astro';
+import CertificatesPage from './CertificatesPage.astro';
+import AreaEducation from './area-education.astro';
+import AreaOperations from './area-operations.astro';
+import AreaHr from './area-hr.astro';
+import AreaErp from './area-erp.astro';
+import AreaCommunication from './area-communication.astro';
+import AreaWellbeing from './area-wellbeing.astro';
 
 // Astro components are typed loosely by the compiler; this is the shape the routes call.
 type PageComponent = (props: { lang: Lang }) => any;
@@ -18,6 +27,15 @@ export const PAGES: Record<string, PageComponent> = {
   school: SchoolPage,
   'education-groups': EducationGroupsPage,
   features: FeaturesPage,
+  modules: ModulesPage,
+  'modules-education': AreaEducation,
+  'modules-operations': AreaOperations,
+  'modules-hr': AreaHr,
+  'modules-erp': AreaErp,
+  'modules-communication': AreaCommunication,
+  'modules-wellbeing': AreaWellbeing,
+  'mobile-app': MobileAppPage,
+  certificates: CertificatesPage,
 };
 
 export type PageKey = keyof typeof PAGES;
