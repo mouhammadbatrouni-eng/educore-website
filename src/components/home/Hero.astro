@@ -1,0 +1,84 @@
+---
+import { Image } from 'astro:assets';
+import Icon from '../ui/Icon.astro';
+import type { Lang } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+import { getHome } from '../../i18n/pages';
+import { img } from '../../lib/images';
+import { formatCount } from '../../motion/utils';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = getHome(lang).hero;
+---
+<section class="hero" data-hero>
+  <div class="hero-mesh" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="container-x grid items-center gap-14 lg:grid-cols-[1.05fr_1fr] lg:gap-10">
+    <div>
+      <h1 class="hero-title" data-split>{c.titleA} <span class="grad-text">{c.titleB}</span></h1>
+      <p class="mt-6 max-w-xl text-lg lg:text-xl" data-reveal data-delay="0.35">{c.lead}</p>
+      <div class="mt-9 flex flex-wrap gap-3" data-reveal data-delay="0.45">
+        <a class="btn btn-primary" href={href('get-started', lang)} data-magnetic>{c.primary}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>
+        <a class="btn btn-ghost" href={href('registration', lang)}>{c.secondary}</a>
+      </div>
+      <dl class="mt-12 grid max-w-lg grid-cols-3 gap-4" data-stagger>
+        {c.stats.map((s) => (
+          <div class="hero-stat">
+            <dt class="text-sm text-muted">{s.label}</dt>
+            <dd class="text-2xl font-bold text-ink lg:text-3xl"><span data-count={s.value}>{formatCount(s.value)}</span><span class="text-purple">+</span></dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+    <div class="relative" data-reveal="zoom" data-delay="0.2" data-tilt-area>
+      <div class="hero-video">
+        {c.clips.map((clip, i) => (
+          <video class:list={['hero-clip', i === 0 && 'is-active']} muted playsinline loop preload={i === 0 ? 'auto' : 'none'} poster={`/video/class-${clip.id}.jpg`} aria-label={clip.label}>
+            <source src={`/video/class-${clip.id}.mp4`} type="video/mp4" />
+          </video>
+        ))}
+        <div class="hero-video-shade" aria-hidden="true"></div>
+      </div>
+      <div class="hero-shot" data-tilt>
+        <Image src={img('aboutDB.png')} alt="Educore dashboard" widths={[420, 720]} sizes="(max-width: 1023px) 60vw, 360px" loading="eager" />
+      </div>
+      <div class="hero-tabs" role="tablist">
+        {c.clips.map((clip, i) => (
+          <button type="button" role="tab" class="hero-tab" aria-selected={i === 0 ? 'true' : 'false'} data-hero-tab={i}>{clip.label}</button>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  let timer: number | undefined;
+  function initHero() {
+    clearInterval(timer);
+    const root = document.querySelector<HTMLElement>('[data-hero]');
+    if (!root) return;
+    const clips = [...root.querySelectorAll<HTMLVideoElement>('.hero-clip')];
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-hero-tab]')];
+    const still = document.documentElement.dataset.motion === 'none';
+    let current = 0;
+    const show = (n: number) => {
+      current = (n + clips.length) % clips.length;
+      clips.forEach((v, k) => {
+        const on = k === current;
+        v.classList.toggle('is-active', on);
+        if (on) { v.preload = 'auto'; if (!still) v.play().catch(() => {}); } else v.pause();
+      });
+      tabs.forEach((tab, k) => tab.setAttribute('aria-selected', String(k === current)));
+    };
+    const restart = () => {
+      clearInterval(timer);
+      if (!still) timer = window.setInterval(() => show(current + 1), 7000);
+    };
+    tabs.forEach((tab, k) => tab.addEventListener('click', () => { show(k); restart(); }));
+    show(0);
+    restart();
+  }
+  document.addEventListener('astro:page-load', initHero);
+  document.addEventListener('astro:before-swap', () => clearInterval(timer));
+</script>

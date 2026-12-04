@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import Icon from '../ui/Icon.astro';
+import { APPS } from '../../data/apps';
+import { type Lang, pick } from '../../i18n/lang';
+import { img } from '../../lib/images';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const cols = [APPS.slice(0, 4), APPS.slice(4)];
+---
+<div class="apps" data-apps>
+  {cols.map((col, ci) => (
+    <div class="grid content-center gap-3" data-stagger>
+      {col.map((a, i) => (
+        <button type="button" class:list={['app-btn', ci === 0 && i === 0 && 'is-active']} data-app={ci * 4 + i} data-spotlight>
+          <span class="app-ic"><Icon name={a.icon} /></span>
+          <span><b>{a.name}</b><small>{pick(a.desc, lang)}</small></span>
+        </button>
+      ))}
+    </div>
+  ))}
+  <div class="phone order-first lg:order-none" data-reveal="zoom">
+    <div class="phone-notch" aria-hidden="true"></div>
+    {APPS.map((a, i) => (
+      <Image src={img(a.screen)} alt={`${a.name} app screen`} widths={[280, 560]} sizes="280px" class:list={['phone-screen', i === 0 && 'is-active']} data-app-screen={i} loading="lazy" />
+    ))}
+  </div>
+</div>
+
+<script>
+  let timer: number | undefined;
+  function initApps() {
+    clearInterval(timer);
+    const root = document.querySelector<HTMLElement>('[data-apps]');
+    if (!root) return;
+    const btns = [...root.querySelectorAll<HTMLElement>('[data-app]')].sort((a, b) => Number(a.dataset.app) - Number(b.dataset.app));
+    const screens = [...root.querySelectorAll<HTMLElement>('[data-app-screen]')];
+    let current = 0;
+    const show = (n: number) => {
+      current = (n + screens.length) % screens.length;
+      btns.forEach((b, k) => b.classList.toggle('is-active', k === current));
+      screens.forEach((s, k) => s.classList.toggle('is-active', k === current));
+    };
+    btns.forEach((b, k) => {
+      b.addEventListener('click', () => { show(k); clearInterval(timer); });
+      b.addEventListener('pointerenter', () => { show(k); clearInterval(timer); });
+    });
+    if (document.documentElement.dataset.motion !== 'none') timer = window.setInterval(() => show(current + 1), 3500);
+  }
+  document.addEventListener('astro:page-load', initApps);
+  document.addEventListener('astro:before-swap', () => clearInterval(timer));
+</script>
