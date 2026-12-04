@@ -1,7 +1,99 @@
 {
-  "framework": null,
-  "buildCommand": "",
-  "installCommand": "",
-  "outputDirectory": "site",
-  "cleanUrls": true
+  "framework": "astro",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/educore-basic-module",
+      "destination": "/modules-operations#sis",
+      "permanent": true
+    },
+    {
+      "source": "/educore-basic-module.html",
+      "destination": "/modules-operations#sis",
+      "permanent": true
+    },
+    {
+      "source": "/educore-academic-module",
+      "destination": "/modules-education",
+      "permanent": true
+    },
+    {
+      "source": "/educore-academic-module.html",
+      "destination": "/modules-education",
+      "permanent": true
+    },
+    {
+      "source": "/educore-performance-analysis-module",
+      "destination": "/modules-education#analysis",
+      "permanent": true
+    },
+    {
+      "source": "/educore-performance-analysis-module.html",
+      "destination": "/modules-education#analysis",
+      "permanent": true
+    },
+    {
+      "source": "/educore-crm-module",
+      "destination": "/modules-operations#crm",
+      "permanent": true
+    },
+    {
+      "source": "/educore-crm-module.html",
+      "destination": "/modules-operations#crm",
+      "permanent": true
+    },
+    {
+      "source": "/educore-miscellaneous-module",
+      "destination": "/modules-operations",
+      "permanent": true
+    },
+    {
+      "source": "/educore-miscellaneous-module.html",
+      "destination": "/modules-operations",
+      "permanent": true
+    },
+    {
+      "source": "/educore-hrm-module",
+      "destination": "/modules-hr",
+      "permanent": true
+    },
+    {
+      "source": "/educore-hrm-module.html",
+      "destination": "/modules-hr",
+      "permanent": true
+    },
+    {
+      "source": "/educore-finance-module",
+      "destination": "/modules-erp",
+      "permanent": true
+    },
+    {
+      "source": "/educore-finance-module.html",
+      "destination": "/modules-erp",
+      "permanent": true
+    },
+    {
+      "source": "/modules-finance",
+      "destination": "/modules-erp",
+      "permanent": true
+    },
+    {
+      "source": "/modules-finance.html",
+      "destination": "/modules-erp",
+      "permanent": true
+    },
+    {
+      "source": "/educore-communicator-module",
+      "destination": "/modules-communication#communicator",
+      "permanent": true
+    },
+    {
+      "source": "/educore-communicator-module.html",
+      "destination": "/modules-communication#communicator",
+      "permanent": true
+    }
+  ]
 }
