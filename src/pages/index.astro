@@ -1,1 +1,10 @@
+---
+import { img } from '../lib/images';
+import { AREAS } from '../data/areas';
+import { APPS } from '../data/apps';
+import { CERTS } from '../data/certs';
+import { VIDEOS } from '../data/videos';
+const names = [...AREAS.map(a => a.img), ...APPS.map(a => a.screen), ...CERTS.map(c => c.img), ...Object.values(VIDEOS).map(v => `yt-${v.yt}.jpg`)];
+names.forEach(img);
+---
 <h1>Educore</h1>

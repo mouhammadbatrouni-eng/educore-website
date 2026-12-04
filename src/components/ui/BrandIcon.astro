@@ -1,0 +1,6 @@
+---
+import { BRAND, type BrandName } from '../../lib/brand-icons';
+interface Props { name: BrandName; class?: string }
+const { name, class: cls = 'size-5' } = Astro.props;
+---
+<span class:list={['inline-block [&>svg]:size-full', cls]} aria-hidden="true" set:html={BRAND[name]} />
