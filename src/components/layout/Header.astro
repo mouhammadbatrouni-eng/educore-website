@@ -1,0 +1,132 @@
+---
+import { Image } from 'astro:assets';
+import Icon from '../ui/Icon.astro';
+import { NAV, SIGN_IN } from '../../data/nav';
+import { type Lang, pick } from '../../i18n/lang';
+import { href, localizePath, stripLang } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import { img } from '../../lib/images';
+
+interface Props { lang: Lang; active: string }
+const { lang, active } = Astro.props;
+const other: Lang = lang === 'en' ? 'ar' : 'en';
+const switchHref = localizePath(stripLang(Astro.url.pathname), other);
+---
+<div class="scroll-progress" data-progress aria-hidden="true"></div>
+<header class="site-header" data-header>
+  <div class="container-x">
+    <div class="bar">
+      <a href={href('index', lang)} class="shrink-0" aria-label="Educore">
+        <Image src={img('logo.png')} alt="Educore, Systems and Technologies" width={150} class="h-auto w-[128px] lg:w-[150px]" loading="eager" />
+      </a>
+      <nav class="ms-auto hidden lg:block" aria-label="Main">
+        <ul class="flex items-center gap-0.5">
+          {NAV.map((item) => item.children ? (
+            <li class="relative" data-drop>
+              <button type="button" class:list={['nav-link', item.match.includes(active) && 'is-active']} aria-expanded="false">
+                {pick(item.label, lang)}<Icon name="chev" class="size-4 transition-transform" />
+              </button>
+              <div class:list={['drop', item.children.length > 4 && 'drop-wide']}>
+                {item.children.map((c) => (
+                  <a href={href(c.key, lang)} class="drop-item">
+                    <span class="drop-ic"><Icon name={c.icon} /></span>
+                    <span><b>{pick(c.label, lang)}</b><small>{pick(c.desc, lang)}</small></span>
+                  </a>
+                ))}
+                {item.key === 'modules' && (
+                  <a href={href('modules', lang)} class="drop-item">
+                    <span class="drop-ic"><Icon name="layers" /></span>
+                    <span><b>{t(lang, 'allModules')}</b><small>{t(lang, 'allModulesSub')}</small></span>
+                  </a>
+                )}
+              </div>
+            </li>
+          ) : (
+            <li><a href={href(item.key, lang)} class:list={['nav-link', item.match.includes(active) && 'is-active']}>{pick(item.label, lang)}</a></li>
+          ))}
+          <li class="relative" data-drop>
+            <button type="button" class="nav-link" aria-expanded="false">{t(lang, 'signIn')}<Icon name="chev" class="size-4 transition-transform" /></button>
+            <div class="drop drop-end">
+              {SIGN_IN.map((s) => (
+                <a href={s.url} class="drop-item">
+                  <span class="drop-ic"><Icon name={s.icon} /></span>
+                  <span><b>{t(lang, s.label)}</b><small>{t(lang, s.sub)}</small></span>
+                </a>
+              ))}
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <a href={switchHref} class="lang-switch ms-auto lg:ms-1" lang={other} hreflang={other}>{t(lang, 'switchLang')}</a>
+      <a href={href('get-started', lang)} class="btn btn-primary btn-sm hidden sm:inline-flex" data-magnetic>
+        {t(lang, 'getQuote')}<Icon name="arrow" class="size-4 rtl:-scale-x-100" />
+      </a>
+      <button class="burger lg:hidden" aria-label={t(lang, 'menu')} aria-expanded="false" aria-controls="mobile-menu" data-burger>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu lg:hidden" aria-label={t(lang, 'menu')} data-mobile-menu>
+    {NAV.map((item) => item.children ? (
+      <details class="m-group">
+        <summary>{pick(item.label, lang)}<Icon name="chev" class="size-4 transition-transform" /></summary>
+        <div class="m-sub">
+          {item.children.map((c) => <a href={href(c.key, lang)}>{pick(c.label, lang)}</a>)}
+          {item.key === 'modules' && <a href={href('modules', lang)}>{t(lang, 'allModules')}</a>}
+        </div>
+      </details>
+    ) : (
+      <a href={href(item.key, lang)} class="m-link">{pick(item.label, lang)}</a>
+    ))}
+    <details class="m-group">
+      <summary>{t(lang, 'signIn')}<Icon name="chev" class="size-4 transition-transform" /></summary>
+      <div class="m-sub">{SIGN_IN.map((s) => <a href={s.url}>{t(lang, s.label)}</a>)}</div>
+    </details>
+    <a href={href('get-started', lang)} class="btn btn-primary mt-3 w-full justify-center">{t(lang, 'getQuote')}</a>
+  </nav>
+</header>
+
+<script>
+  let ac: AbortController | undefined;
+  function initHeader() {
+    ac?.abort();
+    ac = new AbortController();
+    const signal = ac.signal;
+    const header = document.querySelector<HTMLElement>('[data-header]');
+    const progress = document.querySelector<HTMLElement>('[data-progress]');
+    const onScroll = () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      header?.classList.toggle('is-scrolled', scrollY > 24);
+      if (progress) progress.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+    };
+    addEventListener('scroll', onScroll, { passive: true, signal });
+    onScroll();
+
+    const drops = [...document.querySelectorAll<HTMLElement>('[data-drop]')];
+    const close = (except?: HTMLElement) => drops.forEach((d) => {
+      if (d === except) return;
+      d.classList.remove('is-open');
+      d.querySelector('button')?.setAttribute('aria-expanded', 'false');
+    });
+    drops.forEach((d) => d.querySelector('button')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = !d.classList.contains('is-open');
+      close(d);
+      d.classList.toggle('is-open', open);
+      (e.currentTarget as HTMLElement).setAttribute('aria-expanded', String(open));
+    }, { signal }));
+    document.addEventListener('click', (e) => { if (!(e.target as Element).closest('[data-drop]')) close(); }, { signal });
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape') return;
+      close();
+      document.body.classList.remove('menu-open');
+    }, { signal });
+
+    const burger = document.querySelector<HTMLElement>('[data-burger]');
+    burger?.addEventListener('click', () => {
+      const open = document.body.classList.toggle('menu-open');
+      burger.setAttribute('aria-expanded', String(open));
+    }, { signal });
+  }
+  document.addEventListener('astro:page-load', initHeader);
+</script>

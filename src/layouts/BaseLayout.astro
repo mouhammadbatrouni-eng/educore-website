@@ -4,9 +4,11 @@ import { ClientRouter } from 'astro:transitions';
 import { type Lang, dir } from '../i18n/lang';
 import { localizePath, stripLang } from '../i18n/routes';
 import { t } from '../i18n/ui';
+import Header from '../components/layout/Header.astro';
+import Footer from '../components/layout/Footer.astro';
 
 interface Props { lang: Lang; active: string; title: string; description: string }
-const { lang, title, description } = Astro.props;
+const { lang, active, title, description } = Astro.props;
 const path = stripLang(Astro.url.pathname);
 const site = Astro.site!;
 ---
@@ -36,7 +38,9 @@ const site = Astro.site!;
   </head>
   <body>
     <a class="skip" href="#main">{t(lang, 'skip')}</a>
+    <Header lang={lang} active={active} />
     <main id="main"><slot /></main>
+    <Footer lang={lang} />
     <script>
       import { initMotion, destroyMotion } from '../motion/motion';
       document.addEventListener('astro:page-load', initMotion);
