@@ -1,0 +1,15 @@
+---
+import { Image } from 'astro:assets';
+import type { Lang } from '../../i18n/lang';
+import { href } from '../../i18n/routes';
+import { img } from '../../lib/images';
+interface Props { lang: Lang; items: { key: string; img: string; label: string }[] }
+const { lang, items } = Astro.props;
+---
+<div class="grid gap-6 md:grid-cols-3" data-stagger>
+  {items.map((s) => (
+    <a class="serve-card" href={href(s.key, lang)}>
+      <Image src={img(s.img)} alt={s.label} widths={[400, 720]} sizes="(max-width: 767px) 92vw, 460px" loading="lazy" />
+    </a>
+  ))}
+</div>

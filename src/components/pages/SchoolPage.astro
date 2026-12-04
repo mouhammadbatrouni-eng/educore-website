@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../blocks/PageHero.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+import Band from '../blocks/Band.astro';
+import Split from '../blocks/Split.astro';
+import Cta from '../blocks/Cta.astro';
+import type { Lang } from '../../i18n/lang';
+import { copy } from '../../i18n/pages';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = copy.school.get(lang);
+---
+<BaseLayout lang={lang} active="school" title={c.meta.title} description={c.meta.description}>
+  <PageHero lang={lang} trail={[{ key: 'services', label: c.hero.crumbs[0] }, { label: c.hero.crumbs[1] }]} title={c.hero.title} accent={c.hero.accent} lead={c.hero.lead} img="school-hero.png" />
+  <Band><Split img="school-operations.png" title={c.streamline.title} desc={c.streamline.desc} badges={c.streamline.badges} /></Band>
+  <section class="section bg-soft-grad pb-0"><div class="container-x"><SectionHeading title={c.resources.title} sub={c.resources.sub} /></div></section>
+  {c.rows.map((r, i) => (
+    <Band soft={i % 2 === 0}><Split img={r.img} title={r.title} desc={r.desc} checks={r.checks} reverse={i % 2 === 1} /></Band>
+  ))}
+  <Cta lang={lang} />
+</BaseLayout>

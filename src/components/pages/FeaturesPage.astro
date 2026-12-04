@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../blocks/PageHero.astro';
+import Cta from '../blocks/Cta.astro';
+import { FEATURE_GROUPS } from '../../data/content';
+import { type Lang, pick } from '../../i18n/lang';
+import { copy } from '../../i18n/pages';
+import { img } from '../../lib/images';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = copy.features.get(lang);
+---
+<BaseLayout lang={lang} active="features" title={c.meta.title} description={c.meta.description}>
+  <PageHero lang={lang} trail={[{ label: c.hero.crumb }]} title={c.hero.title} accent={c.hero.accent} lead={c.hero.lead} img="core-features.png" />
+  <section class="section pt-6">
+    <div class="container-x">
+      {FEATURE_GROUPS.map((g, i) => (
+        <div class="feat-row">
+          <div class="lg:sticky lg:top-28 lg:self-start">
+            <span class="feat-n">{String(i + 1).padStart(2, '0')}</span>
+            <h2 class="mt-3 text-[clamp(1.5rem,2.4vw,2.1rem)]" data-reveal>{pick(g.title, lang)}</h2>
+          </div>
+          <div class="grid gap-5 sm:grid-cols-2" data-stagger>
+            {g.items.map((it) => (
+              <article class="card feature-card" data-spotlight>
+                <div class="feature-media"><Image src={img(it.img)} alt="" widths={[360, 640]} sizes="(max-width: 639px) 92vw, 360px" loading="lazy" /></div>
+                <h3 class="mt-6">{pick(it.title, lang)}</h3>
+                <p class="mt-2">{pick(it.text, lang)}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+  <Cta lang={lang} />
+</BaseLayout>

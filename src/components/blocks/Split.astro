@@ -25,6 +25,7 @@ const { img, title, desc, checks = [], badges = [], cta, reverse = false } = Ast
         {checks.map((c) => <li class="check"><Icon name="check" class="size-4" />{c}</li>)}
       </ul>
     )}
+    <slot />
     {cta && <a class="link-arrow mt-8" href={cta.href} data-reveal>{cta.label}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></a>}
   </div>
 </div>

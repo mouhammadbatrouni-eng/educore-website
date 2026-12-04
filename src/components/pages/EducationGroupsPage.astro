@@ -1,0 +1,38 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../blocks/PageHero.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+import Band from '../blocks/Band.astro';
+import Split from '../blocks/Split.astro';
+import IconCard from '../blocks/IconCard.astro';
+import Cta from '../blocks/Cta.astro';
+import type { Lang } from '../../i18n/lang';
+import { copy } from '../../i18n/pages';
+import { img } from '../../lib/images';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = copy.educationGroups.get(lang);
+const t = c.treasure;
+---
+<BaseLayout lang={lang} active="education-groups" title={c.meta.title} description={c.meta.description}>
+  <PageHero lang={lang} trail={[{ key: 'services', label: c.hero.crumbs[0] }, { label: c.hero.crumbs[1] }]} title={c.hero.title} accent={c.hero.accent} lead={c.hero.lead} img="education-group.png" />
+  <Band>
+    <SectionHeading title={t.title} sub={t.sub} />
+    <div class="grid gap-5 lg:grid-cols-6" data-stagger>
+      <IconCard icon="layers" title={t.classify.title} text={t.classify.text} class="lg:col-span-3">
+        <div class="bento-art"><Image src={img('information-classifying.png')} alt="" width={520} loading="lazy" /></div>
+      </IconCard>
+      <IconCard icon="chart" title={t.conduct.title} text={t.conduct.text} class="lg:col-span-3">
+        <div class="bento-art"><Image src={img('conduct-anaylzing.png')} alt="" width={520} loading="lazy" /></div>
+      </IconCard>
+      <IconCard icon="grad" title={t.training.title} text={t.training.text} class="lg:col-span-2" />
+      <IconCard icon="spark" title={t.execution.title} text={t.execution.text} class="lg:col-span-2" />
+      <IconCard icon="lock" title={t.access.title} text={t.access.text} class="lg:col-span-2" />
+    </div>
+  </Band>
+  <Band soft><Split img="active-execution.png" title={c.dashboard.title} desc={c.dashboard.desc} reverse /></Band>
+  <Band><Split img="protected-access.png" title={c.sso.title} desc={c.sso.desc} checks={c.sso.checks} /></Band>
+  <Cta lang={lang} />
+</BaseLayout>

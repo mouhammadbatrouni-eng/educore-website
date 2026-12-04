@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../blocks/PageHero.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+import Stats from '../blocks/Stats.astro';
+import IconCard from '../blocks/IconCard.astro';
+import Split from '../blocks/Split.astro';
+import Usps from '../blocks/Usps.astro';
+import Cta from '../blocks/Cta.astro';
+import type { Lang } from '../../i18n/lang';
+import { copy } from '../../i18n/pages';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = copy.about.get(lang);
+const spans = ['lg:col-span-4', 'lg:col-span-2', 'lg:col-span-2', 'lg:col-span-2', 'lg:col-span-2', 'lg:col-span-6'];
+---
+<BaseLayout lang={lang} active="about" title={c.meta.title} description={c.meta.description}>
+  <PageHero lang={lang} trail={[{ label: c.hero.crumb }]} title={c.hero.title} accent={c.hero.accent} lead={c.hero.lead} img="about-page-hero.png" pills={c.hero.pills} />
+
+  <section class="pb-16"><div class="container-x"><Stats items={c.stats} /></div></section>
+
+  <section class="section bg-soft-grad">
+    <div class="container-x">
+      <SectionHeading title={c.what.title} sub={c.what.sub} />
+      <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-6" data-stagger>
+        {c.what.items.map((it, i) => <IconCard icon={it.icon} title={it.title} text={it.text} class={spans[i]} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container-x">
+      <Split img="mission-vission.png" title={c.mission.title} desc={c.mission.desc} checks={c.mission.checks} badges={c.mission.badges} />
+    </div>
+  </section>
+
+  <section class="section dark-band">
+    <div class="dark-glow" aria-hidden="true"></div>
+    <div class="container-x relative max-w-4xl text-center">
+      <h2 class="text-white" data-split>{c.vision.title}</h2>
+      <p class="mt-6 text-lg leading-relaxed lg:text-xl" data-reveal data-delay="0.15">{c.vision.text}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container-x">
+      <SectionHeading title={c.usps.title} />
+      <Usps items={c.usps.items} />
+    </div>
+  </section>
+
+  <Cta lang={lang} />
+</BaseLayout>

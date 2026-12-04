@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../blocks/PageHero.astro';
+import SectionHeading from '../ui/SectionHeading.astro';
+import Band from '../blocks/Band.astro';
+import Split from '../blocks/Split.astro';
+import Defs from '../blocks/Defs.astro';
+import Checks from '../blocks/Checks.astro';
+import IconCard from '../blocks/IconCard.astro';
+import IconTiles from '../blocks/IconTiles.astro';
+import VideoCard from '../blocks/VideoCard.astro';
+import Cta from '../blocks/Cta.astro';
+import { COMM_TILES } from '../../data/content';
+import { type Lang, pick } from '../../i18n/lang';
+import { copy } from '../../i18n/pages';
+import type { IconName } from '../../lib/icons';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = copy.earlyYears.get(lang);
+const uspIcons: IconName[] = ['book', 'chart', 'target'];
+const journalIcons: IconName[] = ['form', 'chart', 'users'];
+---
+<BaseLayout lang={lang} active="early-years" title={c.meta.title} description={c.meta.description}>
+  <PageHero lang={lang} trail={[{ key: 'services', label: c.hero.crumbs[0] }, { label: c.hero.crumbs[1] }]} title={c.hero.title} accent={c.hero.accent} lead={c.hero.lead} img="early-years-hero.png" pills={c.hero.pills} />
+  <Band>
+    <Split img="nurturing-ECE.png" title={c.nurture.title} desc={c.nurture.desc}><Defs items={c.nurture.defs} /></Split>
+  </Band>
+  <Band soft>
+    <SectionHeading title={c.montessori.title} sub={c.montessori.sub} />
+    <div class="mx-auto max-w-5xl" data-reveal="zoom"><VideoCard id="montessori" lang={lang} /></div>
+  </Band>
+  <Band>
+    <SectionHeading title={c.usps.title} />
+    <div class="grid gap-5 lg:grid-cols-3" data-stagger>
+      {c.usps.items.map((u, i) => <IconCard icon={uspIcons[i]} title={u.title}><Checks items={u.checks} class="mt-4" /></IconCard>)}
+    </div>
+  </Band>
+  <Band soft><Split img="student-progress.png" title={c.track.title} desc={c.track.desc} checks={c.track.checks} reverse /></Band>
+  <Band><Split img="multi-curriculum-management.png" title={c.multi.title} desc={c.multi.desc} checks={c.multi.checks} /></Band>
+  <Band soft><Split img="observations.png" title={c.observations.title} desc={c.observations.desc} reverse><Defs items={c.observations.defs} /></Split></Band>
+  <Band>
+    <SectionHeading title={c.journals.title} />
+    <div class="grid gap-5 md:grid-cols-3" data-stagger>
+      {c.journals.items.map((j, i) => <IconCard icon={journalIcons[i]} title={j.title} text={j.text} />)}
+    </div>
+  </Band>
+  <Band soft>
+    <SectionHeading title={c.comm.title} sub={c.comm.sub} />
+    <IconTiles items={COMM_TILES.map((tile) => ({ img: tile.img, label: pick(tile.label, lang) }))} />
+  </Band>
+  <Cta lang={lang} />
+</BaseLayout>
