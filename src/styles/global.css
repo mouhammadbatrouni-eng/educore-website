@@ -24,6 +24,22 @@
   --font-sans: "Poppins", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
   --font-arabic: "IBM Plex Sans Arabic", "Poppins", ui-sans-serif, system-ui, sans-serif;
   --ease-out-expo: cubic-bezier(.16, 1, .3, 1);
+  /* shadcn/ui tokens, mapped to the Educore palette */
+  --color-background: #FFFFFF;
+  --color-foreground: #0B2240;
+  --color-primary: #007AFF;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #F5F8FD;
+  --color-secondary-foreground: #0B2240;
+  --color-accent: #EEF6FF;
+  --color-accent-foreground: #0B2240;
+  --color-muted-foreground: #6B7280;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #0B2240;
+  --color-border: #E6EAF2;
+  --color-input: #DCE3EE;
+  --color-ring: #007AFF;
+  --color-destructive: #DC2626;
 }
 
 :root {
@@ -373,4 +389,33 @@ img { max-width: 100%; height: auto; }
 @media (min-width: 1024px) { .cert-row { grid-template-columns: 360px 1fr; } }
 .cert-img { padding: 14px; border-radius: 20px; background: var(--color-soft); }
 .cert-img img { width: 100%; border-radius: 12px; }
+
+/* ---------- forms ---------- */
+.form-wrap { display: grid; gap: 24px; align-items: start; }
+@media (min-width: 1024px) { .form-wrap { grid-template-columns: minmax(320px, .85fr) 1.5fr; gap: 32px; } }
+.contact-side { position: relative; overflow: hidden; padding: clamp(28px, 4vw, 44px); border-radius: 28px; color: #c5d3ea; background: var(--color-navy); }
+.info { display: flex; gap: 14px; }
+.info b { display: block; color: #fff; }
+.info a, .info span { color: #c5d3ea; }
+.info-ic { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; color: var(--color-cyan); background: rgb(255 255 255 / .08); }
+.info-ic svg { width: 20px; height: 20px; }
+.form-card { padding: clamp(24px, 4vw, 44px); border-radius: 28px; background: #fff; outline: 1px solid var(--color-line); box-shadow: var(--shadow-soft); }
+.ccard { position: relative; display: flex; gap: 12px; padding: 16px; border-radius: 18px; cursor: pointer; outline: 1px solid var(--color-line); transition: outline-color .25s, background-color .25s, box-shadow .3s; }
+.ccard:hover { outline-color: rgb(0 122 255 / .35); }
+.ccard:has(:focus-visible) { outline: 2px solid var(--color-blue); }
+.ccard.is-on { outline: 2px solid var(--color-blue); background: rgb(0 122 255 / .04); box-shadow: var(--shadow-soft); }
+.ccard b { display: block; color: var(--color-ink); font-size: .95rem; }
+.ccard small { display: block; margin-top: 2px; font-size: .8rem; line-height: 1.45; color: var(--color-muted); }
+.ccard-ic { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; color: var(--color-blue); background: linear-gradient(135deg, rgb(180 59 239 / .12), rgb(0 192 254 / .16)); }
+.ccard-ic svg { width: 20px; height: 20px; }
+.ccard-tick { position: absolute; top: 10px; inset-inline-end: 10px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font-size: 12px; color: #fff; background: var(--grad); opacity: 0; transform: scale(.6); transition: opacity .25s, transform .35s var(--ease-out-expo); }
+.ccard.is-on .ccard-tick { opacity: 1; transform: none; }
+.choice { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; font-weight: 500; cursor: pointer; outline: 1px solid var(--color-line); transition: outline-color .2s, background .2s; }
+.choice:hover { outline-color: rgb(0 122 255 / .35); }
+.choice:has([data-state="checked"]) { outline: 2px solid var(--color-blue); background: rgb(0 122 255 / .04); }
+.review { display: grid; gap: 1px; overflow: hidden; border-radius: 18px; background: var(--color-line); outline: 1px solid var(--color-line); }
+.review > div { display: grid; gap: 4px; padding: 14px 18px; background: #fff; }
+@media (min-width: 640px) { .review > div { grid-template-columns: 180px 1fr; } }
+.review dt { font-weight: 600; color: var(--color-muted); }
+.review dd { color: var(--color-ink); }
 }

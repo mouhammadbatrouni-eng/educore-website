@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../blocks/PageHero.astro';
+import ContactSide from '../blocks/ContactSide.astro';
+import QuoteForm from '../react/QuoteForm';
+import type { Lang } from '../../i18n/lang';
+import { copy } from '../../i18n/pages';
+import { countryOptions, interestOptions } from '../../lib/form-options';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { quote: c, common } = copy.forms.get(lang);
+---
+<BaseLayout lang={lang} active="get-started" title={c.meta.title} description={c.meta.description}>
+  <PageHero lang={lang} trail={[{ label: c.hero.crumb }]} title={c.hero.title} accent={c.hero.accent} lead={c.hero.lead} actions={false} />
+  <section class="section pt-2"><div class="container-x form-wrap">
+    <ContactSide title={c.side.title} text={c.side.text} common={common} />
+    <div class="form-card" data-reveal="end"><QuoteForm client:load copy={c} common={common} countries={countryOptions(lang)} interests={interestOptions(lang)} /></div>
+  </div></section>
+</BaseLayout>

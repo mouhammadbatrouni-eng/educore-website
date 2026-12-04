@@ -8,6 +8,9 @@ import FeaturesPage from './FeaturesPage.astro';
 import ModulesPage from './ModulesPage.astro';
 import MobileAppPage from './MobileAppPage.astro';
 import CertificatesPage from './CertificatesPage.astro';
+import ContactPage from './ContactPage.astro';
+import QuotePage from './QuotePage.astro';
+import RegistrationPage from './RegistrationPage.astro';
 import AreaEducation from './area-education.astro';
 import AreaOperations from './area-operations.astro';
 import AreaHr from './area-hr.astro';
@@ -36,6 +39,9 @@ export const PAGES: Record<string, PageComponent> = {
   'modules-wellbeing': AreaWellbeing,
   'mobile-app': MobileAppPage,
   certificates: CertificatesPage,
+  'contact-us': ContactPage,
+  'get-started': QuotePage,
+  registration: RegistrationPage,
 };
 
 export type PageKey = keyof typeof PAGES;

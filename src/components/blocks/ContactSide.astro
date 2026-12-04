@@ -1,0 +1,22 @@
+---
+import Icon from '../ui/Icon.astro';
+import BrandIcon from '../ui/BrandIcon.astro';
+import { CONTACT, SOCIAL } from '../../data/nav';
+interface Props { title: string; text: string; common: { office: string; officeText: string; phone: string; email: string } }
+const { title, text, common } = Astro.props;
+---
+<aside class="contact-side" data-reveal="start">
+  <div class="dark-glow" aria-hidden="true"></div>
+  <div class="relative">
+    <h2 class="text-[clamp(1.6rem,2.6vw,2.2rem)] text-white">{title}</h2>
+    <p class="mt-4">{text}</p>
+    <div class="mt-8 grid gap-5">
+      <div class="info"><span class="info-ic"><Icon name="map" /></span><div><b>{common.office}</b><span>{common.officeText}</span></div></div>
+      <div class="info"><span class="info-ic"><Icon name="tel" /></span><div><b>{common.phone}</b><a href={`tel:${CONTACT.tel}`} dir="ltr">{CONTACT.telLabel}</a></div></div>
+      <div class="info"><span class="info-ic"><Icon name="mail" /></span><div><b>{common.email}</b><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></div></div>
+    </div>
+    <div class="mt-8 flex gap-2">
+      {SOCIAL.map((s) => <a href={s.url} target="_blank" rel="noopener" aria-label={s.name} class="social"><BrandIcon name={s.icon} class="size-[18px]" /></a>)}
+    </div>
+  </div>
+</aside>
