@@ -2,9 +2,8 @@
 @import "@fontsource/poppins/latin-500.css";
 @import "@fontsource/poppins/latin-600.css";
 @import "@fontsource/poppins/latin-700.css";
+/* Arabic: two weights only (500→400, 600→700 by nearest match) — each Arabic weight is ~45 KB. */
 @import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
-@import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
-@import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
 @import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
 @import "lenis/dist/lenis.css";
 @import "tailwindcss";
@@ -52,7 +51,7 @@
 /* Everything below sits in the components layer so Tailwind utilities (hidden, lg:block…) always win. */
 @layer components {
 /* ---------- base ---------- */
-html { -webkit-text-size-adjust: 100%; font-size: 16px; }
+html { -webkit-text-size-adjust: 100%; font-size: 16px; overflow-x: clip; } /* side-entering reveals start off-screen */
 @media (min-width: 1600px) { html { font-size: 17px; } }
 @media (min-width: 1900px) { html { font-size: 18px; } }
 body { font-family: var(--font-sans); color: var(--color-body); background: #fff; line-height: 1.65; overflow-x: clip; -webkit-font-smoothing: antialiased; }

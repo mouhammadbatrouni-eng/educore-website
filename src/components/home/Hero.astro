@@ -33,7 +33,7 @@ const partB = words(c.titleB);
         {c.stats.map((s) => (
           <div class="hero-stat">
             <dt class="text-sm text-muted">{s.label}</dt>
-            <dd class="text-2xl font-bold text-ink lg:text-3xl"><span data-count={s.value}>{formatCount(s.value)}</span><span class="text-purple">+</span></dd>
+            <dd class="text-2xl font-bold text-ink lg:text-3xl"><bdi dir="ltr"><span data-count={s.value}>{formatCount(s.value)}</span><span class="text-purple">+</span></bdi></dd>
           </div>
         ))}
       </dl>

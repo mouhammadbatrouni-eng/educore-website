@@ -4,6 +4,8 @@ import { ClientRouter } from 'astro:transitions';
 import { type Lang, dir } from '../i18n/lang';
 import { localizePath, stripLang } from '../i18n/routes';
 import { t } from '../i18n/ui';
+// Arabic pages: fetch the bold Arabic font immediately — the headline (largest element) uses it.
+import arabic700 from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-700-normal.woff2?url';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
 
@@ -21,6 +23,7 @@ const site = Astro.site!;
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0B2240" />
     <link rel="icon" href="/favicon.ico" />
+    {lang === 'ar' && <link rel="preload" as="font" type="font/woff2" href={arabic700} crossorigin />}
     <link rel="canonical" href={new URL(localizePath(path, lang), site)} />
     <link rel="alternate" hreflang="en" href={new URL(localizePath(path, 'en'), site)} />
     <link rel="alternate" hreflang="ar" href={new URL(localizePath(path, 'ar'), site)} />

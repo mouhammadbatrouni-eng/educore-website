@@ -6,7 +6,7 @@ const { items } = Astro.props;
 <div class="stats-grid" data-stagger>
   {items.map((s) => (
     <div class="stat card" data-spotlight>
-      <div class="stat-num"><span data-count={s.value}>{formatCount(s.value)}</span><em>{s.suffix}</em></div>
+      <div class="stat-num"><bdi dir="ltr"><span data-count={s.value}>{formatCount(s.value)}</span><em>{s.suffix}</em></bdi></div>
       <p>{s.label}</p>
     </div>
   ))}
