@@ -11,6 +11,8 @@ import CertificatesPage from './CertificatesPage.astro';
 import ContactPage from './ContactPage.astro';
 import QuotePage from './QuotePage.astro';
 import RegistrationPage from './RegistrationPage.astro';
+import LegalTerms from './legal-terms.astro';
+import LegalPrivacy from './legal-privacy.astro';
 import AreaEducation from './area-education.astro';
 import AreaOperations from './area-operations.astro';
 import AreaHr from './area-hr.astro';
@@ -42,6 +44,8 @@ export const PAGES: Record<string, PageComponent> = {
   'contact-us': ContactPage,
   'get-started': QuotePage,
   registration: RegistrationPage,
+  terms: LegalTerms,
+  privacy: LegalPrivacy,
 };
 
 export type PageKey = keyof typeof PAGES;

@@ -21,7 +21,7 @@ const site = Astro.site!;
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0B2240" />
     <link rel="icon" href="/favicon.ico" />
-    <link rel="canonical" href={new URL(Astro.url.pathname, site)} />
+    <link rel="canonical" href={new URL(localizePath(path, lang), site)} />
     <link rel="alternate" hreflang="en" href={new URL(localizePath(path, 'en'), site)} />
     <link rel="alternate" hreflang="ar" href={new URL(localizePath(path, 'ar'), site)} />
     <meta property="og:title" content={title} />

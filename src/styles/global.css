@@ -418,4 +418,5 @@ img { max-width: 100%; height: auto; }
 @media (min-width: 640px) { .review > div { grid-template-columns: 180px 1fr; } }
 .review dt { font-weight: 600; color: var(--color-muted); }
 .review dd { color: var(--color-ink); }
+.legal-note { margin: 0 0 2em; padding: 14px 18px; border-radius: 14px; font-size: .95rem; color: var(--color-ink); background: #FFF7E6; outline: 1px solid #F5D9A0; }
 }

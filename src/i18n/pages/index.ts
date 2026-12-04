@@ -11,6 +11,7 @@ import { modules as modulesEn } from './modules.en';
 import { mobileApp as mobileAppEn } from './mobile-app.en';
 import { certificates as certificatesEn } from './certificates.en';
 import { forms as formsEn } from './forms.en';
+import { legal as legalEn } from './legal.en';
 
 /** Copy for every page, both languages. Arabic files are added in Task 8. */
 export const copy = {
@@ -25,6 +26,7 @@ export const copy = {
   mobileApp: defineCopy(mobileAppEn),
   certificates: defineCopy(certificatesEn),
   forms: defineCopy(formsEn),
+  legal: defineCopy(legalEn),
 };
 
 export const getHome = (lang: Lang): HomeCopy => copy.home.get(lang);

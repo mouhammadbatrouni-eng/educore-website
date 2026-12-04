@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../blocks/PageHero.astro';
+import { LEGAL, type LegalBlock } from '../../data/content';
+import type { Lang } from '../../i18n/lang';
+import { t } from '../../i18n/ui';
+import { copy } from '../../i18n/pages';
+
+interface Props { lang: Lang; kind: 'terms' | 'privacy' }
+const { lang, kind } = Astro.props;
+const c = copy.legal.get(lang);
+const page = c[kind];
+const text = (b: LegalBlock) => (lang === 'ar' && b.ar ? b.ar : b.en);
+
+// Group consecutive list items so they render as one <ul>.
+type TextNode = { t: 'h3' | 'h5' | 'p'; text: string; id?: string };
+type Node = TextNode | { t: 'ul'; items: string[] };
+const nodes: Node[] = [];
+let n = 0;
+for (const b of LEGAL[kind]) {
+  if (b.t === 'li') {
+    const last = nodes.at(-1);
+    if (last?.t === 'ul') last.items.push(text(b)); else nodes.push({ t: 'ul', items: [text(b)] });
+  } else nodes.push({ t: b.t, text: text(b), id: b.t === 'h3' ? `s${++n}` : undefined });
+}
+const toc = nodes.filter((x): x is TextNode => x.t === 'h3');
+---
+<BaseLayout lang={lang} active={kind} title={page.meta.title} description={page.meta.description}>
+  <PageHero lang={lang} trail={[{ label: page.hero.crumb }]} title={page.hero.title} accent={page.hero.accent} lead={c.lead} actions={false} />
+  <section class="section pt-2">
+    <div class="container-x grid gap-10 lg:grid-cols-[280px_1fr] lg:gap-16">
+      <nav class="legal-toc hidden lg:sticky lg:top-28 lg:block lg:self-start" aria-label={t(lang, 'onThisPage')}>
+        <b class="mb-3 block px-2.5 text-ink">{t(lang, 'onThisPage')}</b>
+        {toc.map((h) => <a href={`#${h.id}`}>{h.text}</a>)}
+      </nav>
+      <article class="prose max-w-3xl">
+        {c.translationNote && <p class="legal-note">{c.translationNote}</p>}
+        {nodes.map((x) =>
+          x.t === 'ul' ? <ul>{x.items.map((i) => <li>{i}</li>)}</ul>
+          : x.t === 'h3' ? <h3 id={x.id}>{x.text}</h3>
+          : x.t === 'h5' ? <h5>{x.text}</h5>
+          : <p>{x.text}</p>
+        )}
+      </article>
+    </div>
+  </section>
+</BaseLayout>

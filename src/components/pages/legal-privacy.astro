@@ -1,0 +1,6 @@
+---
+import LegalPage from './LegalPage.astro';
+import type { Lang } from '../../i18n/lang';
+const { lang } = Astro.props as { lang: Lang };
+---
+<LegalPage lang={lang} kind="privacy" />

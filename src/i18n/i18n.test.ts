@@ -11,6 +11,12 @@ describe('routes', () => {
     expect(localizePath('/ar', 'en')).toBe('/');
     expect(localizePath('/about', 'en')).toBe('/about');
   });
+  it('normalises built file paths', () => {
+    expect(localizePath('/index.html', 'ar')).toBe('/ar');
+    expect(localizePath('/about.html', 'ar')).toBe('/ar/about');
+    expect(localizePath('/ar.html', 'en')).toBe('/');
+    expect(localizePath('/ar/school.html', 'en')).toBe('/school');
+  });
   it('only treats a whole /ar segment as Arabic', () => {
     expect(langFromPath('/ar/school')).toBe('ar');
     expect(langFromPath('/architecture')).toBe('en');
