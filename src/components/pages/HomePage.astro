@@ -11,6 +11,7 @@ import VideoCard from '../blocks/VideoCard.astro';
 import Faq from '../blocks/Faq.astro';
 import Stats from '../blocks/Stats.astro';
 import Cta from '../blocks/Cta.astro';
+import PlatformCards from '../blocks/PlatformCards.astro';
 import { AREAS, areaHref } from '../../data/areas';
 import { CERTS } from '../../data/certs';
 import { type Lang, pick } from '../../i18n/lang';
@@ -62,13 +63,7 @@ const tour = AREAS.map((a) => ({
 <section class="section">
   <div class="container-x">
     <SectionHeading title={c.serve.title} sub={c.serve.sub} />
-    <div class="grid gap-6 md:grid-cols-3" data-stagger>
-      {c.serve.items.map((s) => (
-        <a class="serve-card" href={href(s.key, lang)}>
-          <Image src={img(s.img)} alt={s.label} widths={[400, 720]} sizes="(max-width: 767px) 92vw, 400px" loading="lazy" />
-        </a>
-      ))}
-    </div>
+    <PlatformCards lang={lang} items={c.serve.items} />
   </div>
 </section>
 
