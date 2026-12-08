@@ -12,7 +12,7 @@ const v = VIDEOS[id];
 const title = pick(v.title, lang);
 ---
 <div class="vid group" data-yt={v.yt} data-title={title}>
-  <Image src={img(`yt-${v.yt}.jpg`)} alt="" widths={[640, 1280]} sizes="(max-width: 1023px) 92vw, 1100px" class="vid-thumb" loading="lazy" />
+  <Image src={img(`yt-${v.yt}.jpg`)} alt="" widths={[640, 1280, 1920]} sizes="(max-width: 1023px) 92vw, 70vw" class="vid-thumb" loading="lazy" />
   <div class="vid-shade" aria-hidden="true"></div>
   <button type="button" class="vid-play" aria-label={`${t(lang, 'playVideo')}: ${title}`}><BrandIcon name="play" class="size-8 translate-x-0.5" /></button>
   <span class="vid-meta">{t(lang, 'watchVideo')} · {v.duration}</span>

@@ -39,7 +39,7 @@ const rest = area.modules.filter((m) => !hasShowcase(m));
     <section id={m.id} class:list={['section module-section', i % 2 === 0 && 'bg-soft-grad']} style={`--area:${area.color}`}>
       <div class="container-x grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <div class:list={[i % 2 === 1 && 'lg:order-2']} data-reveal={i % 2 === 1 ? 'end' : 'start'}>
-          {m.video ? <VideoCard id={m.video} lang={lang} /> : m.img && <div class="split-frame"><Image src={img(m.img)} alt={m.name} widths={[560, 960]} sizes="(max-width: 1023px) 92vw, 600px" loading="lazy" /></div>}
+          {m.video ? <VideoCard id={m.video} lang={lang} /> : m.img && <div class="split-frame"><Image src={img(m.img)} alt={m.name} widths={[560, 960, 1280, 1600]} sizes="(max-width: 1023px) 92vw, 45vw" loading="lazy" /></div>}
         </div>
         <div>
           <span class="tour-ic"><Icon name={m.icon} /></span>

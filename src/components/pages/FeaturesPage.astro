@@ -25,7 +25,7 @@ const c = copy.features.get(lang);
           <div class="grid gap-5 sm:grid-cols-2" data-stagger>
             {g.items.map((it) => (
               <article class="card feature-card" data-spotlight>
-                <div class="feature-media"><Image src={img(it.img)} alt="" widths={[360, 640]} sizes="(max-width: 639px) 92vw, 360px" loading="lazy" /></div>
+                <div class="feature-media"><Image src={img(it.img)} alt="" widths={[360, 640, 960]} sizes="(max-width: 639px) 92vw, 30vw" loading="lazy" /></div>
                 <h3 class="mt-6">{pick(it.title, lang)}</h3>
                 <p class="mt-2">{pick(it.text, lang)}</p>
               </article>

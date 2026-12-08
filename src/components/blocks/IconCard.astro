@@ -7,7 +7,7 @@ interface Props { icon?: IconName; img?: string; title: string; text?: string; h
 const { icon, img, title, text, href, linkLabel, id, class: cls, color } = Astro.props;
 ---
 <article class:list={['card icon-card', cls]} data-spotlight id={id} style={color ? `--area:${color}` : undefined}>
-  {img ? <div class="icon-card-img"><Image src={image(img)} alt="" width={200} /></div> : icon && <span class="icon-card-ic"><Icon name={icon} /></span>}
+  {img ? <div class="icon-card-img"><Image src={image(img)} alt="" width={200} densities={[1, 2]} /></div> : icon && <span class="icon-card-ic"><Icon name={icon} /></span>}
   <h3 class="mt-5">{title}</h3>
   {text && <p class="mt-2">{text}</p>}
   <slot />

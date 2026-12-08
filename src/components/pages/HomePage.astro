@@ -35,7 +35,7 @@ const tour = AREAS.map((a) => ({
     <Marquee duration={36}>
       {CERTS.map((cert) => (
         <div class="logo-pill">
-          <Image src={img(cert.img)} alt={cert.title} width={96} />
+          <Image src={img(cert.img)} alt={cert.title} width={96} densities={[1, 2]} />
           <span><b>{cert.title}</b><small>{pick(cert.sub, lang)}</small></span>
         </div>
       ))}
@@ -79,7 +79,7 @@ const tour = AREAS.map((a) => ({
     <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-stagger>
       {c.features.items.map((f) => (
         <article class="card feature-card" data-spotlight>
-          <div class="feature-media"><Image src={img(f.img)} alt="" widths={[400, 720]} sizes="(max-width: 767px) 92vw, 380px" loading="lazy" /></div>
+          <div class="feature-media"><Image src={img(f.img)} alt="" widths={[400, 720, 1080]} sizes="(max-width: 767px) 92vw, 30vw" loading="lazy" /></div>
           <h3 class="mt-6">{f.title}</h3>
           <p class="mt-2">{f.text}</p>
         </article>

@@ -6,6 +6,6 @@ const { items } = Astro.props;
 ---
 <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6" data-stagger>
   {items.map((it) => (
-    <div class="tile" data-spotlight><Image src={img(it.img)} alt="" width={96} loading="lazy" /><span>{it.label}</span></div>
+    <div class="tile" data-spotlight><Image src={img(it.img)} alt="" width={96} densities={[1, 2]} loading="lazy" /><span>{it.label}</span></div>
   ))}
 </div>

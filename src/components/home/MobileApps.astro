@@ -16,7 +16,7 @@ const cols = [APPS.slice(0, 4), APPS.slice(4)];
         <div class="phone order-first lg:order-none" data-reveal="zoom">
           <div class="phone-notch" aria-hidden="true"></div>
           {APPS.map((a, i) => (
-            <Image src={img(a.screen)} alt={`${a.name} app screen`} widths={[280, 560]} sizes="280px" class:list={['phone-screen', i === 0 && 'is-active']} data-app-screen={i} loading="lazy" />
+            <Image src={img(a.screen)} alt={`${a.name} app screen`} widths={[280, 560, 840]} sizes="300px" class:list={['phone-screen', i === 0 && 'is-active']} data-app-screen={i} loading="lazy" />
           ))}
         </div>
       )}

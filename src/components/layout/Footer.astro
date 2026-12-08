@@ -16,7 +16,7 @@ const year = new Date().getFullYear();
   <div class="footer-glow" aria-hidden="true"></div>
   <div class="container-x grid gap-12 py-20 lg:grid-cols-[1.4fr_.8fr_1.3fr]">
     <div data-reveal>
-      <a href={href('index', lang)} class="inline-block rounded-2xl bg-white px-4 py-3 shadow-[0_10px_30px_-12px_rgb(0_0_0/.5)]"><Image src={img('footer-logo.png')} alt="Educore Systems and Technologies" width={180} /></a>
+      <a href={href('index', lang)} class="inline-block rounded-2xl bg-white px-4 py-3 shadow-[0_10px_30px_-12px_rgb(0_0_0/.5)]"><Image src={img('footer-logo.png')} alt="Educore Systems and Technologies" width={180} densities={[1, 2]} /></a>
       <p class="mt-6 max-w-md text-[15px] leading-relaxed">{t(lang, 'footerAbout')}</p>
       <div class="mt-7 flex gap-2">
         {SOCIAL.map((s) => (
@@ -34,7 +34,7 @@ const year = new Date().getFullYear();
     </div>
     <div class="footer-card" data-reveal data-delay="0.2">
       <a href={CONTACT.map} target="_blank" rel="noopener" class="block overflow-hidden rounded-2xl" aria-label="Google Maps">
-        <Image src={img('map.png')} alt="Map showing Educore Systems and Technologies, Dubai Silicon Oasis" width={520} class="w-full transition duration-700 hover:scale-105" />
+        <Image src={img('map.png')} alt="Map showing Educore Systems and Technologies, Dubai Silicon Oasis" width={520} densities={[1, 2]} class="w-full transition duration-700 hover:scale-105" />
       </a>
       <p class="mt-5 flex gap-3"><Icon name="map" class="size-5 shrink-0 text-cyan" /><span>{t(lang, 'address')}</span></p>
       <p class="mt-3 flex gap-3"><Icon name="tel" class="size-5 shrink-0 text-cyan" /><span>{t(lang, 'phone')}: <a href={`tel:${CONTACT.tel}`} dir="ltr" class="text-white">{CONTACT.telLabel}</a></span></p>

@@ -12,7 +12,7 @@ const tints = ['#00C0FE', '#007AFF', '#B43BEF'];
 <div class="grid gap-6 md:grid-cols-3" data-stagger>
   {items.map((s, i) => (
     <a class="platform-card" href={href(s.key, lang)} style={`--tint:${tints[i % tints.length]}`} data-spotlight>
-      <div class="platform-art"><Image src={img(s.img)} alt="" widths={[360, 640]} sizes="(max-width: 767px) 80vw, 360px" loading="lazy" /></div>
+      <div class="platform-art"><Image src={img(s.img)} alt="" widths={[360, 640, 960]} sizes="(max-width: 767px) 80vw, 30vw" loading="lazy" /></div>
       <div class="platform-body">
         <h3>{s.label}</h3>
         <span class="link-arrow">{t(lang, 'readMore')}<Icon name="arrow" class="size-4 rtl:-scale-x-100" /></span>

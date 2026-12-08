@@ -22,10 +22,10 @@ const t = c.treasure;
     <SectionHeading title={t.title} sub={t.sub} />
     <div class="grid gap-5 lg:grid-cols-6" data-stagger>
       <IconCard icon="layers" title={t.classify.title} text={t.classify.text} class="lg:col-span-3">
-        <div class="bento-art"><Image src={img('information-classifying.png')} alt="" width={520} loading="lazy" /></div>
+        <div class="bento-art"><Image src={img('information-classifying.png')} alt="" width={520} densities={[1, 2]} loading="lazy" /></div>
       </IconCard>
       <IconCard icon="chart" title={t.conduct.title} text={t.conduct.text} class="lg:col-span-3">
-        <div class="bento-art"><Image src={img('conduct-anaylzing.png')} alt="" width={520} loading="lazy" /></div>
+        <div class="bento-art"><Image src={img('conduct-anaylzing.png')} alt="" width={520} densities={[1, 2]} loading="lazy" /></div>
       </IconCard>
       <IconCard icon="grad" title={t.training.title} text={t.training.text} class="lg:col-span-2" />
       <IconCard icon="spark" title={t.execution.title} text={t.execution.text} class="lg:col-span-2" />

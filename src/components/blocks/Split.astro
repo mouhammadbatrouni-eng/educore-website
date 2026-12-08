@@ -12,7 +12,7 @@ const { img, title, desc, checks = [], badges = [], cta, reverse = false } = Ast
 ---
 <div class="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
   <div class:list={['split-media', reverse && 'lg:order-2']} data-reveal={reverse ? 'end' : 'start'}>
-    <div class="split-frame"><Image src={image(img)} alt={title} widths={[560, 960]} sizes="(max-width: 1023px) 92vw, 560px" loading="lazy" /></div>
+    <div class="split-frame"><Image src={image(img)} alt={title} widths={[560, 960, 1280, 1600]} sizes="(max-width: 1023px) 92vw, 45vw" loading="lazy" /></div>
     {badges.map((b, i) => (
       <div class:list={['float-badge glass', `fb${i + 1}`]}><span class="float-ic"><Icon name={b.icon} class="size-4" /></span>{b.text}</div>
     ))}
