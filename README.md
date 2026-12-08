@@ -1,21 +1,26 @@
-# Educore — redesigned website
+# Educore website
 
-Static site, no framework. Open `site/index.html` in a browser, or serve it:
+Astro + Tailwind v4 site with GSAP/Lenis motion, in English and Arabic (`/ar`). Deployed by Vercel from `main`.
 
-    python3 -m http.server 5181 --directory site
+## Develop
 
-## Structure
-- `site/` — the deployable website (20 HTML pages + `assets/`)
-- `site/assets/css/style.css` — design system (brand tokens at the top: navy #0B2240, cyan #00C0FE, purple #B43BEF, blue #007AFF, Poppins)
-- `site/assets/js/main.js` — animations & interactions (vanilla JS, respects reduced-motion)
-- `build.py` — generates every page from one shared header/footer. Edit content there, then run `python3 build.py`.
+    npm install
+    npm run dev        # http://localhost:5182
+    npm run build      # type-check, build to dist/, then check every link, redirect and EN/AR page pair
+    npm run preview    # serve dist/ on http://localhost:5183
+    npm test           # unit tests (i18n, motion helpers, forms, data, Arabic completeness)
 
-## Before going live
-- Forms (Contact, Get a Quote, Setup School) are front-end only: they validate and show a confirmation but send nothing.
-  Point each `<form>` `action` at your backend or form service and remove `data-demo`.
-- Legal pages (`build.py` → `legal()`) read the original Terms/Privacy text from `../.edu-src/*.json`; the generated HTML already contains it.
+## Where things live
 
-## Hero video clips
-`site/assets/video/` holds five classroom clips from Pexels (free licence, commercial use allowed, no attribution required):
-pexels.com/video/8342238, 7999596, 8342240, 5200348, 5897650. To use your own footage, replace the `.mp4` (and matching `.jpg` poster)
-files with the same names, or change the `clips` list in `build.py` → `home()`. Keep each clip short (5–15 s) and under ~3 MB.
+- `src/components/pages/` — one component per page (each takes `lang`); `registry.ts` lists them and
+  `src/pages/[...slug].astro` / `src/pages/ar/[...slug].astro` build every page in both languages.
+- `src/i18n/pages/*.en.ts` / `*.ar.ts` — page text. `src/i18n/ui.ts` — shared UI strings.
+- `src/data/` — menus, apps, certificates, videos; `src/data/legacy/*.json` — modules, services, features,
+  forms and legal text (each value has `en` and `ar`). `node scripts/check-ar.mjs` reports missing Arabic.
+- `src/motion/motion.ts` — all animation, driven by `data-reveal`, `data-split`, `data-stagger`, `data-count`,
+  `data-tilt`, `data-magnetic`, `data-spotlight`, `data-tour`. Respects reduced motion.
+- `src/components/react/` — Contact, Get a Quote and Setup School forms (shadcn). Front-end only: they validate
+  and confirm but send nothing yet.
+- Illustrations: `scripts/regen-character.py` + `scripts/cutout.mjs` (see `art/jobs.tsv`) redraw characters with Gemini.
+
+The previous static generator (`build.py` → `site/`) lives in git history (commit f86ae2d).

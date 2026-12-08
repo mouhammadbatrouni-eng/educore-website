@@ -5,3 +5,6 @@ dist/
 .astro/
 art/raw/
 art/new/
+art/final/
+art/old/
+art/run.log
