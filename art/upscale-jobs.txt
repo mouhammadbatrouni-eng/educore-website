@@ -29,8 +29,6 @@ educore-performance-module 1600
 service-page-hero 1600
 certificates-hero 1600
 education-group 1600
-page-certificate1 1000
-page-certificate2 1000
 information-classifying 800
 conduct-anaylzing 800
 automated-schedule 1100
