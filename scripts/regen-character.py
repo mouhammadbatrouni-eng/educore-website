@@ -14,7 +14,7 @@ STYLE = (
     "confident expressions, natural relaxed poses, detailed hands. Colour palette led by deep navy #0B2240, electric "
     "blue #007AFF, cyan #00C0FE and violet #B43BEF, with warm natural skin tones and white / light-grey accents. "
     "People reflect a Gulf-region school community: Arab, South-Asian, African and European faces; modest, "
-    "professional, school-appropriate clothing (some women wear a hijab). Isolated subject on a plain flat pure-white "
+    "professional, school-appropriate clothing. Isolated subject on a plain flat pure-white "
     "background (#FFFFFF): no backdrop circle, no floor, no scenery. No text, no letters, no logos, no watermark."
 )
 MODEL = "gemini-3-pro-image"
